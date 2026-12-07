@@ -84,7 +84,7 @@ a.btn:not(.heroHotspot):not(.guideTextLink):active,
 .btn:not(.heroHotspot):not(.guideTextLink):active,
 a.reelButton:not(.heroHotspot):not(.guideTextLink):active,
 a.fitBtn:not(.heroHotspot):not(.guideTextLink):active{filter:brightness(1.09);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),inset 0 1px 0 rgba(255,255,255,.4),0 2px 6px rgba(15,35,60,.18);}
-button,button[class][class],input[type="button"],input[type="submit"],input[type="reset"],a.btn,.btn,a.reelButton,a.fitBtn:focus-visible{outline:3px solid rgba(37,99,235,.55);outline-offset:2px;}
+button:focus-visible,button[class][class]:focus-visible,input[type="button"]:focus-visible,input[type="submit"]:focus-visible,input[type="reset"]:focus-visible,a.btn:focus-visible,.btn:focus-visible,a.reelButton:focus-visible,a.fitBtn:focus-visible{outline:3px solid rgba(37,99,235,.55);outline-offset:2px;}
 button:not(.heroHotspot):not(.guideTextLink):not(.sheetClose),
 button[class][class]:not(.heroHotspot):not(.guideTextLink):not(.sheetClose),
 input[type="button"]:not(.heroHotspot):not(.guideTextLink):not(.sheetClose),
@@ -1533,4 +1533,12 @@ $('matchPageHome').addEventListener('click',()=>{hide();$('quizIntro').classList
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(body.classList.contains('diagnosisResultMode'))hide();},{capture:true}));
 document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addEventListener('click',hide,{capture:true}));
 })();
-</script></body> </html> 
+</script>
+<style id="studiotomo-button-fix-v1">
+/* Button readability fix v4: restore original colored gradients that the unify glass layer overrode (white text became unreadable). Selectors redefined by other design layers are excluded. */
+.newHero{background-image:linear-gradient(180deg,#e1f7ff 0%,#edfff3 100%)!important;}
+.newHero .heroButtons .btn:first-child{background-image:linear-gradient(180deg,#ff6b94,#fc367e)!important;}
+.newHero .heroButtons .btn:nth-child(2){background-image:linear-gradient(180deg,#7fd9fc,#3caff1)!important;}
+.newHero .heroButtons .btn:nth-child(3){background-image:linear-gradient(180deg,#caff85,#90df49)!important;}
+</style>
+</body> </html> 
