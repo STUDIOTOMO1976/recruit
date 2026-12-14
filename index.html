@@ -1562,6 +1562,9 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
 .choice.selected{box-shadow:0 0 0 3px rgba(98,188,147,.55),0 0 20px 9px rgba(110,225,175,.75),0 4px 0 #dceae1!important;filter:brightness(1.07)}
 .choice.selected:disabled{box-shadow:0 0 0 3px rgba(98,188,147,.55),0 0 20px 9px rgba(110,225,175,.75)!important}
 /* Visitor counter (bottom of page) */
+/* Same soft glow for checkbox-type selections (eligibility / qualifications) */
+.eligibilityChoice:has(input:checked){box-shadow:0 0 0 3px rgba(98,188,147,.55),0 0 20px 9px rgba(110,225,175,.75)!important}
+.qualGrid label:has(input[type=checkbox]:checked){box-shadow:0 0 0 3px rgba(98,188,147,.55),0 0 20px 9px rgba(110,225,175,.75)!important}
 #stVisitorCounter{display:none;position:relative;z-index:5;margin:26px auto 120px;width:max-content;max-width:92vw;background:#fffdf5;border:2px solid #e5b76c;border-radius:999px;padding:5px 16px;color:#66452d;font:700 12.5px/1.7 "Yu Gothic",Meiryo,sans-serif;box-shadow:0 3px 9px rgba(18,45,74,.18);text-align:center}
 </style>
 <div id="stVisitorCounter" role="status"></div>
