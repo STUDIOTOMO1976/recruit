@@ -1551,6 +1551,22 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
 </style>
 
 <!-- st-fr-patch-2026-12-15: title art refresh support + selected glow + visitor counter -->
+<style id="st-board-style">
+/* st-board-style-2026-12-15: RUNRUN BOARD style (light blue x white, rounded cards, big buttons) */
+body{background:linear-gradient(180deg,#e9f6ff,#f4fbff 55%,#ffffff)!important}
+.panel{background:#ffffff!important;border:2px solid #cfe9fb!important;border-radius:26px!important;box-shadow:0 10px 26px rgba(64,150,210,.14)!important}
+.panel h2,.panel h3,section h2{color:#125f96}
+.sectionHeader{background:#eaf6ff;border-radius:18px;padding:10px 14px}
+.btn{border-radius:999px!important;min-height:56px;font-size:17px!important}
+.btnPrimary{background:#38a8e8!important;color:#ffffff!important;box-shadow:0 5px 0 #1f7fb8!important}
+.btnSoft{background:#eaf6ff!important;color:#1565a3!important;border:2px solid #bfe2f7!important;box-shadow:0 4px 0 #cfe9fb!important}
+.choice{border-radius:22px!important;min-height:84px}
+input:not([type=checkbox]):not([type=radio]),select,textarea{border-radius:14px!important;border:2px solid #cfe9fb!important;background:#fbfdff!important}
+.careerCard{background:#ffffff!important;border:2px solid #d8effc!important;border-radius:24px!important;box-shadow:0 8px 20px rgba(64,150,210,.12)!important}
+.pill{background:#eaf6ff!important;color:#1565a3!important}
+.dockItem{border-radius:18px!important}
+.bottomDock{background:rgba(255,255,255,.94)!important;border-top:2px solid #d8effc!important}
+</style>
 <style id="st-fr-patch-style">
 /* Mobile hero hotspots: new title art is landscape with 3 buttons across the bottom (same layout as desktop) */
 @media(max-width:640px){
