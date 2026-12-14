@@ -1565,6 +1565,10 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
 /* Same soft glow for checkbox-type selections (eligibility / qualifications) */
 .eligibilityChoice:has(input:checked){box-shadow:0 0 0 3px rgba(98,188,147,.55),0 0 20px 9px rgba(110,225,175,.75)!important}
 .qualGrid label:has(input[type=checkbox]:checked){box-shadow:0 0 0 3px rgba(98,188,147,.55),0 0 20px 9px rgba(110,225,175,.75)!important}
+/* Hero illustration buttons: soft glow feedback when tapped */
+.heroHotspot{border-radius:28px;-webkit-tap-highlight-color:transparent}
+.heroHotspot:hover{background:rgba(255,255,220,.22);box-shadow:0 0 0 3px rgba(255,240,180,.55),0 0 24px 10px rgba(255,235,160,.55)}
+.heroHotspot:active,.heroHotspot:focus-visible,.heroHotspot.st-tap-glow{background:rgba(255,255,220,.38)!important;box-shadow:0 0 0 3px rgba(255,240,180,.85),0 0 30px 14px rgba(255,235,160,.85),inset 0 0 26px rgba(255,255,255,.6)!important}
 #stVisitorCounter{display:none;position:relative;z-index:5;margin:26px auto 120px;width:max-content;max-width:92vw;background:#fffdf5;border:2px solid #e5b76c;border-radius:999px;padding:5px 16px;color:#66452d;font:700 12.5px/1.7 "Yu Gothic",Meiryo,sans-serif;box-shadow:0 3px 9px rgba(18,45,74,.18);text-align:center}
 </style>
 <div id="stVisitorCounter" role="status"></div>
@@ -1597,6 +1601,19 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
       document.body.appendChild(el);
     }).catch(function () { /* counter must never affect the page */ });
   } catch (e) { /* counter must never affect the page */ }
+})();
+</script>
+
+<script>
+(function () {
+  try {
+    document.querySelectorAll('.heroHotspot').forEach(function (el) {
+      el.addEventListener('click', function () {
+        el.classList.add('st-tap-glow');
+        setTimeout(function () { el.classList.remove('st-tap-glow'); }, 750);
+      });
+    });
+  } catch (e) { /* decorative only */ }
 })();
 </script>
 </body> </html> 
