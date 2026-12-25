@@ -1045,6 +1045,7 @@ body{background:white;letter-spacing:.02em;padding:0;line-height:1.8}
 #rcMenu a{font-size:15px;color:var(--navy);font-weight:bold;line-height:1.5;padding:14px 3px;border-bottom:1px solid var(--line);display:flex;align-items:center}
 .rc-hero{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(394px,40vw,850px);display:flex;align-items:center;background:linear-gradient(112deg,#e4f5ff 0%,#f5fbff 45%,#dff2ff);scroll-margin:0}
 .rc-picture{position:absolute;inset:0 0 0 auto;width:56%;z-index:-1;border-radius:23% 0 0 25% / 57% 0 0 41%;overflow:hidden;box-shadow:-9px 0 0 #fff9,-16px 0 0 #bce3ff80;background:#d9edfa}
+.rc-picture picture{display:block;width:100%;height:100%}
 .rc-picture img{width:100%;height:100%;object-fit:cover;object-position:50% 61%;display:block}
 .rc-hero .rc-album,.rc-people button span{position:absolute;left:50%;transform:translateX(-50%);bottom:8%;color:white;font-size:clamp(.88rem,1.16vw,1.18rem);background:#052e5ddd;gap:.6em;line-height:1.4;border-radius:60px;border:1px solid #ffffffb3;min-height:44px;padding:10px 19px;white-space:nowrap;backdrop-filter:blur(5px)}
 .rc-copy{margin-left:max(7vw,calc((100vw - 1660px)/2));padding:3.7vw 0 5.2vw;max-width:39%}
@@ -1318,9 +1319,9 @@ footer small{color:#4f6880}
  #rcMenu{width:94%;right:3%;padding:5px 13px 12px;max-height:calc(100dvh - 140px);gap:0 14px}
  #rcMenu a{font-size:clamp(12px,3.48vw,15px);letter-spacing:0;min-height:50px;padding:10px 1px}
  .rc-hero{display:flex;flex-direction:column;min-height:auto;background:linear-gradient(135deg,#e1f4ff,#eff9ff 60%,#f6fbff)}
- .rc-picture{width:100%;height:clamp(192px,58vw,337px);position:relative;inset:auto;border-radius:0 0 48% 48% / 0 0 10% 10%;box-shadow:0 6px #fff,0 11px #d6edff}
- .rc-picture img{object-position:center 55%}
- .rc-hero .rc-album{min-height:38px;font-size:12px;bottom:9%;right:4%;left:auto;transform:none;padding:7px 12px;gap:.38em}
+ .rc-picture{width:100%;height:calc(57vw + 58px);position:relative;inset:auto;border-radius:0 0 48% 48% / 0 0 10% 10%;box-shadow:0 6px #fff,0 11px #d6edff}
+ .rc-picture img{object-position:center top}
+ .rc-hero .rc-album{min-height:40px;font-size:12px;bottom:11px;padding:7px 14px;gap:.38em}
  .rc-copy{margin:0;max-width:none;text-align:center;padding:27px 0 34px;width:100%}
  .rc-category{font-size:clamp(12px,3.4vw,16px);border-radius:7px;padding:.31em .8em;letter-spacing:.08em}
  #rcTitle{font-size:clamp(35px,9.65vw,49px);letter-spacing:.043em;line-height:1.27;margin:10px auto 12px;text-indent:0}
@@ -1524,7 +1525,10 @@ if(!document.documentElement.classList.contains('opening-graduate-guide'))gtag('
 <main id="recruit-main">
   <section class="rc-hero noPrint" aria-labelledby="rcTitle">
     <div class="rc-picture">
-      <img src="newgrad/assets/lids.webp" alt="鍋のふたを手に、給食室で笑顔を見せる藤江の仲間たち" width="1170" height="1563" fetchpriority="high">
+      <picture>
+        <source media="(max-width:720px)" srcset="newgrad/assets/message.webp" width="1477" height="1108">
+        <img src="newgrad/assets/lids.webp" alt="笑顔を見せる藤江の給食スタッフ" width="1170" height="1563" fetchpriority="high">
+      </picture>
       <button class="rc-album" type="button" aria-haspopup="dialog" data-picture="0"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>職場の写真を見る</button>
     </div>
     <div class="rc-copy">
@@ -3082,15 +3086,27 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
    ['team67.jpg','みんなでつくった給食と一緒に。'],
    ['team53.jpg','給食室を支える仲間たち。']
  ];
- let frame=0,touch;
+ const hero=document.querySelector('.rc-picture picture');
+ const mobile=matchMedia(hero.querySelector('source').media);
+ const smile=['message.webp','「笑顔を届ける」給食チームのスマイルフォト。'];
+ const mobilePhotos=[smile,...photos.slice(1),photos[0]];
+ function setHeroAlt(){
+   hero.querySelector('img').alt=mobile.matches
+     ?'給食の写真と「笑顔」「届ける」の手作りパネルを掲げる藤江の仲間たち'
+     :'鍋のふたを手に、給食室で笑顔を見せる藤江の仲間たち';
+ }
+ setHeroAlt();
+ mobile.addEventListener('change',setHeroAlt);
+ let frames=photos,frame=0,touch;
  function show(n){
-   frame=(n+photos.length)%photos.length;
-   const [src,caption]=photos[frame];
+   frame=(n+frames.length)%frames.length;
+   const [src,caption]=frames[frame];
    photo.src='newgrad/assets/'+src;photo.alt=caption;
-   get('rcCount').textContent=(frame+1)+' / '+photos.length;
+   get('rcCount').textContent=(frame+1)+' / '+frames.length;
    get('rcCaption').textContent=caption;
  }
  document.querySelectorAll('[data-picture]').forEach(btn=>btn.addEventListener('click',()=>{
+   frames=mobile.matches?mobilePhotos:photos;
    show(Number(btn.dataset.picture));album.showModal();document.body.classList.add('rc-lock');
  }));
  get('rcClose').onclick=()=>album.close();
