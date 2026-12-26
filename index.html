@@ -1598,9 +1598,9 @@ footer{background:#fffdf9}
 .shot-fruit img{object-position:68% 50%}
 .jd-training .jd-meet{padding-bottom:8px}
 .jd-meet h3+p{max-width:50em}
-.jd-grid{margin:23px 0 12px}
-.jd-grid .jd-shot{height:auto;aspect-ratio:16/9}
-.jd-grid .shot-bbq img{object-position:50% 78%}
+.jd-grid{margin:23px 0 12px;grid-template-columns:1fr 1fr 1.04fr;grid-template-rows:1fr 1fr;aspect-ratio:2.11}
+.jd-grid .shot-kettle,.jd-grid .shot-lids{grid-row:span 2}
+.jd-grid .shot-crew img{object-position:50% 67%}
 #rcAlbum.jd-view{width:min(95vw,900px);max-height:98dvh}
 #rcAlbum.jd-view #rcPhoto{height:min(136vw,calc(96dvh - 176px))}
 #rcAlbum.jd-view #rcCaption{font-weight:650}
@@ -1655,7 +1655,9 @@ footer{background:#fffdf9}
  .jd-floor{padding:14px}
  .jd-floor h4{margin-top:0}
  .jd-trio{aspect-ratio:2.2;grid-template-columns:1fr 1fr 1fr}
- .jd-grid{grid-template-columns:1fr;gap:12px;margin-top:17px}
+ .jd-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:8px;margin-top:17px;aspect-ratio:auto}
+ .jd-grid .jd-shot{height:auto;aspect-ratio:4/3}
+ .jd-grid .shot-kettle,.jd-grid .shot-lids{grid-row:auto;aspect-ratio:3/4}
  .jd-meet .jd-end button{margin:0 8%}
  #rcAlbum.jd-view h2{font-size:16px}
 }
@@ -1973,7 +1975,7 @@ footer{background:#fffdf9}
 <article><span>1か月ごろ</span><h4>できることを増やそう</h4><p>担当する作業を広げながらチームで協力。</p></article>
 </div><p class="tinyNote">一例です。配属先・担当業務・習熟状況で異なります。</p>
 </section></details>
-      <details class="rc-expand"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-play"/></svg>動画や写真で藤江を知る</summary><section aria-labelledby="socialHeading" class="socialSection noPrint" id="social"><div class="sectionHeader"><h2 id="socialHeading">動画や写真で、藤江を知ろう</h2><p class="sub">働く様子を見てから、応募を考えられます。</p></div> <div class="socialGrid"> <a class="socialCard" href="https://www.youtube.com/@fujinoe1976" rel="noopener noreferrer" target="_blank"><img alt="YouTubeブースのイラスト" data-art="art13" decoding="async" height="380" loading="lazy" width="760"><h3>YouTube</h3><p>給食室の仕事や社員の声を動画で紹介。</p><span>動画を見る</span></a> <a class="socialCard" href="https://www.instagram.com/fujinoe1976/" rel="noopener noreferrer" target="_blank"><img alt="Instagramブースのイラスト" data-art="art14" decoding="async" height="380" loading="lazy" width="760"><h3>Instagram</h3><p>給食・研修・イベントを写真で紹介。</p><span>写真を見る</span></a> <a class="socialCard" href="#searchJob"><img alt="しろっぷが案内する人事部ブースのイラスト" data-art="art15" decoding="async" height="507" loading="lazy" width="760"><h3>人事部・求人案内</h3><p>気になる仕事の募集を確認。</p><span>求人を探す</span></a> </div></section></details>
+      <details class="rc-expand"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-play"/></svg>動画や写真で藤江を知る</summary><section aria-labelledby="socialHeading" class="socialSection noPrint" id="social"><div class="sectionHeader"><h2 id="socialHeading">動画や写真で、藤江を知ろう</h2><p class="sub">働く様子を見てから、応募を考えられます。</p></div> <div class="socialGrid"> <a class="socialCard" href="https://www.youtube.com/@fujinoe1976" rel="noopener noreferrer" target="_blank"><img alt="YouTubeブースのイラスト" data-art="art13" decoding="async" height="380" loading="lazy" width="760"><h3>YouTube</h3><p>給食室の仕事や社員の声を動画で紹介。</p><span>動画を見る</span></a> <a class="socialCard" href="https://www.instagram.com/fujinoe1976/" rel="noopener noreferrer" target="_blank"><img alt="Instagramブースのイラスト" data-art="art14" decoding="async" height="380" loading="lazy" width="760"><h3>Instagram</h3><p>給食づくりや職場の様子を写真で紹介。</p><span>写真を見る</span></a> <a class="socialCard" href="#searchJob"><img alt="しろっぷが案内する人事部ブースのイラスト" data-art="art15" decoding="async" height="507" loading="lazy" width="760"><h3>人事部・求人案内</h3><p>気になる仕事の募集を確認。</p><span>求人を探す</span></a> </div></section></details>
     </section>
   </div>
   <section class="rc-shell rc-block noPrint jd-guide" id="guide" aria-labelledby="jd-title">
@@ -1982,7 +1984,7 @@ footer{background:#fffdf9}
       <img src="newgrad/assets/kitchen.webp" width="1108" height="1477" loading="lazy" decoding="async" alt="給食室で一緒に働くスタッフ">
       <div class="jd-copy">
         <h3>何曜日に働けますか？</h3>
-        <p>学校給食は平日が中心です。行事や研修などで土日に出勤する場合もあります。保育園はシフト制の職場もあるので、希望する曜日と求人ごとの勤務条件を照らし合わせてみてください。</p>
+        <p>学校給食は平日が中心です。学校行事や業務研修などで土日に出勤する場合もあります。保育園はシフト制の職場もあるので、希望する曜日と求人ごとの勤務条件を照らし合わせてみてください。</p>
         <h3>面接では、どんなことを話しますか？</h3>
         <p>志望動機のほか、仕事や周りの人との関わり方についても伺います。給食の仕事に興味を持ったきっかけや、働きたい曜日・時間帯を整理しておくと、面接で希望を伝えやすくなります。</p>
         <div class="jd-links"><a href="#threeTap">求人を探す</a><a href="#resume">履歴書を作る</a></div>
@@ -2000,7 +2002,7 @@ footer{background:#fffdf9}
           <button class="jd-shot shot-circle" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室で、みんなの手を重ねて"><img src="newgrad/assets/circle.webp" alt="ふーぴょんを囲んで手を重ねる給食室の仲間たち" width="1536" height="1024" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室で、みんなの手を重ねて</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
           <div class="jd-action"><button type="button" class="jd-open rc-pill rc-primary" aria-haspopup="dialog"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>研修アルバムを見る<small>16枚</small></button></div>
         </div>
-        <nav class="jd-nav" aria-label="研修内容を選ぶ"><a href="#training-part">パートの研修</a><a href="#training-career">中途社員の研修</a><a href="#training-practice">実習と事例研究</a><a href="#training-team">食育と交流</a></nav>
+        <nav class="jd-nav" aria-label="研修内容を選ぶ"><a href="#training-part">パートの研修</a><a href="#training-career">中途社員の研修</a><a href="#training-practice">実習と事例研究</a><a href="#training-team">チーフ・サブチーフ</a></nav>
         <section class="jd-chapter" id="training-part">
           <div><p class="jd-kicker"><b>01</b>パートスタッフ</p><h3>野菜を洗ったら、次は？</h3>
             <p>学校給食の調理補助では、まず手洗いの仕方と給食室の一日の流れを確認します。</p>
@@ -2012,7 +2014,7 @@ footer{background:#fffdf9}
         <section class="jd-chapter jd-flip" id="training-career">
           <div><p class="jd-kicker"><b>02</b>中途入社の社員</p><h3>経験を生かして、大量調理へ。</h3>
             <p>大きな回転釜で、たくさんの食材を一度に調理する給食室。配属先の先輩と手順を確認しながら、学校や保育園に合わせた調理のコツを学びます。</p>
-            <p>研修では、食物アレルギーへの対応や事故防止について、事例をもとに確認します。サブチーフやチーフになると、作業の進み具合を見ながら仲間に指示を出すことや、後輩の育て方も学びます。</p>
+            <p>衛生管理の基本を学び、食物アレルギーへの対応や事故防止のために、どの場面で何を確認するかを事例に沿って考えます。</p>
             <a class="jd-next" href="#benefits">調理師資格の取得サポートを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
           </div>
           <div class="jd-duo jd-field"><button class="jd-shot shot-class" type="button" aria-haspopup="dialog" aria-label="写真を拡大　研修会場での講義"><img src="training/class.webp" alt="資料を広げて講義を聞く社員たち" width="1152" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">研修会場での講義</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-pot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　現場で使う大きな回転釜"><img src="training/pot.webp" alt="湯気の立つ回転釜で具材を混ぜる調理員" width="1108" height="1478" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">現場で使う大きな回転釜</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
@@ -2037,10 +2039,10 @@ footer{background:#fffdf9}
           </div>
         </section>
         <section id="training-team" class="jd-meet">
-          <p class="jd-kicker"><b>04</b>食育と交流</p><h3>給食室の外でも、一緒に。</h3>
-          <p>食育フェスでは、食べる楽しさをどう伝えるか、仲間と知恵を出し合います。山を歩いたり、バーベキューを楽しんだり。いつもとは違う場所で、職場を越えて話せる機会もあります。</p>
-          <div class="jd-grid"><button class="jd-shot shot-festival" type="button" aria-haspopup="dialog" aria-label="写真を拡大　食育フェスで記念撮影"><img src="training/festival.jpg" alt="食育のパネルや大きな釜を囲んで並ぶ参加者たち" width="1536" height="864" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">食育フェスで記念撮影</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-bread" type="button" aria-haspopup="dialog" aria-label="写真を拡大　揚げパンのブースで"><img src="training/bread.jpg" alt="揚げパンののぼりとパンが並ぶ調理台の前に立つ四人" width="1536" height="864" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">揚げパンのブースで</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-hike" type="button" aria-haspopup="dialog" aria-label="写真を拡大　登山研修での一枚"><img src="training/hike.jpg" alt="山からの景色を背に集まった社員たち" width="1706" height="960" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">登山研修での一枚</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-bbq" type="button" aria-haspopup="dialog" aria-label="写真を拡大　みんなでバーベキュー"><img src="training/bbq.jpg" alt="木々に囲まれたバーベキュー会場での集合写真" width="1477" height="1108" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">みんなでバーベキュー</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
-          <p class="jd-note">写真は藤江の調理現場や、これまでの研修・社内行事の様子です。研修内容や参加対象は職種・雇用形態・配属先などによって異なります。</p>
+          <p class="jd-kicker"><b>04</b>チーフ・サブチーフの研修</p><h3>後輩に、どう伝える？</h3>
+          <p>初めて大きな回転釜の前に立ったとき、どんなひと言があれば安心できたでしょうか。チーフ・サブチーフの研修では、後輩への教え方や、作業の進み具合を見ながらチームに指示を出す方法を学びます。</p>
+          <div class="jd-grid"><button class="jd-shot shot-kettle" type="button" aria-haspopup="dialog" aria-label="写真を拡大　回転釜で具材を混ぜる"><img src="newgrad/assets/kettle.webp" alt="大きな回転釜の前で、長いへらを使って調理するスタッフ" width="1112" height="1471" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">回転釜で具材を混ぜる</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-lids" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室で働く仲間たち"><img src="newgrad/assets/lids.webp" alt="鍋のふたを手に笑顔を見せる給食スタッフ" width="1170" height="1563" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室で働く仲間たち</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-crew" type="button" aria-haspopup="dialog" aria-label="写真を拡大　調理の合間に、チームで一枚"><img src="newgrad/assets/crew.webp" alt="白衣とエプロンを身につけた給食室のチーム" width="1074" height="664" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">調理の合間に、チームで一枚</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-team67" type="button" aria-haspopup="dialog" aria-label="写真を拡大　みんなで作った給食"><img src="newgrad/assets/team67.jpg" alt="料理の写真を手に並ぶ給食スタッフ" width="374" height="281" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">みんなで作った給食</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+          <p class="jd-note">写真は藤江の研修や給食現場の様子です。研修内容は職種・雇用形態・役職・配属先によって異なります。</p>
           <div class="jd-end"><button type="button" class="jd-open rc-pill rc-primary" aria-haspopup="dialog"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>研修アルバムを見る<small>16枚</small></button><a class="jd-next" href="#interviews">先輩の声を読む<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a class="jd-next" href="#threeTap">求人を探す<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
         </section>
       </div>
