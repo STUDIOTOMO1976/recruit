@@ -969,6 +969,31 @@ html{scroll-behavior:smooth}
 #fj28 #class27 .btn{white-space:normal;font-size:16px;margin:14px 0;min-height:48px;padding:8px 18px;text-align:center}
 #fj28 #class27 details{margin:2px 0 0}
 #fj28 #class27 .answer a{white-space:normal}
+#fj28 #class27 .salary27{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:18px 0 9px}
+#fj28 #class27 .salary27 a{color:#23415c;background:#fff;display:flex;flex-direction:column;gap:6px;border-radius:14px;padding:16px;line-height:1.65;font-size:15px;text-decoration:none}
+#fj28 #class27 .salary27 b{color:#05528e}
+#fj28 #class27 .salary27 strong{font-size:clamp(16px,3.9vw,19px);color:#06467c;letter-spacing:0}
+#fj28 #class27 .salary27 span{margin-top:auto;color:#005aa4;text-decoration:underline;font-weight:700}
+#fj28 #class27 .session27{margin:16px 0 0}
+#fj28 #class27 .entryActions27{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
+#fj28 #class27 .entryActions27 .btn{margin:0}
+#fj28 #nursery-frames{border-radius:22px;background:#fff7eb;padding:clamp(12px,3vw,32px);margin-top:26px}
+#fj28 #nursery-frames h3{margin:0 0 10px;color:#914107}
+#fj28 #nursery-frames .workshots{margin:18px 0 0}
+#fj28 #nursery-frames .film img{aspect-ratio:4/3;object-position:center}
+#fj28 #nursery-frames .cutouts{width:min(24%,116px);height:auto;float:right;margin:3px 0 6px 12px}
+#fj28 #nursery-frames .answer .workshots{clear:both}
+#fj28 #nursery-frames details{margin-top:18px}
+#fj28 #nursery-frames summary{color:#713406;line-height:1.6;min-height:48px}
+#fj28 #nursery-frames .answer{padding:10px}
+#fj28 #nursery .zoom-photo img{aspect-ratio:4/3;object-position:center}
+@media(max-width:640px){
+ #fj28 #nursery-frames .workshots{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #fj28 #nursery-frames .workshots>.film:first-child{grid-column:span 2}
+ #fj28 #nursery-frames .workshots>.film:first-child img{aspect-ratio:1.72}
+ #fj28 #nursery-frames .film span{font-size:12px;padding:4px 7px}
+ #fj28 #class27 .entryActions27 .btn{width:100%}
+}
 #fj28 #jobs .center.inset .btn{font-size:clamp(14px,4vw,16px);white-space:normal;padding:8px 15px}
 #fj28 .entry27{text-align:center;padding:10px 10px 0}
 #fj28 .entry27 a{display:inline-flex;align-items:center;justify-content:center;gap:.8em;min-height:44px;border-bottom:1px solid #bad6eb;font-weight:750;letter-spacing:.015em;font-size:clamp(13px,3.7vw,16px);line-height:1.5;color:#073f84;flex-wrap:wrap}
@@ -1294,7 +1319,7 @@ html{scroll-behavior:smooth}
     </div>
     <svg viewBox="0 0 1440 60" class="wave" preserveAspectRatio="none" aria-hidden="true"><path fill="white" d="M0 25Q165 70 400 28T805 22T1180 40T1440 12V61H0Z"/></svg>
   </section>
-  <div class="entry27"><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer" aria-label="2027年卒の応募はこちら　マイナビ2027（新しいタブ）">2027年卒の応募はこちら<span>マイナビ2027<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L9 15m0-10H4v15h15v-5"/></svg></span></a></div>
+  <div class="entry27"><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer" aria-label="2027年卒の応募はこちら　マイナビ2027（新しいタブ）">2027年卒の応募はこちら<span>マイナビ2027<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L9 15m0-10H4v15h15v-5"/></svg></span></a><br><a href="#class27" style="font-size:14px;color:#064981">2027年卒の初任給・応募時期を確認する</a></div>
   <div class="guide wrap"><h2 class="sr">新卒採用ガイド</h2>
   <nav class="shortcuts" aria-label="気になることから探す">
     <button type="button" class="shortcut mint" data-modal="quiz" aria-haspopup="dialog"><span class="guide-photo" aria-hidden="true" data-album="12"><img src="assets/lids.webp" alt="調理器具のふたを手に、給食室で笑顔を見せる仲間たち" width="1170" height="1563" loading="lazy" decoding="async"></span><span class="medal"><svg class="ico"><use href="#fj-quiz"/></svg></span><span><small>学校？ 保育園？</small>3問で仕事診断</span></button>
@@ -1358,12 +1383,12 @@ html{scroll-behavior:smooth}
     </div>
     <div class="job-panel" role="tabpanel" id="nursery" aria-labelledby="t-nursery" hidden>
       <div class="scene">
-        <button type="button" class="zoom-photo" data-album="3" aria-haspopup="dialog" aria-label="写真を開く　果物を一つずつ取り分ける"><img src="assets/fruit.webp" alt="みかんをトングで取り分ける調理スタッフ" width="1477" height="1108" loading="lazy"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button><p class="note center fruit-credit">写真は藤江の給食室での作業例です。</p>
-        <div class="capture"><a href="https://www.instagram.com/reel/DFJwXknBnbk/" class="video"><svg class="ico"><use href="#fj-play"/></svg>保育園の一日を動画で見る</a></div>
+        <button type="button" class="zoom-photo" data-nursery-photo="給食室から届いた、今日のお昼ごはん。" aria-haspopup="dialog" aria-label="写真を開く　保育園で給食を囲み、笑顔を見せる子どもたち" data-album="3"><img src="assets/nursery/08.webp" alt="保育園で給食を囲み、笑顔を見せる子どもたち" width="2047" height="1536" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button>
+        <div class="capture"><a href="https://www.instagram.com/reel/DFJwXknBnbk/" class="video"><svg class="ico"><use href="#fj-play"/></svg>保育園の一日を動画で見る</a><button class="plain" type="button" data-nursery-all aria-haspopup="dialog">写真を見る（全11枚）</button></div>
       </div>
       <div class="timeline">
         <h3>小さな一口に、成長に合った工夫を。</h3>
-        <p>同じにんじんでも、年齢によって大きさややわらかさが変わります。給食に加えて、午後のおやつもつくります。</p>
+        <p>にんじんをどのくらいの大きさに切るか、どこまでやわらかく煮るか。一人ひとりの成長に合わせて、給食と午後のおやつをつくります。</p>
         <ol>
           <li><b>8:00　出勤・準備</b>手洗いの後、献立や食数、作業の流れを確認。</li>
           <li><b>午前　下ごしらえ・調理</b>子どもたちの成長に合わせて食材を切り、加熱します。</li>
@@ -1373,11 +1398,19 @@ html{scroll-behavior:smooth}
       </div>
     </div>
     <p class="note center">一日の流れと時刻は一例です。配属先や献立により異なります。動画は公式Instagramで開きます。</p>
-    <div class="workshots" aria-label="給食室で働く仲間の写真">
+    <div class="workshots" id="school-frames" aria-label="給食室で働く仲間の写真">
       <button type="button" class="film" data-album="2" aria-haspopup="dialog" aria-label="写真を開く　大きな釜で、丁寧に調理"><img src="assets/cooking.webp" alt="長いへらを両手で持ち、具材を混ぜる調理スタッフ" width="1108" height="1477" loading="lazy"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>調理</span></button>
       <button type="button" class="film" data-album="4" aria-haspopup="dialog" aria-label="写真を開く　みんなで給食の準備"><img src="assets/rice.webp" alt="給食室で大きなボウルを囲むスタッフ" width="1108" height="1477" loading="lazy"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>準備</span></button>
       <button type="button" class="film" data-album="5" aria-haspopup="dialog" aria-label="写真を開く　給食室のチームで記念撮影"><img src="assets/crew.webp" alt="白衣と黄色いエプロンを着て給食室に集まった仲間たち" width="1074" height="664" loading="lazy"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>仲間</span></button>
     </div>
+    <section id="nursery-frames" aria-labelledby="nursery-life-title" hidden>
+      <h3 id="nursery-life-title">保育園の給食と食育</h3>
+      <p>だしの香りをかいだり、さやから豆を取り出したり。子どもたちが食材と出会う時間も、給食の仕事の一つです。</p>
+      <div class="workshots"><button type="button" class="film" data-nursery-photo="湯気がのぼると、どんな香りがするかな。" aria-haspopup="dialog" aria-label="写真を開く　子どもたちの前で湯気の上がるだしをこす様子"><img src="assets/nursery/10.webp" alt="子どもたちの前で湯気の上がるだしをこす様子" width="1600" height="1200" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>だしの香り</span></button><button type="button" class="film" data-nursery-photo="ごはんをおばけの形に。まわりに星を散らしました。" aria-haspopup="dialog" aria-label="写真を開く　笑顔のおばけの形に盛ったごはんと星形のにんじん"><img src="assets/nursery/04.webp" alt="笑顔のおばけの形に盛ったごはんと星形のにんじん" width="1530" height="1148" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>行事食</span></button><button type="button" class="film" data-nursery-photo="給食に入る豆を、自分の手でさやから出してみます。" aria-haspopup="dialog" aria-label="写真を開く　黄色いエプロンを着け、さやから豆を取り出す園児たち"><img src="assets/nursery/11.webp" alt="黄色いエプロンを着け、さやから豆を取り出す園児たち" width="1600" height="1200" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>豆むき</span></button></div>
+      <details><summary>ほかの献立や園の様子を見る（7枚）</summary>
+        <div class="answer"><img src="assets/nursery/garnish.webp" class="cutouts" alt="" width="1752" height="897" loading="lazy" decoding="async"><p>同じにんじんも、お花や星、音符に。子どもたちがひと口食べてみたくなるように、盛り付けを工夫します。</p><div class="workshots"><button type="button" class="film" data-nursery-photo="そぼろごはんに、にんじんの花を一輪。" aria-haspopup="dialog" aria-label="写真を開く　花形のにんじんをのせたそぼろごはんといちごのケーキ"><img src="assets/nursery/02.webp" alt="花形のにんじんをのせたそぼろごはんといちごのケーキ" width="1440" height="864" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>花のごはん</span></button><button type="button" class="film" data-nursery-photo="ハンバーグに、ケチャップで顔を描きました。" aria-haspopup="dialog" aria-label="写真を開く　顔を描いたハンバーグに野菜とごはんを添えた給食"><img src="assets/nursery/03.webp" alt="顔を描いたハンバーグに野菜とごはんを添えた給食" width="1530" height="1148" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>ハンバーグ</span></button><button type="button" class="film" data-nursery-photo="にんじんを音符と星の形に抜いて、にぎやかな一皿に。" aria-haspopup="dialog" aria-label="写真を開く　音符や星の形のにんじんがのったごはん"><img src="assets/nursery/05.webp" alt="音符や星の形のにんじんがのったごはん" width="1530" height="1148" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>音符と星</span></button><button type="button" class="film" data-nursery-photo="三日月のようなごはんに、動物の形のにんじん。" aria-haspopup="dialog" aria-label="写真を開く　動物の形のにんじんを添えたカレーライス"><img src="assets/nursery/06.webp" alt="動物の形のにんじんを添えたカレーライス" width="1536" height="1152" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>カレー</span></button><button type="button" class="film" data-nursery-photo="野菜の大きさや煮加減にも気を配ります。" aria-haspopup="dialog" aria-label="写真を開く　ごはんと煮物、汁物と果物を並べた保育園の給食"><img src="assets/nursery/07.webp" alt="ごはんと煮物、汁物と果物を並べた保育園の給食" width="1536" height="1112" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>煮物</span></button><button type="button" class="film" data-nursery-photo="季節を感じるひなまつり。園でのひとこまです。" aria-haspopup="dialog" aria-label="写真を開く　ひな人形を飾った部屋で色紙を手にした子どもたち"><img src="assets/nursery/09.webp" alt="ひな人形を飾った部屋で色紙を手にした子どもたち" width="1600" height="1200" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>ひなまつり</span></button><button type="button" class="film" data-nursery-photo="給食室のすぐそばで、子どもたちと顔を合わせます。" aria-haspopup="dialog" aria-label="写真を開く　給食室の前でボウルを受け渡す園児とスタッフ"><img src="assets/nursery/01.webp" alt="給食室の前でボウルを受け渡す園児とスタッフ" width="383" height="266" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>受け渡し</span></button></div></div>
+      </details>
+    </section>
     <div class="quiz-line"><button type="button" class="btn blue" data-modal="quiz" aria-haspopup="dialog"><svg class="ico"><use href="#fj-quiz"/></svg>3問で仕事診断</button>
     <a class="plain" href="../?from=newgrad#diagnosis">8問・20問の総合適職診断も試す</a></div>
   </section>
@@ -1451,8 +1484,16 @@ html{scroll-behavior:smooth}
     </details>
     <section id="class27" aria-labelledby="apply27Title">
       <h3 id="apply27Title">2027年卒の方へ</h3>
-      <p>2027年3月卒業予定の方は、マイナビ2027で募集条件をご確認ください。高校生の方は、学校を通じてご応募ください。</p>
+      <p class="until27">一般応募は2027年1月まで。<strong>2月以降は学校推薦のみ</strong>受け付けます。高校生の方は、時期を問わず学校を通じてご応募ください。</p>
+      <div class="salary27">
+        <a href="#school"><b>学校給食</b><strong>月給238,000～260,000円</strong>年間休日125日。仲間と声をかけ合い、クラスごとの給食を仕上げます。<span>学校の一日を見る ›</span></a>
+        <a href="#nursery"><b>保育園給食</b><strong>月給248,000～260,000円</strong>年間休日110日。成長に合わせたひと口や、季節のおやつをつくります。<span>保育園の一日を見る ›</span></a>
+      </div>
+      <p class="note">2027年卒の初任給です。諸手当を含み、配属先などにより異なります。</p>
+      <p class="session27" hidden>1月7日（木）16時から両国本社で、先輩社員と話せる説明会を開きます。説明は約40分。希望する方は当日の面接も可能です。</p>
+      <div class="entryActions27">
       <a class="btn blue" href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer" aria-label="マイナビ2027で応募する（新しいタブ）">マイナビ2027で応募する</a>
+      <a class="btn line" href="https://job.mynavi.jp/27/pc/corpinfo/displaySeminarList/index/?corpId=203111" target="_blank" rel="noopener noreferrer">説明会を選ぶ</a></div>
       <details><summary>学校推薦・高校生の方へ</summary><div class="answer"><p>学校推薦用の求人票があります。募集状況や応募方法は、学校の就職担当の先生または藤江の人事部にご相談ください。高校生の方は学校を通じてお申し込みください。</p><a href="tel:0356255817" class="plain">人事部　03-5625-5817</a></div></details>
     </section>
     <div class="center inset"><a class="btn blue" href="#event"><svg class="ico"><use href="#fj-cal"/></svg>2028年卒の説明会日程を見る</a></div>
@@ -1874,8 +1915,23 @@ trigger.addEventListener('click',()=>menuState(!menu.classList.contains('expande
 document.addEventListener('click',e=>{if(!trigger.contains(e.target))menuState(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('expanded')){menuState(false);trigger.focus()}});
 document.addEventListener('focusin',e=>{if(!one('#fj-head').contains(e.target))menuState(false)});
+const now27=Date.now();
+if(now27<Date.parse('2027-01-07T16:00:00+09:00'))one('.session27').hidden=false;
+if(now27>=Date.parse('2027-02-01T00:00:00+09:00')){
+  one('.entryActions27').hidden=true;
+  one('.until27').textContent='2027年卒の一般応募は終了しました。2月以降は学校推薦のみ受け付けています。学校の就職担当の先生にご相談ください。';
+  one('#class27 details').open=true;
+  all('a[href="#class27"]').forEach(a=>a.textContent='2027年卒の学校推薦');
+  const banner27=one('.entry27 a');
+  banner27.href='#class27';
+  banner27.removeAttribute('target');
+  banner27.removeAttribute('aria-label');
+  banner27.innerHTML='2027年卒の方へ<span>学校推薦のご案内</span>';
+}
 const workTabs=all('.tabs [role="tab"]');
 function choose(index){
+  one('#school-frames').hidden=index!==0;
+  one('#nursery-frames').hidden=index!==1;
   workTabs.forEach((tab,i)=>{
     tab.setAttribute('aria-selected',String(i===index));
     tab.tabIndex=i===index?0:-1;
@@ -1985,7 +2041,7 @@ const photoLabels=[
   '新卒入社式で、ミニーマウスと一緒に',
   '湯気の立つ大きな回転釜',
   '大きな釜で、丁寧に調理',
-  '果物を一つずつ取り分ける',
+  '給食室から届いた、今日のお昼ごはん。',
   'みんなで給食の準備',
   '給食室のチームで記念撮影',
   '職場を離れて、仲間と過ごす時間',
@@ -2010,14 +2066,20 @@ function updatePhoto(i){
   shot=(i+currentShots.length)%currentShots.length;
   const img=one('.album-photo');
   img.src=currentShots[shot].src;
+  img.style.objectFit=currentShots[shot].getAttribute('width')==='383'?'scale-down':'contain';
   img.alt=currentShots[shot].alt;
   one('.album-caption').textContent=currentLabels[shot];
   one('.album-counter').textContent=(shot+1)+' / '+currentShots.length;
 }
-function openAlbum(i,training=false){
+const nurseryButtons=all('button[data-nursery-photo]');
+function openAlbum(i,training=false,nursery=false){
   currentShots=training?trainingShots:shots;
   currentLabels=training?trainingLabels:photoLabels;
-  const title=training?'研修フォトアルバム':'藤江のフォトアルバム';
+  if(nursery){
+    currentShots=nurseryButtons.map(b=>b.querySelector('img'));
+    currentLabels=nurseryButtons.map(b=>b.dataset.nurseryPhoto);
+  }
+  const title=nursery?'保育園の給食と食育':training?'研修フォトアルバム':'藤江のフォトアルバム';
   modal.classList.add('with-photos');
   showContent('<h2 id="fj-modal-title" tabindex="-1">'+title+'</h2><figure><img class="album-photo" alt=""><figcaption class="album-caption" aria-live="polite"></figcaption></figure><div class="album-controls"><button type="button" class="prev-frame">前の写真</button><span class="album-counter" aria-live="polite"></span><button type="button" class="next-frame">次の写真</button></div>');
   updatePhoto(i);
@@ -2036,7 +2098,9 @@ function openAlbum(i,training=false){
 }
 trainingButtons.forEach((button,i)=>button.addEventListener('click',()=>openAlbum(i,true)));
 all('[data-open-training]').forEach(button=>button.addEventListener('click',()=>openAlbum(0,true)));
-all('button[data-album]:not([data-training-photo])').forEach(b=>b.addEventListener('click',()=>openAlbum(Number(b.dataset.album))));
+nurseryButtons.forEach((b,i)=>b.addEventListener('click',()=>openAlbum(i,false,true)));
+one('[data-nursery-all]').addEventListener('click',()=>openAlbum(0,false,true));
+all('button[data-album]:not([data-training-photo]):not([data-nursery-photo])').forEach(b=>b.addEventListener('click',()=>openAlbum(Number(b.dataset.album))));
 modal.addEventListener('keydown',ev=>{
   if(!modal.classList.contains('with-photos'))return;
   if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){
