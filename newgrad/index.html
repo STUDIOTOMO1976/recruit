@@ -1148,6 +1148,33 @@ html{scroll-behavior:smooth}
 #fj28 .td-copy h3{margin-block:4px 7px}
 }
 
+
+/* 先輩の声　取材特集 */
+#fj28 .fj-story{display:grid;grid-template-columns:39% 1fr;column-gap:6%;align-items:center;max-width:960px;margin-inline:auto}
+#fj28 .fj-title{grid-column:2;align-self:end}
+#fj28 .fj-story figure{grid-column:1;grid-row:1/3;position:relative;width:min(96%,322px);padding:10px;background:#fff;transform:rotate(-3deg);margin-inline:auto;box-shadow:0 7px 18px #a16e241c}
+#fj28 .fj-story figure:before{content:"";position:absolute;width:34%;top:-10px;left:33%;height:23px;background:repeating-linear-gradient(115deg,#ffd477 0 5px,#ffe6a1 5px 8px);transform:rotate(7deg);opacity:.94}
+#fj28 .fj-story img{width:100%}
+#fj28 .fj-story-text{grid-column:2;align-self:start}
+#fj28 .fj-story-text h3{font-size:clamp(21px,2.2vw,27px);margin:0 0 11px}
+#fj28 .fj-story-text h3 span{color:var(--blue);background:linear-gradient(transparent 78%,#ffd06e 78% 97%,transparent 97%)}
+#fj28 .fj-story-text .btn{width:fit-content;display:flex;margin:23px 0 4px;max-width:100%}
+#fj28 .fj-story-text .plain{font-size:14px}
+#fj28 .fj-story-text .plain svg{width:16px}
+#fj28 .fj-colleagues{display:grid;grid-template-columns:1fr 1.04fr;gap:8%;align-items:center;margin:42px auto 0;padding-top:42px;border-top:1px dashed #e9cba3;max-width:960px}
+#fj28 .fj-colleagues .support{display:block;margin:0;padding:0;border:0}
+#fj28 .fj-colleagues .support>div+div{margin-top:26px}
+@media(max-width:760px){
+ #fj28 .fj-story{display:flex;flex-direction:column;gap:26px}
+ #fj28 .fj-story figure{width:min(82%,264px);padding:8px}
+ #fj28 .fj-title,#fj28 .fj-story-text{align-self:center}
+ #fj28 .fj-title h2{margin-top:3px}
+ #fj28 .fj-story-text h3{text-align:center}
+ #fj28 .fj-story-text p+p{margin-top:8px}
+ #fj28 .fj-story-text .btn{padding-inline:16px;margin:20px auto 6px;font-size:clamp(14px,4vw,16px)}
+ #fj28 .fj-story-text .plain{display:flex;justify-content:center;font-size:clamp(12.5px,3.6vw,14px)}
+ #fj28 .fj-colleagues{grid-template-columns:1fr;gap:12px;margin-top:24px;padding-top:22px}
+}
 </style>
 </head><body>
 
@@ -1306,22 +1333,26 @@ html{scroll-behavior:smooth}
   </section>
   <section class="people section" id="people">
     <div class="wrap">
-      <div class="intro">
-        <figure class="group"><button type="button" class="zoom-photo" data-album="6" aria-haspopup="dialog" aria-label="写真を開く　職場を離れて、仲間と過ごす時間"><img src="assets/friends.webp" alt="緑に囲まれた屋外での仲間との集合写真" width="1280" height="960" loading="lazy"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button><div class="friends-pair"><button type="button" class="zoom-photo" data-album="16" aria-haspopup="dialog" aria-label="写真を開く　秋の味覚を楽しむひととき"><img src="assets/muscat.webp" alt="みずみずしいぶどうを手に笑顔を見せる3人" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg><b class="sr">拡大</b></span></button><button type="button" class="zoom-photo" data-album="17" aria-haspopup="dialog" aria-label="写真を開く　お出かけ先での昼ごはん"><img src="assets/lunch.webp" alt="木陰で魚の串焼きを手にする2人の仲間" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg><b class="sr">拡大</b></span></button></div><figcaption>研修やイベントで、配属先を越えたつながりも。</figcaption></figure>
-        <div>
-          <p class="eyebrow">OUR PEOPLE</p><h2>先輩の声</h2>
-          <h3>最初に任された料理は？</h3>
-          <p>ある学校給食の先輩は、食材の検品や下ごしらえからスタート。入社1か月でサラダ、3か月でみそ汁を担当し、その後は揚げ物も任されました。</p>
-          <p>新しい作業は、先輩が手本を見せ、実際にやってみるところまで見守ってくれたそうです。</p>
-          <p class="note">2026年入社の社員の体験談を要約。担当や時期は一例です。</p>
-          <a class="plain" href="https://job.mynavi.jp/28/pc/search/corp203111/premium.html">マイナビ2028で先輩2人の取材記事を読む</a>
+      <div class="fj-story">
+        <div class="fj-title"><p class="eyebrow">OUR PEOPLE</p><h2>先輩の声</h2></div>
+        <figure>
+          <img src="interview/images/together.webp" width="240" height="180" loading="lazy" alt="ふーぴょんと一緒に手を振る横山さん、玉川さん、奥野さん">
+        </figure>
+        <div class="fj-story-text">
+          <h3>はじめての<span>給食室。</span></h3>
+          <p>50リットルの釜で、初めてのみそ汁作り。玉川さんと奥野さんの1年目を、ふたりを支える人事の横山さんの話とともに紹介します。</p>
+          <a href="interview/" class="btn blue">3人のインタビューを読む<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          <a class="plain" href="https://job.mynavi.jp/28/pc/corpinfo/displayPremium/index?corpId=203111&amp;optNo=1752602" target="_blank" rel="noopener noreferrer">詳しくはこちら（マイナビ2028）<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14M9 5H4v15h15v-5"/></svg></a>
         </div>
       </div>
-      <div class="support">
+      <div class="fj-colleagues">
+        <figure class="group"><button type="button" class="zoom-photo" data-album="6" aria-haspopup="dialog" aria-label="写真を開く　職場を離れて、仲間と過ごす時間"><img src="assets/friends.webp" alt="緑に囲まれた屋外での仲間との集合写真" width="1280" height="960" loading="lazy"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button><div class="friends-pair"><button type="button" class="zoom-photo" data-album="16" aria-haspopup="dialog" aria-label="写真を開く　秋の味覚を楽しむひととき"><img src="assets/muscat.webp" alt="みずみずしいぶどうを手に笑顔を見せる3人" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg><b class="sr">拡大</b></span></button><button type="button" class="zoom-photo" data-album="17" aria-haspopup="dialog" aria-label="写真を開く　お出かけ先での昼ごはん"><img src="assets/lunch.webp" alt="木陰で魚の串焼きを手にする2人の仲間" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg><b class="sr">拡大</b></span></button></div><figcaption>研修やイベントで、配属先を越えたつながりも。</figcaption></figure>
+        <div class="support">
         <div><h3>配属先が違っても、同期と学べる。</h3><p>社内の研修機関「FUJINOE CAREER COLLEGE」では、包丁の使い方や衛生管理を実習で学びます。現場で悩んだら、若手の先輩が務めるメンターや研修担当者に相談できます。</p>
           <a class="plain" href="#training">新卒研修の一年を見る</a></div>
         <div><h3>その先に、どんな道がある？</h3><p>入社2年後を目安に、副責任者のサブチーフを目指せます。現場をまとめるチーフや、資格を活かして学校栄養士や本社栄養士として働く道もあります。</p>
           <a class="plain" href="../#interviews">社員インタビューを読む</a></div>
+      </div>
       </div>
       <details class="stories"><summary>給食室から広がる、先輩たちのキャリア</summary><div class="answer">
       <p><b>現場のリーダーへ</b><br>サブチーフが作業の進み具合を見ながら仲間を支え、チーフは衛生管理から人員配置まで給食室全体をまとめます。</p>
