@@ -173,6 +173,14 @@ h2 span{background:linear-gradient(transparent 77%,#ffe3a6 77% 96%,transparent 9
 @media(min-width:761px){.story h2 br{display:none}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
+<style>
+#fj-visits{grid-column:1/-1;flex-basis:100%;font-size:14px;line-height:1.7;letter-spacing:.02em;text-align:center}
+#fj-visits[hidden]{display:none!important}
+#fj-visits strong{display:inline-block;white-space:nowrap;margin-inline-start:.5em;font:700 1.25rem/1.4 "Hiragino Sans",Meiryo,sans-serif;font-variant-numeric:tabular-nums}
+#fj-visits span{display:block;margin-top:3px;font-size:13px;font-weight:400}
+@media print{#fj-visits{display:none!important}}
+</style>
+<script defer src="../../visitors.js"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -278,6 +286,7 @@ h2 span{background:linear-gradient(transparent 77%,#ffe3a6 77% 96%,transparent 9
   <a href="../#people">先輩の声に戻る</a>
   <a href="../#jobs">募集要項</a>
   <a href="../#event">説明会の日程</a>
+  <div id="fj-visits" data-visitors="newgrad" hidden>新卒採用の累計訪問者数<strong></strong><span>2026年12月26日から、同じブラウザは1人として集計</span></div>
 </footer>
 </body>
 </html>
