@@ -1024,9 +1024,9 @@ body{background:white;letter-spacing:.02em;padding:0;line-height:1.8}
 .rc-block{padding-block:var(--space)}
 .rc-tint{background:#fbf3e6}
 .rc-warm{background:#fff3e8}
-.rc-bar a,.rc-hero a,.rc-first a,.rc-pill,.rc-back,footer a,.rc-people a,.rc-tools a{text-decoration:none}
-.rc-bar,.rc-actions,.rc-brand,.rc-nav,.rc-nav a,.rc-pill,.rc-cta,.rc-album,#newgrad,#newgrad span,.rc-tools,.rc-tools a,.rc-go,#applyNow,#openGuideSheet,.rc-back,.rc-people button span{display:flex;align-items:center;justify-content:center}
-.rc-bar button,.rc-hero button,.rc-first button,.rc-people button,#rcAlbum button,.rc-go button{color:inherit;background:none;font-weight:700;padding:0}
+.rc-bar a,.rc-hero a,.rc-first a,.rc-pill,.rc-back,footer a,.rc-tools a{text-decoration:none}
+.rc-bar,.rc-actions,.rc-brand,.rc-nav,.rc-nav a,.rc-pill,.rc-cta,.rc-album,#newgrad,#newgrad span,.rc-tools,.rc-tools a,.rc-go,#applyNow,#openGuideSheet,.rc-back{display:flex;align-items:center;justify-content:center}
+.rc-bar button,.rc-hero button,.rc-first button,#rcAlbum button,.rc-go button{color:inherit;background:none;font-weight:700;padding:0}
 #top{position:sticky;top:0;padding:0;background:#fff;box-shadow:0 1px 0 #69331416;z-index:2000}
 .rc-bar{width:min(94%,1370px);margin:auto;height:var(--head);gap:clamp(14px,3vw,56px);justify-content:space-between;position:relative}
 .rc-brand{--navy:#073e89;--blue:#0667ca;flex:none;gap:6px;color:var(--navy);font-weight:900;font-size:clamp(20px,1.86vw,26px);line-height:1.35;letter-spacing:.07em;-webkit-text-stroke:.02em}
@@ -1050,7 +1050,7 @@ body{background:white;letter-spacing:.02em;padding:0;line-height:1.8}
 .rc-picture{position:absolute;inset:0 0 0 auto;width:56%;z-index:-1;border-radius:23% 0 0 25% / 57% 0 0 41%;overflow:hidden;box-shadow:-9px 0 0 #fff9,-16px 0 0 #f5ac5580;background:#ffe6c4}
 .rc-picture picture{display:block;width:100%;height:100%}
 .rc-picture img{width:100%;height:100%;object-fit:cover;object-position:50% 61%;display:block}
-.rc-hero .rc-album,.rc-people button span{position:absolute;left:50%;transform:translateX(-50%);bottom:8%;color:white;font-size:clamp(.88rem,1.16vw,1.18rem);background:#452817e0;gap:.6em;line-height:1.4;border-radius:60px;border:1px solid #ffffffb3;min-height:44px;padding:10px 19px;white-space:nowrap;backdrop-filter:blur(5px)}
+.rc-hero .rc-album{position:absolute;left:50%;transform:translateX(-50%);bottom:8%;color:white;font-size:clamp(.88rem,1.16vw,1.18rem);background:#452817e0;gap:.6em;line-height:1.4;border-radius:60px;border:1px solid #ffffffb3;min-height:44px;padding:10px 19px;white-space:nowrap;backdrop-filter:blur(5px)}
 .rc-copy{margin-left:max(7vw,calc((100vw - 1660px)/2));padding:3.7vw 0 5.2vw;max-width:39%}
 .rc-category{background:var(--blue);color:#fff;font-weight:800;display:inline-block;margin:0;font-size:clamp(15px,1.26vw,22px);line-height:1.35;letter-spacing:.1em;padding:.32em .87em;border-radius:8px}
 #rcTitle{font-weight:900;font-size:clamp(46px,5.18vw,106px);color:var(--navy);line-height:1.34;white-space:nowrap;margin:.27em 0 .34em;letter-spacing:.038em;-webkit-text-stroke:.035em;paint-order:stroke fill}
@@ -1202,13 +1202,13 @@ body .jobActions .btn.light{max-width:none}
 #moreContents .careerReel{background:var(--pale);color:var(--navy);border:0;border-radius:99px}
 #moreContents .careerCopy>a:not(.careerReel){color:var(--deep);text-decoration:underline;text-underline-offset:.3em}
 #rcFit{margin-top:28px}
-.rc-people{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;margin-bottom:34px}
-.rc-people button{position:relative;display:block}
-.rc-people button img{width:100%;height:auto;border-radius:24px;display:block}
-.rc-people a{display:grid;grid-template-columns:1fr auto;gap:3px 12px;align-items:center;color:var(--navy);border-bottom:1px dashed #ddc6a3;padding:19px 0;line-height:1.65}
-.rc-people a span{font-weight:800;color:#bd4400;font-size:.88rem}
-.rc-people a strong{font-size:clamp(1.03rem,1.38vw,1.3rem)}
-.rc-people a svg{grid-area:1/2/3/3}
+
+
+
+
+
+
+
 #rcApply{max-width:890px}
 #applyFlow,#askStaff{margin:0;background:none;padding:0;box-shadow:none;border:0}
 #applyFlow .flowWrap{max-width:none;gap:0}
@@ -1216,7 +1216,7 @@ body .jobActions .btn.light{max-width:none}
 #applyFlow .flowStep+.flowStep{border-top:1px solid var(--line);border-radius:0}
 #applyFlow .stepNum{background:#ffeed6;color:var(--blue);font:bold 1.22rem Arial;border-radius:50%;width:54px;flex:0 0 54px;height:54px}
 #applyFlow .stepBody p,#askStaff .miniFaq p{font-size:1rem;color:var(--ink);line-height:1.9}
-#applyFlow .textLink,.rc-people a svg{color:var(--deep)}
+#applyFlow .textLink{color:var(--deep)}
 #askStaff{padding-top:var(--space)}
 #askStaff .miniFaq{gap:0;margin:0 auto 28px}
 #askStaff .miniFaq details{padding:8px 0;background:none;border:none;border-radius:0;border-bottom:1px solid var(--line)}
@@ -1251,7 +1251,7 @@ footer small{color:#70533d}
  .rc-primary:hover{background:#b63e00}
  .rc-search:hover{background:#b63e00}
  .rc-alt:hover{background:#fff1df}
- :is(.rc-tools,footer,.rc-people) a:hover,#openGuideSheet:hover{color:#89320a;text-decoration:underline;text-underline-offset:4px}
+ :is(.rc-tools,footer) a:hover,#openGuideSheet:hover{color:#89320a;text-decoration:underline;text-underline-offset:4px}
 }
 /* Tablet, phone and compact landscape screens */
 @media(max-width:1080px){
@@ -1297,9 +1297,9 @@ footer small{color:#70533d}
  #moreContents .careerCard{gap:8px;padding:15px}
  #moreContents .careerCopy h3{font-size:1rem}
  #moreContents .careerArt{width:21%;flex-basis:21%}
- .rc-people{grid-template-columns:1fr 1.15fr;gap:4%}
- .rc-people a{padding:11px 0}
- .rc-people a strong{font-size:1rem}
+
+
+
  #applyNow p{font-size:.91rem}
 }
 @media(max-width:720px){
@@ -1385,10 +1385,10 @@ footer small{color:#70533d}
  #moreContents .careerArt{width:25%;flex-basis:25%;align-self:start;margin-top:10px}
  #moreContents .careerCopy h3{font-size:clamp(15px,4.2vw,18px)}
  #moreContents .careerTraits{font-size:13px}
- .rc-people{grid-template-columns:1fr;gap:10px;margin-bottom:22px}
- .rc-people a{padding:16px 0}
- .rc-people .rc-note{margin-top:13px}
- .rc-people button span{bottom:6%;min-height:39px;font-size:13px}
+
+
+
+
  #applyFlow .flowStep{gap:12px;padding:18px 0}
  #applyFlow .stepNum{width:40px;height:40px;flex-basis:40px;font-size:16px}
  #applyFlow .stepBody p,#askStaff .miniFaq p,#askStaff .miniFaq summary{font-size:15px;line-height:1.75}
@@ -1498,7 +1498,7 @@ body:is(.resumeMode,.diagnosisResultMode) .fj-sites{display:none}
 
 /* 中途・パート採用 */
 .fj-sites [aria-current] span{border-left-color:#ffe3be99}
-.rc-picture .rc-album,.rc-people button span{border-color:#fff8ecbf}
+.rc-picture .rc-album{border-color:#fff8ecbf}
 #threeTap .rc-finder{box-shadow:0 5px 16px #84441009}
 #threeTap .rc-fields select,#salaryCalc .salaryFields select,#searchJob .searchFields select{background-color:#fffdfa}
 #threeTap :is(select,input):focus-visible,#resume .field :is(select,input,textarea):focus-visible{outline:3px solid #d16726;outline-offset:2px}
@@ -1516,11 +1516,11 @@ footer{background:#fffdf9}
 .jd-guide .jd-intro{display:grid;grid-template-columns:30% minmax(0,1fr);align-items:center;gap:clamp(20px,3.5vw,52px);border-radius:22px;background:#fff5e7;overflow:hidden;margin-bottom:22px}
 .jd-guide .jd-intro img{width:100%;height:100%;min-height:0;max-height:420px;object-fit:cover;object-position:center 40%;display:block}
 .jd-guide .jd-intro .jd-copy{padding:clamp(20px,3vw,40px) clamp(20px,3vw,40px) clamp(20px,3vw,40px) 0}
-.jd-guide :is(.jd-copy,.jd-stories){line-height:1.9;font-size:1rem;text-align:left;overflow-wrap:anywhere}
+.jd-guide .jd-copy{line-height:1.9;font-size:1rem;text-align:left;overflow-wrap:anywhere}
 .jd-guide details .jd-copy{padding:18px 0 14px;border-top:1px solid var(--line)}
 .jd-guide h3{color:#ae3b00;font-size:1.05em;line-height:1.6;margin:0 0 6px}
 .jd-guide p+h3{margin-top:1.15em}
-.jd-guide :is(.jd-copy,.jd-stories) p{margin:0}
+.jd-guide .jd-copy p{margin:0}
 .jd-guide ol{margin:0;padding-left:1.6em}
 .jd-guide li+li{margin-top:.4em}
 .jd-guide li::marker{color:#a2410b;font-weight:800}
@@ -1528,64 +1528,167 @@ footer{background:#fffdf9}
 .jd-guide .jd-links a{display:inline-flex;align-items:center;gap:.4em;min-height:44px;color:#b54000;font-weight:800;line-height:1.6;text-decoration:underline;text-underline-offset:.28em}
 .jd-guide .jd-links a[href^="#"]::after{content:"→"}
 .jd-guide .jd-links a:hover{color:#64311d}
-.jd-guide .jd-stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:10px 0 16px}
-.jd-guide .jd-stories article{padding:clamp(16px,2vw,24px);border-radius:14px;background:#fff7ec}
-.jd-guide .jd-stories article:target{outline:2px solid #bb500e;outline-offset:-2px}
-.jd-message{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:8px min(2vw,28px);padding:10px 0 clamp(24px,2.6vw,36px);font-weight:650;line-height:1.65}
-.jd-message p:first-child{grid-column:1/-1;font-size:clamp(14px,1.45vw,18px);letter-spacing:.08em;color:var(--deep)}
-.jd-message p span{display:inline-block}
-.jd-guide .jd-message h3{font-size:clamp(32px,4.2vw,54px);line-height:1.3;letter-spacing:.02em;font-weight:900;color:var(--navy);margin:0}
-.jd-message h3 span{color:var(--blue)}
-.jd-message p:last-child{font-size:clamp(16px,1.75vw,22px);letter-spacing:.045em}
-.jd-message p:last-child::before{content:"";display:inline-block;width:clamp(40px,8vw,105px);height:1px;vertical-align:middle;margin-right:min(2.5vw,35px);background:#ea974f}
-@media(max-width:900px){
- .jd-message{grid-template-columns:1fr;gap:7px;text-align:center;padding:5px 0 22px}
- .jd-message p:first-child{font-size:clamp(13px,3.55vw,16px);letter-spacing:.02em}
- .jd-guide .jd-message h3{font-size:clamp(25px,8.1vw,42px);padding-left:.42em}
- .jd-message p:last-child{font-size:clamp(14px,4vw,18px);letter-spacing:.02em}
- .jd-message p:last-child::before{display:none}
+/* 研修と先輩インタビュー */
+.jd-nav,.jd-end{display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
+.jd-nav{border-block:1px solid var(--line);padding:7px 0}
+.jd-nav a{font-size:15px;line-height:1.45;min-height:46px;font-weight:750;padding:7px clamp(12px,2vw,26px);display:flex;align-items:center;justify-content:center;gap:10px;color:var(--navy);text-decoration:none}
+.jd-nav a:after{content:"";width:7px;height:7px;border:solid var(--blue);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.jd-nav a:hover,.jd-jump:hover{text-decoration:underline;text-underline-offset:.3em}
+.jd-end{margin:24px auto 12px;gap:12px 32px}
+.jd-next{display:inline-flex;align-items:center;gap:9px;color:var(--deep);font-weight:750;font-size:15px;min-height:44px;text-underline-offset:.28em;line-height:1.6}
+.jd-next .rc-ico{width:1.15em}
+.jd-next:hover{color:var(--navy)}
+.jd-jump{display:flex;align-items:center;gap:14px;color:var(--navy);font-weight:750;min-height:75px;text-decoration:none}
+.jd-jump svg:last-child{color:var(--blue);margin-left:auto}
+.jd-note{color:#72523e;font-size:14px;line-height:1.75}
+#interviews{margin:0 auto 44px}
+#interviews .jd-nav{border-top:0;padding-top:0}
+#interviews .rc-heading{margin-bottom:12px}
+#interviews .jd-note{margin:15px 0 0;text-align:center}
+.jd-stories{display:grid;grid-template-columns:1fr 1fr;gap:12px clamp(24px,5vw,72px);padding-top:14px}
+.jd-story{padding:22px clamp(4px,1vw,20px) 26px;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.jd-story:target{background:#fff8ee;border-radius:20px;outline:2px solid #fa8937;outline-offset:6px}
+.jd-person{display:flex;align-items:center;gap:clamp(15px,2vw,30px);color:var(--navy)}
+.jd-person img{width:37%;max-width:185px;height:auto;display:block;flex:none}
+.jd-person p{margin:0 0 7px;color:var(--deep);font-size:15px;line-height:1.55;font-weight:800;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.jd-person p:before{content:"";width:24px;height:3px;background:var(--orange-icon);border-radius:5px}
+.jd-person h3{font-size:clamp(19px,1.82vw,25px);margin:0;letter-spacing:.015em;line-height:1.45}
+.jd-story h4,.jd-training h4{color:var(--navy);font-size:clamp(18px,1.55vw,22px);line-height:1.5;letter-spacing:.02em;margin:18px 0 7px}
+.jd-story h4:before{content:"Q.";font:800 1.15em/1.15 Arial;color:var(--blue);margin-right:.5em}
+.jd-story>p{line-height:1.9;margin:0}
+.jd-guide details .jd-training{padding-top:0;border:0}
+.jd-cover{display:grid;grid-template-columns:45% 52%;column-gap:3%;background:linear-gradient(120deg,#fff7e9,#ffead2);padding:clamp(24px,3.5vw,50px) 3.8%;border-radius:20px;align-items:center}
+.jd-cover .jd-message{align-self:end;line-height:1.65;font-weight:750;color:var(--navy)}
+.jd-message p:first-child{color:var(--deep);font-size:clamp(14px,1.35vw,18px);word-break:keep-all}
+.jd-guide .jd-message h3{font-size:min(3.69vw,49px);font-weight:900;line-height:1.35;margin:.18em 0;letter-spacing:.015em;color:var(--navy);white-space:nowrap}
+.jd-message h3 span{color:var(--blue);background:linear-gradient(transparent 77%,#ffd185 77% 94%,transparent 94%)}
+.jd-message p:last-child{font-size:clamp(16px,1.63vw,21px)}
+.jd-action{align-self:start;margin-top:26px}
+.jd-open small{color:#fff;font-weight:750;border-left:1px solid #ffffffa6;padding-left:10px;margin-left:2px}
+.jd-shot{position:relative;display:block;min-width:0;width:100%;height:100%;background:var(--pale);border-radius:16px;overflow:hidden;padding:0;cursor:zoom-in}
+.jd-shot img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.jd-shot .rc-ico{position:absolute;right:9px;bottom:9px;color:white;background:#362113af;width:32px;height:32px;padding:5px;border:1px solid #fff9;border-radius:50%}
+.jd-shot:hover .rc-ico,.jd-shot:focus-visible .rc-ico{background:var(--blue)}
+.jd-cover .jd-shot{grid-column:2;grid-row:1/3;aspect-ratio:1.5;align-self:center;height:auto;border-radius:18% 5% 19% 5%;box-shadow:6px 8px 0 #ffa558}
+.jd-cover .jd-shot .rc-ico{right:3.5%;top:5%;bottom:auto}
+.jd-training .jd-nav{border-top:0}
+.jd-training section{scroll-margin-top:6px;padding:clamp(30px,3.8vw,56px) 1.8%}
+.jd-training section+section{border-top:1px solid var(--line)}
+.jd-training .jd-kicker{display:flex;align-items:center;gap:12px;color:var(--deep);font-size:15px;line-height:1.35;font-weight:800;letter-spacing:.045em}
+.jd-kicker b{font:italic 800 24px/1.15 Arial;letter-spacing:0;color:var(--blue)}
+.jd-training .jd-kicker:after{content:"";width:36px;height:2px;background:#ffab62}
+.jd-guide .jd-training section h3{color:var(--navy);font-size:clamp(21px,2vw,29px);line-height:1.5;margin:11px 0 13px;letter-spacing:.012em}
+.jd-chapter{display:grid;grid-template-columns:44% 51%;align-items:center;gap:5%}
+.jd-chapter.jd-flip{grid-template-columns:51% 44%}
+.jd-flip .jd-duo{grid-area:1/1}
+.jd-guide .jd-chapter p+p{margin-top:9px}
+.jd-chapter .jd-next{margin-top:10px}
+.jd-duo,.jd-trio,.jd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,1vw,14px)}
+.jd-duo{aspect-ratio:1.48}
+.jd-prep{grid-template-columns:1.6fr 1fr;aspect-ratio:2.05}
+.jd-prep .shot-greens{align-self:center;aspect-ratio:4/3;height:auto}
+.jd-field{aspect-ratio:1.55}
+.shot-practice img{object-position:50% 24%}
+.shot-meal img{object-position:50% 54%}
+.shot-report img{object-position:50% 60%}
+.jd-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%;margin-top:24px}
+.jd-floor{display:grid;grid-template-columns:58% 1fr;align-items:center;gap:4%;margin-top:clamp(24px,3.25vw,48px);background:#fff6e9;border-radius:18px;padding:2.7%}
+.jd-floor h4{margin-top:0}
+.jd-trio{grid-template-columns:1.35fr 1fr 1fr;aspect-ratio:2.7}
+.shot-fruit img{object-position:68% 50%}
+.jd-training .jd-meet{padding-bottom:8px}
+.jd-meet h3+p{max-width:50em}
+.jd-grid{margin:23px 0 12px}
+.jd-grid .jd-shot{height:auto;aspect-ratio:16/9}
+.jd-grid .shot-bbq img{object-position:50% 78%}
+#rcAlbum.jd-view{width:min(95vw,900px);max-height:98dvh}
+#rcAlbum.jd-view #rcPhoto{height:min(136vw,calc(96dvh - 176px))}
+#rcAlbum.jd-view #rcCaption{font-weight:650}
+@media(min-width:761px) and (max-width:980px){
+ .jd-training section{padding-inline:0}
+ .jd-chapter,.jd-chapter.jd-flip{grid-template-columns:1fr 1fr;gap:3%}
+ .jd-open{font-size:14px;min-height:48px;padding:10px 15px}
+ .jd-action{margin-top:14px}
+ .jd-message p:last-child{font-size:15px}
+ .jd-nav a{padding-inline:12px;gap:7px}
+ .jd-story>p,.jd-training{font-size:15px}
+ .jd-floor{grid-template-columns:50% 1fr}
+ .jd-trio{aspect-ratio:2}
 }
-.jd-practice,.jd-roles{display:grid;gap:clamp(18px,3vw,38px)}
-.jd-practice{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start}
-.jd-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(9px,1vw,14px)}
-.jd-shot{position:relative;display:block;overflow:hidden;width:100%;border-radius:16px;padding:0;background:#fff0dd;color:white;cursor:zoom-in}
-.jd-shot img{display:block;width:100%;height:auto;aspect-ratio:6/7;object-fit:cover;object-position:50% 46%}
-.jd-pair .jd-shot img{aspect-ratio:5/8;object-position:50% 61%}
-.jd-shot span{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;padding:34px 14px 12px;gap:4px;background:linear-gradient(transparent,#2d160ad9);font-size:clamp(13px,1.2vw,16px);font-weight:800;line-height:1.4}
-.jd-shot svg{width:25px;height:25px;padding:4px;border-radius:50%;background:#fff;color:var(--deep)}
-.jd-shot:hover svg,.jd-shot:focus-visible svg{background:var(--blue);color:white}
-.jd-guide .jd-practice h3{margin:14px 0 5px;font-size:clamp(18px,1.7vw,23px);color:var(--navy);line-height:1.45}
-.jd-practice h3 span{display:inline-block;color:var(--blue)}
-.jd-roles{grid-template-columns:minmax(0,9fr) minmax(0,10fr);align-items:center;margin-top:24px}
-.jd-roles .jd-brief{background:#fff6e9;border-radius:16px;padding:clamp(16px,2vw,26px)}
-.jd-brief h3:nth-of-type(2){border-top:1px solid var(--line);padding-top:15px;margin-top:12px}
-.jd-roles .jd-pair .jd-shot img{aspect-ratio:3/4}
-.jd-guide .jd-roles .jd-links{margin-top:4px;line-height:1.5}
-#rcAlbum.jd-view{width:min(95vw,max(320px,52dvh));max-height:98dvh}
-#rcAlbum.jd-view #rcPhoto{height:min(169vw,calc(98dvh - 165px))}
-@media(max-width:900px){
- .jd-practice,.jd-roles{grid-template-columns:1fr}
- .jd-shot img{aspect-ratio:1;object-position:50% 44%}
- .jd-pair .jd-shot img{aspect-ratio:4/5}
- .jd-shot span{padding:32px 9px 9px}
+@media(max-width:760px){
+ .jd-nav{display:grid;grid-template-columns:1fr 1fr;padding:6px 0}
+ .jd-nav a{font-size:14px;letter-spacing:0;padding:5px 2px;gap:6px}
+ .jd-nav a:after{width:6px;height:6px}
+ .jd-end{gap:10px 18px;margin-top:19px}
+ .jd-next{font-size:14px;gap:4px}
+ .jd-jump{font-size:15px;min-height:69px;gap:10px}
+ .jd-note{font-size:13px}
+ #interviews .jd-nav{display:flex;gap:0 17px}
+ #interviews .jd-nav a{font-size:13px;gap:5px;padding-inline:0}
+ .jd-stories{display:block;padding:0}
+ .jd-story{padding:22px 5px 24px}
+ .jd-story:target{outline-offset:3px}
+ .jd-person{gap:5%}
+ .jd-person img{width:34%;max-width:136px}
+ .jd-person p{font-size:14px;margin-bottom:4px;gap:6px}
+ .jd-person p:before{width:18px}
+ .jd-person h3{font-size:clamp(17px,4.8vw,21px);letter-spacing:0}
+ .jd-story h4,.jd-training h4{font-size:clamp(16px,4.6vw,19px);margin:14px 0 6px}
+ .jd-story>p{font-size:15px}
+ .jd-cover{display:flex;flex-direction:column;gap:18px;text-align:center;border-radius:15px;padding:23px 0 26px}
+ .jd-cover .jd-message,.jd-action{align-self:center}
+ .jd-message p:first-child{font-size:clamp(13px,3.5vw,16px);letter-spacing:0;line-height:1.55}
+ .jd-guide .jd-message h3{font-size:clamp(24px,8vw,43px);padding-left:.4em}
+ .jd-message p:last-child{font-size:clamp(14px,4vw,18px)}
+ .jd-cover .jd-shot{width:min(91%,440px);box-shadow:4px 5px 0 #ffae60}
+ .jd-action{margin-top:4px}
+ .jd-open,.jd-end button{font-size:15px;min-height:48px;padding:10px 16px}
+ .jd-shot .rc-ico{width:27px;height:27px;padding:4px;right:5px;bottom:5px}
+ .jd-shot{border-radius:12px}
+ .jd-training section{padding:27px 0}
+ .jd-chapter,.jd-chapter.jd-flip,.jd-floor{display:flex;flex-direction:column;gap:13px;align-items:stretch}
+ .jd-training .jd-kicker{gap:9px;font-size:14px}
+ .jd-kicker b{font-size:21px}
+ .jd-guide .jd-training section h3{font-size:clamp(18px,4.8vw,23px);margin:8px 0 10px}
+ .jd-chapter .jd-next{margin:3px 0 -5px}
+ .jd-topics{grid-template-columns:1fr;gap:26px;margin-top:18px}
+ .jd-floor{padding:14px}
+ .jd-floor h4{margin-top:0}
+ .jd-trio{aspect-ratio:2.2;grid-template-columns:1fr 1fr 1fr}
+ .jd-grid{grid-template-columns:1fr;gap:12px;margin-top:17px}
+ .jd-meet .jd-end button{margin:0 8%}
+ #rcAlbum.jd-view h2{font-size:16px}
 }
-@media(min-width:571px) and (max-width:900px){
- .jd-practice>div:first-child{display:grid;grid-template-columns:44% 1fr;gap:20px;align-items:center}
- .jd-pair .jd-shot img{aspect-ratio:1}
+@media(max-width:385px){
+ #interviews .jd-nav{display:grid;grid-template-columns:1fr 1fr;gap:0}
+ .jd-person h3{font-size:16px}
+ .jd-meet .jd-end button{margin-inline:0}
+ .jd-open{font-size:14px;padding-inline:12px}
+ .jd-nav a{font-size:13px;gap:4px}
+ .jd-nav a:after{width:5px;height:5px}
 }
 @media(max-height:520px) and (orientation:landscape){
- #rcAlbum.jd-view[open]{width:min(96vw,560px);display:grid;grid-template-columns:52% 48%;align-items:center}
+ #rcAlbum.jd-view[open]{width:min(97vw,920px);display:grid;grid-template-columns:68% 32%;align-items:center}
  #rcAlbum.jd-view .rc-frame{grid-area:1/1/3/2}
  #rcAlbum.jd-view #rcPhoto{height:94dvh}
  #rcAlbum.jd-view :is(.rc-albumHead,.rc-controls){padding:6px;gap:5px}
  #rcAlbum.jd-view h2{font-size:16px}
+ #rcAlbum.jd-view #rcCaption{font-size:13px}
+}
+.jd-stories{background:#fff;border-radius:24px;margin-top:15px;padding:5px 3% 0;column-gap:6%;row-gap:0}
+.jd-story{padding-inline:0}
+.jd-story:nth-last-child(-n+2){border-bottom:0}
+.jd-story:target{background:white;outline-offset:3px;border-radius:5px}
+@media(max-width:760px){
+ .jd-stories{margin-top:10px;padding-inline:4%;border-radius:16px}
+ .jd-story:nth-last-child(2){border-bottom:1px solid var(--line)}
 }
 @media(max-width:740px){
- .jd-guide :is(.jd-intro,.jd-stories){grid-template-columns:1fr}
+ .jd-guide .jd-intro{grid-template-columns:1fr}
  .jd-guide .jd-intro{gap:0}
  .jd-guide .jd-intro img{height:clamp(180px,58vw,320px)}
  .jd-guide .jd-intro .jd-copy{padding:20px}
- .jd-guide :is(.jd-copy,.jd-stories){font-size:15px}
+ .jd-guide .jd-copy{font-size:15px}
 }
 </style>
 </head>
@@ -1822,10 +1925,45 @@ footer{background:#fffdf9}
   </div>
   <div class="rc-warm noPrint">
     <section class="rc-shell rc-block" id="seniorVoices" aria-labelledby="voicesTitle">
-      <div class="rc-heading"><p>PEOPLE</p><h2 id="voicesTitle">藤江で働く、先輩の声</h2></div>
-      <div class="rc-people">
-        <button data-picture="1" type="button" aria-haspopup="dialog"><img src="newgrad/assets/circle.webp" alt="ふーぴょんを囲んで手を重ねる給食室のスタッフ" width="1536" height="1024" decoding="async" loading="lazy"><span><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>写真を見る</span></button>
-        <div><a href="#voice-mid"><span>学校給食／中途入社</span><strong>子どもと休みを合わせやすい職場を選んで</strong><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#voice-new"><span>学校給食／新卒社員</span><strong>困ったときに教えてくれる先輩がいる安心感</strong><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#voice-part"><span>学校給食／パートスタッフ</span><strong>家族との時間も大切にしながら</strong><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#voice-diet"><span>学校栄養士／現場経験者</span><strong>現場経験を、食育や栄養管理の仕事へ</strong><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><p class="rc-note">見出しを選ぶと、先輩のエピソードを読めます。</p></div>
+      <div id="interviews">
+        <div class="rc-heading"><p>PEOPLE</p><h2 id="voicesTitle">先輩インタビュー</h2></div>
+        <nav class="jd-nav" aria-label="読みたい先輩の話を選ぶ"><a href="#voice-mid">中途入社</a><a href="#voice-part">パート</a><a href="#voice-diet">学校栄養士</a><a href="#voice-new">新卒入社</a></nav>
+        <div class="jd-stories">
+          <article id="voice-mid" class="jd-story">
+            <div class="jd-person">
+              <img src="interviews/voice-mid.webp" alt="写真を手に思い出を振り返る姿のイラスト" width="1254" height="1254" loading="lazy" decoding="async">
+              <div><p>学校給食</p><h3>中途入社のO.Y.さん</h3></div>
+            </div>
+            <h4>職場での楽しみは？</h4>
+            <p>自宅から通いやすく、子どもと休みを合わせやすい学校給食を選びました。職場での楽しみはスマイルフォトコンテスト。1年分の写真を仲間と見返し、応募する一枚を選びます。</p>
+          </article>
+          <article id="voice-part" class="jd-story">
+            <div class="jd-person">
+              <img src="interviews/voice-part.webp" alt="給食のトレーを手にしたスタッフのイラスト" width="1254" height="1254" loading="lazy" decoding="async">
+              <div><p>学校給食</p><h3>パートのK.Y.さん</h3></div>
+            </div>
+            <h4>この仕事を選んだ理由は？</h4>
+            <p>夏休みや連休を子どもと過ごせることが、職場選びの決め手でした。栄養士の資格を生かして給食を作り、作業のコツを仲間に伝えています。子どもたちが給食を喜んでくれるのが励みです。</p>
+          </article>
+          <article id="voice-diet" class="jd-story">
+            <div class="jd-person">
+              <img src="interviews/voice-diet.webp" alt="机で献立を考える栄養士のイラスト" width="1254" height="1254" loading="lazy" decoding="async">
+              <div><p>学校栄養士</p><h3>M.U.さん</h3></div>
+            </div>
+            <h4>献立づくりに生きる経験は？</h4>
+            <p>給食室での調理やサブチーフ、保育園、本社での勤務を経て学校栄養士に。献立を考えるときには、調理する人の手順まで思い描きます。食材の発注や検収、給食だよりの作成、食育活動も担当しています。</p>
+          </article>
+          <article id="voice-new" class="jd-story">
+            <div class="jd-person">
+              <img src="interviews/voice-new.webp" alt="仕事と両立しているダンスのイラスト" width="1254" height="1254" loading="lazy" decoding="async">
+              <div><p>学校給食</p><h3>新卒入社の社員</h3></div>
+            </div>
+            <h4>入社後に安心できたことは？</h4>
+            <p>仕事で迷ったとき、先輩が作業の手を止めて教えてくれたことが安心につながりました。給食室で働きながら、学生時代からのダンスインストラクターの活動も続けています。</p>
+          </article>
+        </div>
+        <p class="jd-note">イラストは、4人のエピソードをもとにしたイメージです。</p>
+        <div class="jd-end"><button class="rc-pill rc-primary" type="button" aria-haspopup="dialog" data-picture="1"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>職場の写真を見る</button><a class="jd-next" href="#training">研修とスキルアップを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
       </div>
       <details class="rc-expand"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-book"/></svg>入社後の流れと研修</summary><section aria-labelledby="trustHeading" class="trustSection noPrint" id="why"> <div class="sectionHeader"><h2 id="trustHeading">藤江で働く、4つの安心</h2></div> <div class="trustGrid"> <article><span class="roundIcon">01</span><h3>未経験も歓迎</h3><p>未経験・資格不要の調理補助募集もあります。</p></article> <article><span class="roundIcon">02</span><h3>研修で学べる</h3><p>衛生・調理などを段階的に学べます。</p></article> <article><span class="roundIcon">03</span><h3>働き方を選べる</h3><p>勤務日数や時間は求人ごとに確認できます。</p></article> <article><span class="roundIcon">04</span><h3>成長を応援</h3><p>社員登用制度やキャリア支援があります。</p></article> </div> <div class="realTalk"><strong>給食の仕事で大切なこと</strong><p>安全と衛生を守り、仲間と協力して食事を届ける仕事です。立ち仕事や時間管理が必要な場面もあります。</p><a href="#guide">就職ガイドを見る</a></div> </section><section aria-labelledby="firstTitle" class="extraModule noPrint" id="firstMonth">
 <div class="miniHeading"><span aria-hidden="true" class="roundedMark">1</span><div><h3 id="firstTitle">入社したら何をするの？</h3><p>学校給食の調理補助を例にご紹介します。</p></div></div>
@@ -1852,58 +1990,59 @@ footer{background:#fffdf9}
     </div>
     <details class="rc-expand">
       <summary id="training"><svg class="rc-ico" aria-hidden="true"><use href="#fj-book"/></svg>職場での研修とスキルアップ</summary>
-      <div class="jd-copy">
-        <div class="jd-message">
-          <p>給食会社の中で、<span>日本一の研修体制を目指して。</span></p>
-          <h3>一緒に<span>成長</span>しよう。</h3>
-          <p>自分の力で掴み取れるまで、共に。</p>
+      <div class="jd-copy jd-training">
+        <div class="jd-cover">
+          <div class="jd-message">
+            <p>給食会社の中で、<wbr>日本一の研修体制を目指して。</p>
+            <h3>一緒に<span>成長</span>しよう。</h3>
+            <p>自分の力で掴み取れるまで、共に。</p>
+          </div>
+          <button class="jd-shot shot-circle" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室で、みんなの手を重ねて"><img src="newgrad/assets/circle.webp" alt="ふーぴょんを囲んで手を重ねる給食室の仲間たち" width="1536" height="1024" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室で、みんなの手を重ねて</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
+          <div class="jd-action"><button type="button" class="jd-open rc-pill rc-primary" aria-haspopup="dialog"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>研修アルバムを見る<small>16枚</small></button></div>
         </div>
-        <div class="jd-practice">
-          <div>
-            <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="調理実習の写真を拡大">
-              <img src="training/kitchen.jpg" width="864" height="1536" loading="lazy" decoding="async" alt="盛りつけを終えた給食を紹介する白衣の二人">
-              <span>調理実習<svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/><path d="M7 10h6m-3-3v6"/></svg></span>
-            </button>
-            <div>
-              <h3>一人分の給食を、トレーに。</h3>
-              <p>同じ野菜でも、食べる人に合わせて切り方を変えます。調理実習では、一口の大きさを思い浮かべながら、包丁の使い方を練習します。</p>
+        <nav class="jd-nav" aria-label="研修内容を選ぶ"><a href="#training-part">パートの研修</a><a href="#training-career">中途社員の研修</a><a href="#training-practice">実習と事例研究</a><a href="#training-team">食育と交流</a></nav>
+        <section class="jd-chapter" id="training-part">
+          <div><p class="jd-kicker"><b>01</b>パートスタッフ</p><h3>野菜を洗ったら、次は？</h3>
+            <p>学校給食の調理補助では、まず手洗いの仕方と給食室の一日の流れを確認します。</p>
+            <p>野菜を洗い終えたら、どこに置いて、誰に声をかけるのか。先輩と一緒に確かめながら、下処理や計量、洗浄へと、少しずつできることを増やします。</p>
+            <a class="jd-next" href="#firstMonth">初日から1か月の流れを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          </div>
+          <div class="jd-duo jd-prep"><button class="jd-shot shot-greens" type="button" aria-haspopup="dialog" aria-label="写真を拡大　野菜の下処理"><img src="newgrad/assets/greens.webp" alt="給食室のシンクで青菜を洗うスタッフ" width="1477" height="1108" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">野菜の下処理</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-rice" type="button" aria-haspopup="dialog" aria-label="写真を拡大　大きなざるでお米を準備"><img src="newgrad/assets/rice.webp" alt="お米の入った大きなざるの前に立つ二人" width="1108" height="1477" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">大きなざるでお米を準備</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+        </section>
+        <section class="jd-chapter jd-flip" id="training-career">
+          <div><p class="jd-kicker"><b>02</b>中途入社の社員</p><h3>経験を生かして、大量調理へ。</h3>
+            <p>大きな回転釜で、たくさんの食材を一度に調理する給食室。配属先の先輩と手順を確認しながら、学校や保育園に合わせた調理のコツを学びます。</p>
+            <p>研修では、食物アレルギーへの対応や事故防止について、事例をもとに確認します。サブチーフやチーフになると、作業の進み具合を見ながら仲間に指示を出すことや、後輩の育て方も学びます。</p>
+            <a class="jd-next" href="#benefits">調理師資格の取得サポートを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          </div>
+          <div class="jd-duo jd-field"><button class="jd-shot shot-class" type="button" aria-haspopup="dialog" aria-label="写真を拡大　研修会場での講義"><img src="training/class.webp" alt="資料を広げて講義を聞く社員たち" width="1152" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">研修会場での講義</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-pot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　現場で使う大きな回転釜"><img src="training/pot.webp" alt="湯気の立つ回転釜で具材を混ぜる調理員" width="1108" height="1478" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">現場で使う大きな回転釜</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+        </section>
+        <section class="jd-lessons" id="training-practice">
+          <p class="jd-kicker"><b>03</b>研修の一例</p><h3>手を動かす。仲間と考える。</h3>
+          <div class="jd-topics">
+            <div><div class="jd-duo"><button class="jd-shot shot-practice" type="button" aria-haspopup="dialog" aria-label="写真を拡大　玉ねぎを使った包丁の練習"><img src="training/practice.webp" alt="まな板に置いた玉ねぎを包丁で切る様子" width="512" height="910" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">玉ねぎを使った包丁の練習</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-meal" type="button" aria-haspopup="dialog" aria-label="写真を拡大　調理実習で仕上げた一食"><img src="training/kitchen.jpg" alt="トレーに盛りつけた給食を紹介する白衣の二人" width="864" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">調理実習で仕上げた一食</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+              <h4>一人分の給食を、トレーに。</h4>
+              <p>玉ねぎをどのくらいの厚さに切ると、食べやすいでしょうか。調理実習では、子どもたちの一口の大きさを思い浮かべながら包丁を使い、盛りつけまで仕上げます。</p>
+            </div>
+            <div><div class="jd-duo"><button class="jd-shot shot-cards" type="button" aria-haspopup="dialog" aria-label="写真を拡大　課題のカードを引く"><img src="training/cards.jpg" alt="研修で藤江のミッションカードを一枚選ぶ様子" width="864" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">課題のカードを引く</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-report" type="button" aria-haspopup="dialog" aria-label="写真を拡大　話し合った内容を発表"><img src="training/report.jpg" alt="課題を掲げる仲間の隣でマイクを持って発表する様子" width="864" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">話し合った内容を発表</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+              <h4>「調味料が足りない！」<wbr>どうする？</h4>
+              <p>カードを引くと、給食室で起こりそうな出来事が書かれています。まず何を確かめるか、誰に伝えるか。仲間と話し合い、考えた対応を発表します。</p>
             </div>
           </div>
-          <div>
-            <div class="jd-pair">
-              <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="課題を選ぶ写真を拡大">
-                <img src="training/cards.jpg" width="864" height="1536" loading="lazy" decoding="async" alt="藤江のミッションカードを一枚引く様子">
-                <span>課題を引く<svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/><path d="M7 10h6m-3-3v6"/></svg></span>
-              </button>
-              <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="発表の写真を拡大">
-                <img src="training/report.jpg" width="864" height="1536" loading="lazy" decoding="async" alt="ミッションカードを掲げた仲間の隣でマイクを持って発表する様子">
-                <span>発表する<svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/><path d="M7 10h6m-3-3v6"/></svg></span>
-              </button>
+          <div class="jd-floor">
+            <div class="jd-trio"><button class="jd-shot shot-fruit" type="button" aria-haspopup="dialog" aria-label="写真を拡大　デザートの準備"><img src="newgrad/assets/fruit.webp" alt="トングでみかんを取り分けるスタッフ" width="1477" height="1108" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">デザートの準備</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-kitchen" type="button" aria-haspopup="dialog" aria-label="写真を拡大　みんなで手分けして調理"><img src="newgrad/assets/kitchen.webp" alt="給食室で横に並んで作業する調理スタッフ" width="1108" height="1477" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">みんなで手分けして調理</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-steam" type="button" aria-haspopup="dialog" aria-label="写真を拡大　大きな釜から立ちのぼる湯気"><img src="newgrad/assets/steam.webp" alt="湯気が上がる釜の前で調理するスタッフ" width="1108" height="1477" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">大きな釜から立ちのぼる湯気</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+            <div><h4>学んだことを、給食室で。</h4>
+              <p>果物を分ける人、次の料理に取りかかる人、釜の仕上がりを確かめる人。みんなの作業がつながるよう、手が空いたら周りに声をかけます。</p>
             </div>
-            <h3>「調味料が足りない！」<span>どうする？</span></h3>
-            <p>ミッションカードに書かれているのは、給食室で起こりそうな出来事。何から確かめて、誰に伝えるか。仲間と話し合って、考えた対応を発表します。</p>
           </div>
-        </div>
-        <div class="jd-roles">
-          <div class="jd-pair">
-            <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="講義の写真を拡大">
-              <img src="training/class.webp" width="1152" height="1536" loading="lazy" decoding="async" alt="研修会場で資料を広げ、講義に耳を傾ける参加者">
-              <span>講義の様子<svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/><path d="M7 10h6m-3-3v6"/></svg></span>
-            </button>
-            <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="給食室で大釜を使う調理現場の写真を拡大">
-              <img src="training/pot.webp" width="1108" height="1478" loading="lazy" decoding="async" alt="給食室で湯気の上がる大釜の具材を混ぜるスタッフ">
-              <span>調理現場<svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/><path d="M7 10h6m-3-3v6"/></svg></span>
-            </button>
-          </div>
-          <div class="jd-brief">
-            <h3>パートスタッフの研修</h3>
-            <p>作業の基本や衛生管理、チームでの声のかけ方を学びます。配属先では先輩と一緒に作業しながら、その職場の手順を覚えていきます。</p>
-            <div class="jd-links"><a href="#firstMonth">調理補助の入社後1か月を見る</a></div>
-            <h3>社員の研修</h3>
-            <p>学校や保育園での調理技術、衛生管理を学びます。アレルギー対応や事故防止の研修では、事例をもとに、どこで何を確認するかを考えます。チーフ・サブチーフ向けには、現場の運営や後輩の育て方を学ぶ研修もあります。</p>
-          </div>
-        </div>
-        <div class="jd-links"><a href="#benefits">調理師資格の取得サポートを見る</a><a href="#threeTap">求人を探す</a></div>
+        </section>
+        <section id="training-team" class="jd-meet">
+          <p class="jd-kicker"><b>04</b>食育と交流</p><h3>給食室の外でも、一緒に。</h3>
+          <p>食育フェスでは、食べる楽しさをどう伝えるか、仲間と知恵を出し合います。山を歩いたり、バーベキューを楽しんだり。いつもとは違う場所で、職場を越えて話せる機会もあります。</p>
+          <div class="jd-grid"><button class="jd-shot shot-festival" type="button" aria-haspopup="dialog" aria-label="写真を拡大　食育フェスで記念撮影"><img src="training/festival.jpg" alt="食育のパネルや大きな釜を囲んで並ぶ参加者たち" width="1536" height="864" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">食育フェスで記念撮影</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-bread" type="button" aria-haspopup="dialog" aria-label="写真を拡大　揚げパンのブースで"><img src="training/bread.jpg" alt="揚げパンののぼりとパンが並ぶ調理台の前に立つ四人" width="1536" height="864" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">揚げパンのブースで</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-hike" type="button" aria-haspopup="dialog" aria-label="写真を拡大　登山研修での一枚"><img src="training/hike.jpg" alt="山からの景色を背に集まった社員たち" width="1706" height="960" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">登山研修での一枚</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-bbq" type="button" aria-haspopup="dialog" aria-label="写真を拡大　みんなでバーベキュー"><img src="training/bbq.jpg" alt="木々に囲まれたバーベキュー会場での集合写真" width="1477" height="1108" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">みんなでバーベキュー</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+          <p class="jd-note">写真は藤江の調理現場や、これまでの研修・社内行事の様子です。研修内容や参加対象は職種・雇用形態・配属先などによって異なります。</p>
+          <div class="jd-end"><button type="button" class="jd-open rc-pill rc-primary" aria-haspopup="dialog"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>研修アルバムを見る<small>16枚</small></button><a class="jd-next" href="#interviews">先輩の声を読む<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a class="jd-next" href="#threeTap">求人を探す<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
+        </section>
       </div>
     </details>
     <details class="rc-expand">
@@ -1917,27 +2056,7 @@ footer{background:#fffdf9}
         <p>草津・熱海・箱根湯本の保養所は、社員・パートスタッフ本人の利用料が無料です。利用希望が重なった場合は抽選になります。</p>
       </div>
     </details>
-    <details class="rc-expand">
-      <summary id="interviews"><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>先輩インタビュー｜4人の声</summary>
-      <div class="jd-stories">
-        <article id="voice-mid">
-          <h3>学校給食 ／ 中途入社のO.Y.さん</h3>
-          <p>自宅から通いやすく、子どもと休みを合わせやすい学校給食を選びました。職場での楽しみはスマイルフォトコンテスト。1年分の写真を仲間と見返し、応募する一枚を選びます。</p>
-        </article>
-        <article id="voice-part">
-          <h3>学校給食 ／ パートのK.Y.さん</h3>
-          <p>夏休みや連休を子どもと過ごせることが、職場選びの決め手でした。栄養士の資格を生かして給食を作り、作業のコツを仲間に伝えています。子どもたちが給食を喜んでくれるのが励みです。</p>
-        </article>
-        <article id="voice-diet">
-          <h3>学校栄養士 ／ M.U.さん</h3>
-          <p>給食室での調理やサブチーフ、保育園、本社での勤務を経て学校栄養士に。献立を考えるときには、調理する人の手順まで思い描きます。食材の発注や検収、給食だよりの作成、食育活動も担当しています。</p>
-        </article>
-        <article id="voice-new">
-          <h3>学校給食 ／ 新卒入社の社員</h3>
-          <p>仕事で迷ったとき、先輩が作業の手を止めて教えてくれたことが安心につながりました。給食室で働きながら、学生時代からのダンスインストラクターの活動も続けています。</p>
-        </article>
-      </div>
-    </details>
+    <a class="rc-expand jd-jump" href="#interviews"><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>先輩インタビュー｜4人の声<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
     <details class="rc-expand">
       <summary id="inclusive"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>障がい者採用の仕事と応募方法</summary>
       <div class="jd-copy">
@@ -3359,10 +3478,11 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
  function openPhotos(list,index){
    frames=list;touch=null;
    album.classList.toggle('jd-view',frames===trainingPhotos);
-   get('rcAlbumTitle').textContent=frames===trainingPhotos?'研修と調理現場':workplaceTitle;
+   get('rcAlbumTitle').textContent=frames===trainingPhotos?'研修と職場のアルバム':workplaceTitle;
    show(index);album.showModal();document.body.classList.add('rc-lock');
  }
  practice.forEach((btn,i)=>btn.addEventListener('click',()=>openPhotos(trainingPhotos,i)));
+ document.querySelectorAll('.jd-open').forEach(btn=>btn.addEventListener('click',()=>openPhotos(trainingPhotos,0)));
  document.querySelectorAll('[data-picture]').forEach(btn=>btn.addEventListener('click',()=>openPhotos(mobile.matches?mobilePhotos:photos,Number(btn.dataset.picture))));
  get('rcClose').onclick=()=>album.close();
  get('rcPrev').onclick=()=>show(frame-1);
