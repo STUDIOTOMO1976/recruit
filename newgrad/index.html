@@ -528,7 +528,6 @@ html:has(#fj-modal[open]){overflow:hidden}
 #fj28 .feature{--wash:#eff9ff;--accent:#0066bf;--frame:#cfe7ff;background:var(--wash);overflow:hidden}
 #fj28 .hs-feature{--wash:#edfbf6;--accent:#007e66;--frame:#b6eedc}
 #fj28 .research-feature{--wash:#f4f3ff;--accent:#6550b3;--frame:#e2dcff}
-#fj28 .train-feature{--wash:#fff7ea;--accent:#c85608;--frame:#ffe4aa}
 #fj28 .care-feature{--wash:#eaf7fa;--accent:#036f7a}
 #fj28 .feature-inner{width:min(1170px,88%);display:grid;grid-template-columns:1.03fr 1fr;align-items:center;gap:6%;padding-block:clamp(42px,4.4vw,88px)}
 #fj28 .feature h1{font-size:clamp(32px,3.52vw,53.6px);margin:.36em 0 .4em;line-height:1.38;white-space:normal;letter-spacing:.012em;line-break:strict}
@@ -542,7 +541,6 @@ html:has(#fj-modal[open]){overflow:hidden}
 #fj28 .research-feature .topic-image{border-radius:12% 29% 12% 29% / 16% 33% 16% 33%}
 #fj28 .research-feature .topic-image img{object-position:50% 32%}
 #fj28 .research-feature .topic-image span{right:6%}
-#fj28 .train-feature .topic-image img{object-position:50% 48%}
 #fj28 .care-feature h1{font-size:clamp(26.4px,3.04vw,45.12px)}
 #fj28 .care-feature strong{color:#00656f}
 #fj28 .muted-section{background:#f0f8ff}
@@ -582,15 +580,7 @@ html:has(#fj-modal[open]){overflow:hidden}
 #fj28 .metrics div+div{border-left:1px dashed #aecced}
 #fj28 .metrics dd{margin:8px 0 0;font:800 53.6px/1.2 Arial,sans-serif;color:var(--blue)}
 #fj28 .metrics span{font-size:20.8px;padding-left:3px}
-#fj28 .seasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-block:30px 16px}
-#fj28 .seasons div{padding:14px 24px 18px;background:#fff4ed;border-top:5px solid #f59354}
-#fj28 .seasons div:first-child{border-radius:14px 0 0 14px}
-#fj28 .seasons div:nth-child(2){background:#effcf7;border-color:#19ae8b}
-#fj28 .seasons div:nth-child(3){background:#fff7df;border-color:#ebad20}
-#fj28 .seasons div:last-child{background:#eff8ff;border-color:#3595e8;border-radius:0 14px 14px 0}
-#fj28 .seasons dt{font-weight:bold;color:#28527d;font-size:16px}
-#fj28 .seasons dd,#fj28 .rules dd{margin:0}
-#fj28 .seasons b{display:block;font-size:17.92px;color:var(--navy);margin:.32em 0 .48em}
+#fj28 .rules dd{margin:0}
 #fj28 .mentor,#fj28 .consult{background:white;border-radius:26px;padding:clamp(24px,3.1vw,50px);box-shadow:0 6px 22px #0348860a}
 #fj28 .consult{border:1px solid #bee5ee}
 #fj28 .consult h2{font-size:clamp(18.4px,1.8vw,24.8px);margin-bottom:6px}
@@ -611,8 +601,6 @@ html:has(#fj-modal[open]){overflow:hidden}
 @media(max-width:1140px){
 #fj28 #fj-mynavi{font-size:15.04px;padding-inline:16px}
 #fj28 #fj-topics button{font-size:14.4px}
-#fj28 .seasons{grid-template-columns:1fr 1fr;gap:12px}
-#fj28 .seasons div,#fj28 .seasons div:first-child,#fj28 .seasons div:last-child{border-radius:14px}
 }
 @media(max-width:1050px){
 #fj28{--header:131px}
@@ -685,9 +673,6 @@ html:has(#fj-modal[open]){overflow:hidden}
 #fj28 .metrics div+div{border:0;border-top:1px dashed #aecced}
 #fj28 .metrics dd{font-size:32px;flex:none;margin:0}
 #fj28 .metrics span{font-size:16px}
-#fj28 .seasons{grid-template-columns:1fr;gap:9px}
-#fj28 .seasons div{padding:16px 20px;border-top:none;border-left:5px solid #f59354}
-#fj28 .seasons b{margin:.15em 0}
 #fj28 .consult,#fj28 .mentor{padding:21px;border-radius:20px}
 #fj28 .consult a{padding:12px 14px}
 #fj28 .rules div{display:block;padding:18px 0}
@@ -745,9 +730,6 @@ html:has(#fj-modal[open]){overflow:hidden}
 
 }
 @media(max-width:760px){
-#fj28 .seasons div:nth-child(2){border-left-color:#19ae8b}
-#fj28 .seasons div:nth-child(3){border-left-color:#ebad20}
-#fj28 .seasons div:nth-child(4){border-left-color:#3595e8}
 }
 
 /* Original photos, with each frame placed only once. */
@@ -760,8 +742,6 @@ html:has(#fj-modal[open]){overflow:hidden}
 #fj28 .last .crew-photo{width:clamp(265px,32%,370px)}
 #fj28 .research-feature .topic-image img{object-position:50% 36%}
 #fj28 .hs-feature .topic-image img{object-position:50% 15%}
-#fj28 .train-feature .topic-image{border-radius:15% 6% 23% 9% / 19% 10% 25% 12%;aspect-ratio:1.4}
-#fj28 .train-feature .topic-image img{object-position:50% 20%}
 @media(min-width:951px){
 #fj28 .hero{min-height:clamp(386px,40.2vw,980px)}
 #fj28 .panorama{border-radius:24% 0 0 24% / 59% 0 0 40%}
@@ -1074,6 +1054,100 @@ html{scroll-behavior:smooth}
 #fj28 .comic-stage{flex-direction:column;gap:20px}
 #fj28 .comic-page{width:100%}
 }
+/* 新卒研修 */
+#fj28 .td-lead{background:linear-gradient(114deg,#fff8ec 9%,#fff3df 56%,#ffedd6)}
+#fj28 .td-cover{display:grid;grid-template-columns:44% 53%;column-gap:3%;padding-block:clamp(32px,4.1vw,70px);align-items:center}
+#fj28 .td-main{align-self:end}
+#fj28 .td-kicker{color:var(--deep);display:flex;align-items:center;font-size:16px;font-weight:800;gap:.6em;letter-spacing:.13em}
+#fj28 .td-kicker:before{content:"";width:32px;height:3px;background:var(--orange);border-radius:2px}
+#fj28 .td-wish{margin-top:clamp(14px,1.6vw,24px);font-weight:750;font-size:clamp(15px,1.39vw,20px);line-height:1.65;letter-spacing:.02em;word-break:keep-all}
+#fj28 .td-main h1{font-size:min(4.21vw,53px);line-height:1.35;letter-spacing:.012em;margin:.17em 0 .15em;text-align:left;padding:0;white-space:nowrap}
+#fj28 .td-main h1 em{color:#df5603;letter-spacing:inherit;background:linear-gradient(transparent 79%,#ffd58a 79% 94%,transparent 94%)}
+#fj28 .td-promise{color:var(--navy);font-size:clamp(16px,1.73vw,23px);font-weight:800;line-height:1.6;letter-spacing:.045em}
+#fj28 .td-more{text-align:center;margin-top:28px}
+#fj28 .td-cover .td-more{text-align:left;align-self:start}
+#fj28 .td-more .btn small{font-size:14px;padding-left:11px;border-left:1px solid #ffffff80}
+#fj28 .td-photo{display:block;position:relative;overflow:hidden;width:100%;height:100%;border-radius:18px;min-width:0;background:#eaf2f9;cursor:zoom-in}
+#fj28 .td-photo img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%}
+#fj28 .td-photo span{display:flex;align-items:center;justify-content:center;position:absolute;right:9px;bottom:9px;color:#fff;background:#0a2540bd;border:1px solid #ffffff80;width:31px;height:31px;border-radius:100px;line-height:1.4}
+#fj28 .td-sunset{grid-row:1/3;grid-column:2;aspect-ratio:4/3;align-self:center;height:auto;border-radius:25% 5% 22% 5%;box-shadow:8px 9px #ffbd69}
+#fj28 .td-sunset span{top:16px;right:16px;bottom:auto;width:auto;gap:7px;padding:8px 14px;height:auto;font-size:14px;font-weight:750}
+#fj28 .td-intro{max-width:54em}
+#fj28 .td-intro strong{color:#c64c00;white-space:nowrap}
+#fj28 .td-year{padding:0;list-style:none;margin:32px 0 18px}
+#fj28 .td-year li{display:grid;grid-template-columns:56% 1fr;align-items:center;gap:5.5%}
+#fj28 .td-year li+li{margin-top:clamp(32px,4vw,56px)}
+#fj28 .td-year li:nth-child(even){grid-template-columns:1fr 56%}
+#fj28 .td-year li:nth-child(odd) .td-pair{grid-row:1;grid-column:1}
+#fj28 .td-month{display:flex;align-items:center;gap:11px;color:#bd5008;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}
+#fj28 .td-month:after{content:"";height:2px;background:#ffac56;width:44px}
+#fj28 .td-copy h3,#fj28 .td-workshops h3{font-size:clamp(19px,1.67vw,25px);margin:6px 0 10px;letter-spacing:.016em;line-break:strict}
+#fj28 .td-pair{display:grid;grid-template-columns:2.15fr 1fr;gap:clamp(6px,.8vw,12px);aspect-ratio:2.25}
+#fj28 .td-year li:last-child .td-pair{grid-template-columns:1fr 2fr;aspect-ratio:2.15}
+#fj28 .td-pair .td-hike,#fj28 .td-pair .td-festival{align-self:center;height:auto;aspect-ratio:16/9}
+#fj28 .td-pair .td-ice img{object-position:50% 67%}
+#fj28 .td-pair .td-kitchen img{object-position:50% 56%}
+#fj28 .td-pair .td-park img{object-position:50% 76%}
+#fj28 #training-program{border-top:1px solid var(--line);padding-top:clamp(34px,4vw,62px)}
+#fj28 .td-workshops{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin:30px 0 36px}
+#fj28 .td-workshops h3{margin-top:20px}
+#fj28 .td-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;aspect-ratio:1.45}
+#fj28 .td-practice img{object-position:50% 35%}
+#fj28 .td-cards img{object-position:50% 54%}
+#fj28 .td-details{margin-inline:auto}
+#fj28 .td-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px;aspect-ratio:4.4}
+#fj28 .td-strip .td-bbq img{object-position:50% 70%}
+#fj28 #training-work{padding-top:0}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+#fj28 .td-photo img{transition:transform .25s ease}
+#fj28 .td-photo:hover img{transform:scale(1.025)}
+#fj28 .td-photo:hover span{background:#044c9d}
+}
+@media(max-width:980px){
+#fj28 .td-cover .td-more{margin-top:18px}
+#fj28 .td-more .btn{padding:10px 16px;min-height:48px;font-size:15px}
+#fj28 .td-year li{grid-template-columns:51% 1fr;gap:4%}
+#fj28 .td-year li:nth-child(even){grid-template-columns:1fr 51%}
+#fj28 .td-year li p:not(.td-month),#fj28 .td-workshops p{font-size:15px}
+#fj28 .td-workshops{gap:4%}
+#fj28 .td-promise{letter-spacing:.01em}
+#fj28 .td-duo{gap:7px}
+}
+@media(max-width:760px){
+#fj28 .td-cover{display:flex;flex-direction:column;gap:18px;padding-block:24px 30px}
+#fj28 .td-main{align-self:center;text-align:center}
+#fj28 .td-kicker{justify-content:center;font-size:14px}
+#fj28 .td-kicker:after{content:"";width:32px;height:3px;background:var(--orange);border-radius:2px}
+#fj28 .td-wish{font-size:clamp(14px,3.65vw,17px);margin-top:10px}
+#fj28 .td-main h1{font-size:clamp(28px,9.1vw,46px);text-align:center;margin:.16em 0 .12em .39em}
+#fj28 .td-promise{font-size:clamp(14px,4.3vw,21px)}
+#fj28 .td-sunset{width:min(99%,455px);aspect-ratio:4/3;box-shadow:5px 6px #ffbd69}
+#fj28 .td-sunset img{object-position:50% 58%}
+#fj28 .td-sunset span{top:10px;right:10px;gap:5px;font-size:12px;padding:6px 10px}
+#fj28 .td-cover .td-more{margin-top:9px;align-self:center;text-align:center}
+#fj28 #training h2{word-break:keep-all;overflow-wrap:break-word}
+#fj28 .td-year{margin:24px 0 16px}
+#fj28 .td-year li,#fj28 .td-year li:nth-child(even){display:flex;flex-direction:column;align-items:stretch;gap:15px}
+#fj28 .td-copy{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 13px}
+#fj28 .td-copy h3{margin:0;font-size:clamp(17px,4.6vw,22px)}
+#fj28 .td-month{font-size:15px;line-height:1.55}
+#fj28 .td-month:after{display:none}
+#fj28 .td-photo:not(.td-sunset){border-radius:12px}
+#fj28 .td-photo:not(.td-sunset) span{right:5px;bottom:5px;width:25px;height:25px}
+#fj28 .td-workshops{grid-template-columns:1fr;gap:32px;margin-block:22px 26px}
+#fj28 .td-workshops h3{margin:14px 0 8px}
+#fj28 .td-strip{grid-template-columns:1fr 1fr;gap:7px;aspect-ratio:auto}
+#fj28 .td-strip .td-photo{aspect-ratio:1.33}
+#fj28 .td-strip .td-bbq{grid-column:1/-1;aspect-ratio:1.83}
+}
+@media(max-width:365px){
+#fj28 .td-cover{gap:14px;padding-block:16px 24px}
+#fj28 .td-cover .td-more{margin-top:6px}
+#fj28 .td-more .btn{gap:7px;font-size:14.5px;padding-inline:13px}
+#fj28 .td-copy{display:block}
+#fj28 .td-copy h3{margin-block:4px 7px}
+}
+
 </style>
 </head><body>
 
@@ -1519,37 +1593,64 @@ html{scroll-behavior:smooth}
   </section>
 </div>
 <div id="training" data-page role="tabpanel" tabindex="0" aria-labelledby="fj-tab-training" hidden>
-  <section class="feature train-feature">
-    <div class="wrap feature-inner">
-      <div>
-        <p class="topic-label"><svg class="ico" aria-hidden="true"><use href="#fj-work"/></svg>研修について</p>
-        <h1>配属先が違っても、<br><em>同期と学べる。</em></h1>
-        <p>新卒研修は年14回。現場でうまくいかなかったことも、久しぶりに会う同期や先輩に相談しながら、一緒に練習できます。</p>
-        <a class="btn blue" href="#training-year">一年の研修を見る</a>
+  <section class="td-lead">
+    <div class="wrap td-cover">
+      <div class="td-main">
+        <p class="td-kicker">藤江の新卒研修</p>
+        <p class="td-wish">給食会社の中で、<wbr>日本一の研修体制を目指して。</p>
+        <h1>一緒に<em>成長</em>しよう。</h1>
+        <p class="td-promise">自分の力で掴み取れるまで、共に。</p>
       </div>
-      <button type="button" class="topic-image" data-album="15" aria-haspopup="dialog" aria-label="写真を開く　ぶどう畑で、仲間と一緒に"><img src="assets/vineyard.webp" alt="ぶどう園で大きな房を手に記念撮影する4人" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button>
+      <button type="button" class="td-photo td-sunset" data-training-photo="夕日に向かって、仲間と一緒に" aria-haspopup="dialog" aria-label="写真を拡大　夕日に向かって、仲間と一緒に"><img src="../training/sunset.jpg" alt="芝生の広場で夕日に向かって拳を上げる4人の後ろ姿" width="1536" height="1152" loading="lazy" decoding="async"><span aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg> 写真を拡大</span></button>
+      <div class="td-more"><button type="button" class="btn blue" data-open-training aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>研修アルバムを見る<small>16枚</small></button></div>
     </div>
   </section>
-<nav class="depth-links wrap" aria-label="研修のページ内メニュー"><a href="#training-year">一年の流れ</a><a href="#training-program">研修内容</a><a href="#training-career">キャリア・相談</a><a href="#training-work">研修と勤務</a></nav>
+  <nav class="depth-links wrap" aria-label="研修のページ内メニュー"><a href="#training-year">一年の流れ</a><a href="#training-program">研修内容</a><a href="#training-career">キャリア・相談</a><a href="#training-work">研修と勤務</a></nav>
   <section class="wrap story-section" id="training-year">
-    <p class="eyebrow">FIRST YEAR</p><h2>一年目は、何を学ぶ？</h2>
-    <p>2016年に開設した社内の研修機関「フジノエキャリアカレッジ」。本社や千歳調理研修所で学んだことを、配属先で先輩と一緒に実践します。</p>
-    <dl class="seasons">
-      <div><dt>4〜6月</dt><dd><b>基礎を身につける</b>身だしなみや衛生管理、包丁の扱い方を学びます。</dd></div>
-      <div><dt>7〜9月</dt><dd><b>技術を磨く</b>夏の実習で調理のコツをつかみ、食育フェスにも参加します。</dd></div>
-      <div><dt>10〜12月</dt><dd><b>仲間と力を合わせる</b>登山や集合研修で、声をかけ合う大切さを体験します。</dd></div>
-      <div><dt>1〜3月</dt><dd><b>一年を振り返る</b>任せてもらえるようになった作業を振り返り、次の目標を決めます。</dd></div>
-    </dl>
-    <p class="note">年間の一例です。時期や内容は年度によって異なります。</p>
+    <p class="eyebrow">FIRST YEAR</p><h2>配属先が違っても、<wbr>同期と学べる。</h2>
+    <p class="td-intro">新卒研修は<strong>年14回</strong>。久しぶりに集まった同期と、給食室でうまくいったことも、困ったことも話せる時間です。2016年に開設した「フジノエキャリアカレッジ」では、本社や千歳調理研修所で学んだことを、配属先で先輩と一緒に実践します。</p>
+    <ol class="td-year">
+      <li>
+        <div class="td-copy"><p class="td-month">4〜6月</p><h3>はじめての給食室</h3><p>白衣の着方、手の洗い方、包丁の扱い方。一つずつ先輩と確認しながら、毎日の仕事の基本を身につけます。</p></div>
+        <div class="td-pair"><button type="button" class="td-photo td-ceremony" data-training-photo="入社式で、同期との記念写真" aria-haspopup="dialog" aria-label="写真を拡大　入社式で、同期との記念写真"><img src="../training/ceremony.webp" alt="入社式のステージに並ぶ新入社員と先輩たち" width="1536" height="1024" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-class" data-training-photo="講義に耳を傾ける時間" aria-haspopup="dialog" aria-label="写真を拡大　講義に耳を傾ける時間"><img src="../training/class.webp" alt="ペンを手にして研修会場で講義を聞く社員" width="1152" height="1536" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+      </li>
+      <li>
+        <div class="td-copy"><p class="td-month">7〜9月</p><h3>つくる楽しさ、伝える楽しさ</h3><p>夏の調理実習では、一食分を仕上げるまでの段取りを学びます。食育フェスでは、子どもたちに食の楽しさをどう伝えるかを考えます。</p></div>
+        <div class="td-pair"><button type="button" class="td-photo td-festival" data-training-photo="食育フェスで、みんなそろって" aria-haspopup="dialog" aria-label="写真を拡大　食育フェスで、みんなそろって"><img src="../training/festival.jpg" alt="食育フェスの手作りのパネルと大きな釜を囲む参加者" width="1536" height="864" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-kitchen" data-training-photo="調理実習で仕上げた一食" aria-haspopup="dialog" aria-label="写真を拡大　調理実習で仕上げた一食"><img src="../training/kitchen.jpg" alt="実習で作った料理をトレーに並べて紹介する2人" width="864" height="1536" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+      </li>
+      <li>
+        <div class="td-copy"><p class="td-month">10〜12月</p><h3>一人ひとりのペースで、山へ</h3><p>少し先を歩く仲間が振り返って声をかける。登山研修でのそんなやり取りは、忙しい給食室で周りに目を配る練習にもなります。</p></div>
+        <div class="td-pair"><button type="button" class="td-photo td-hike" data-training-photo="登山研修、見晴らしのいい場所で" aria-haspopup="dialog" aria-label="写真を拡大　登山研修、見晴らしのいい場所で"><img src="../training/hike.jpg" alt="山からの景色を背に笑顔を見せる登山研修の参加者" width="1706" height="960" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-ice" data-training-photo="ソフトクリームでひと休み" aria-haspopup="dialog" aria-label="写真を拡大　ソフトクリームでひと休み"><img src="../training/ice.jpg" alt="屋外でソフトクリームを手に並ぶ4人" width="960" height="1706" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+      </li>
+      <li>
+        <div class="td-copy"><p class="td-month">1〜3月</p><h3>一年の成長を振り返る</h3><p>春には先輩と一緒に進めていた作業のうち、今はどこまで一人でできるでしょう。一年を振り返り、次に挑戦したいことを決めます。</p></div>
+        <div class="td-pair"><button type="button" class="td-photo td-flowers" data-training-photo="花束と、仲間の笑顔" aria-haspopup="dialog" aria-label="写真を拡大　花束と、仲間の笑顔"><img src="../training/flowers.jpg" alt="色とりどりの花束を手に集まった仲間たち" width="1152" height="1536" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-park" data-training-photo="青空の下で、みんなと一枚" aria-haspopup="dialog" aria-label="写真を拡大　青空の下で、みんなと一枚"><img src="../training/park.jpg" alt="青空の広がる芝生の上に並ぶ仲間たち" width="1477" height="1108" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+      </li>
+    </ol>
+    <p class="note">年間の一例です。写真には過去の研修や交流の様子も含みます。時期や内容は年度によって異なります。</p>
   </section>
-  <section class="wrap compact story-section depth-section" id="training-program">
-    <p class="eyebrow">TRAINING PROGRAM</p><h2>給食室の仕事を、どう練習する？</h2>
-    <p>例えば「同じ献立を、決まった時間に、安全に届ける」という課題。調理実習や事例の話し合いで手順を学び、配属先で先輩と確かめながら実践します。</p>
+  <section class="wrap story-section depth-section" id="training-program">
+    <p class="eyebrow">TRAINING PROGRAM</p><h2>給食室の仕事を、<wbr>どう練習する？</h2>
+    <div class="td-workshops">
+      <article>
+        <div class="td-duo"><button type="button" class="td-photo td-practice" data-training-photo="包丁を使って、玉ねぎを切る練習" aria-haspopup="dialog" aria-label="写真を拡大　包丁を使って、玉ねぎを切る練習"><img src="../training/practice.webp" alt="まな板の上で玉ねぎを切る実習の様子" width="512" height="910" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-pot" data-training-photo="給食室で、大きな回転釜を使って" aria-haspopup="dialog" aria-label="写真を拡大　給食室で、大きな回転釜を使って"><img src="../training/pot.webp" alt="湯気の上がる回転釜で食材をかき混ぜる調理員" width="1108" height="1478" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+        <h3>包丁の練習から、大きな回転釜へ</h3>
+        <p>玉ねぎを同じ厚さに切るには、包丁をどう動かせばいいでしょう。実習で切り方を練習し、給食室ではたくさんの食材に均等に火が通るよう、先輩と一緒に仕上がりを確かめます。</p>
+      </article>
+      <article>
+        <div class="td-duo"><button type="button" class="td-photo td-cards" data-training-photo="ミッションカードを引く瞬間" aria-haspopup="dialog" aria-label="写真を拡大　ミッションカードを引く瞬間"><img src="../training/cards.jpg" alt="藤江のミッションカードを1枚選ぶ参加者" width="864" height="1536" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-report" data-training-photo="みんなの前で、考えたことを発表" aria-haspopup="dialog" aria-label="写真を拡大　みんなの前で、考えたことを発表"><img src="../training/report.jpg" alt="ミッションカードを掲げる人の隣でマイクを持って発表する社員" width="864" height="1536" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+        <h3>「調味料が足りない」どうする？</h3>
+        <p>ミッションカードを引くと、給食室で起こりそうな出来事が書かれています。まず何を確かめるか、誰に伝えるか。仲間と話し合い、考えた対応を発表します。</p>
+      </article>
+    </div>
+    <div class="compact td-details">
+    <details><summary>衛生管理・調理実習・現場での学び</summary><div class="answer">
     <dl class="depth-list">
       <dt>衛生と安全</dt><dd>手洗いをはじめ、アレルギーへの対応、異物の混入や食中毒の予防、けがや緊急時の対応を学びます。</dd>
       <dt>調理実習</dt><dd>食材の扱い方や包丁の使い方を練習します。保育園では子どもの成長に合わせた切り方や仕上がりも考えます。</dd>
       <dt>現場実習（OJT）</dt><dd>研修で覚えた作業を先輩と一緒に進めます。迷った場面は、次の研修で同期や担当者にも相談できます。</dd>
     </dl>
+    </div></details>
     <details><summary>経験や役割に合わせた研修</summary><div class="answer"><dl class="depth-list">
       <dt>パートスタッフ</dt><dd>作業の基本や衛生管理、職場での声のかけ方を学びます。</dd>
       <dt>学校・保育園の社員</dt><dd>配属先ごとの調理技術や衛生上の注意点を学びます。</dd>
@@ -1560,6 +1661,7 @@ html{scroll-behavior:smooth}
       <a class="plain" href="https://www.mext.go.jp/a_menu/sports/syokuiku/08040316.htm">文部科学省「学校給食調理場における手洗いマニュアル」</a><br>
       <a class="plain" href="https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000168026.pdf">厚生労働省「大量調理施設衛生管理マニュアル」（PDF）</a>
     </div></details>
+    </div>
   </section>
   <section class="muted-section" id="training-career"><div class="wrap story-section intro">
     <div>
@@ -1572,6 +1674,11 @@ html{scroll-behavior:smooth}
       <p>3か月ごとにチェック表を使って、できるようになったことと、次に練習したいことを一緒に確認します。</p>
     </div>
   </div></section>
+  <section class="wrap story-section" id="training-photos">
+    <p class="eyebrow">PHOTO ALBUM</p><h2>給食室を出ても、仲間。</h2>
+    <div class="td-strip"><button type="button" class="td-photo td-bbq" data-training-photo="バーベキュー会場で集合！" aria-haspopup="dialog" aria-label="写真を拡大　バーベキュー会場で集合！"><img src="../training/bbq.jpg" alt="木立に囲まれたバーベキュー会場での集合写真" width="1477" height="1108" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-bread" data-training-photo="揚げパンのブースで" aria-haspopup="dialog" aria-label="写真を拡大　揚げパンのブースで"><img src="../training/bread.jpg" alt="揚げパンののぼりとコッペパンを並べた調理台の前に立つ4人" width="1536" height="864" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button><button type="button" class="td-photo td-vineyard" data-training-photo="ぶどう畑で、仲間と一緒に" data-album="15" aria-haspopup="dialog" aria-label="写真を拡大　ぶどう畑で、仲間と一緒に"><img src="assets/vineyard.webp" alt="ぶどう園で大きな房を手に記念撮影する4人" width="1477" height="1108" loading="lazy" decoding="async"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10h12M10 4v12"/></svg></span></button></div>
+    <div class="td-more"><button type="button" class="btn blue" data-open-training aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>研修アルバムを見る<small>16枚</small></button></div>
+  </section>
   <section class="wrap compact story-section depth-section" id="training-work">
     <p class="eyebrow">WORK &amp; LEARNING</p><h2>研修の日や、学校の夏休みは？</h2>
     <p>社員研修は勤務時間に含まれます。学校給食の社員には、年7回の土曜研修に対して、夏休みや冬休みなどの期間に振替休日があります。</p>
@@ -1811,18 +1918,24 @@ const photoLabels=[
   'お出かけ先での昼ごはん'
 ];
 const shots=photoLabels.map((label,i)=>i===0?one('.panorama img'):one('[data-album="'+i+'"] img[src]'));
-let shot=0;
+const trainingButtons=all('#training button[data-training-photo]');
+const trainingShots=trainingButtons.map(button=>button.querySelector('img'));
+const trainingLabels=trainingButtons.map(button=>button.dataset.trainingPhoto);
+let currentShots=shots,currentLabels=photoLabels,shot=0;
 function updatePhoto(i){
-  shot=(i+shots.length)%shots.length;
+  shot=(i+currentShots.length)%currentShots.length;
   const img=one('.album-photo');
-  img.src=shots[shot].src;
-  img.alt=shots[shot].alt;
-  one('.album-caption').textContent=photoLabels[shot];
-  one('.album-counter').textContent=(shot+1)+' / '+shots.length;
+  img.src=currentShots[shot].src;
+  img.alt=currentShots[shot].alt;
+  one('.album-caption').textContent=currentLabels[shot];
+  one('.album-counter').textContent=(shot+1)+' / '+currentShots.length;
 }
-function openAlbum(i){
+function openAlbum(i,training=false){
+  currentShots=training?trainingShots:shots;
+  currentLabels=training?trainingLabels:photoLabels;
+  const title=training?'研修フォトアルバム':'藤江のフォトアルバム';
   modal.classList.add('with-photos');
-  showContent('<h2 id="fj-modal-title" tabindex="-1">藤江のフォトアルバム</h2><figure><img class="album-photo" alt=""><figcaption class="album-caption" aria-live="polite"></figcaption></figure><div class="album-controls"><button type="button" class="prev-frame">前の写真</button><span class="album-counter" aria-live="polite"></span><button type="button" class="next-frame">次の写真</button></div>');
+  showContent('<h2 id="fj-modal-title" tabindex="-1">'+title+'</h2><figure><img class="album-photo" alt=""><figcaption class="album-caption" aria-live="polite"></figcaption></figure><div class="album-controls"><button type="button" class="prev-frame">前の写真</button><span class="album-counter" aria-live="polite"></span><button type="button" class="next-frame">次の写真</button></div>');
   updatePhoto(i);
   one('.prev-frame').addEventListener('click',()=>updatePhoto(shot-1));
   one('.next-frame').addEventListener('click',()=>updatePhoto(shot+1));
@@ -1837,7 +1950,9 @@ function openAlbum(i){
     start=null;
   },{passive:true});
 }
-all('button[data-album]').forEach(b=>b.addEventListener('click',()=>openAlbum(Number(b.dataset.album))));
+trainingButtons.forEach((button,i)=>button.addEventListener('click',()=>openAlbum(i,true)));
+all('[data-open-training]').forEach(button=>button.addEventListener('click',()=>openAlbum(0,true)));
+all('button[data-album]:not([data-training-photo])').forEach(b=>b.addEventListener('click',()=>openAlbum(Number(b.dataset.album))));
 modal.addEventListener('keydown',ev=>{
   if(!modal.classList.contains('with-photos'))return;
   if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){
