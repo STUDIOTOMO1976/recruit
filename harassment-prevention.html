@@ -9,68 +9,91 @@
 * { box-sizing: border-box;}
 body {
 margin: 0;
-font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
-color: #333;
-background: #f7fcf8;
+font-family: "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic", Meiryo, "Noto Sans CJK JP", sans-serif;
+color: #493126;
+background: #fbf3e6;
 line-height: 1.9;
 font-size: 16px;
 }
+.fj-sites{display:grid;grid-template-columns:1fr 1fr;background:#edf5ff;font-family:inherit;isolation:isolate}
+.fj-sites a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;position:relative;gap:.66em;color:#104e89;min-height:44px;line-height:1.35;font-size:15px;font-weight:700;letter-spacing:.045em;text-decoration:none;padding:6px 10px}
+.fj-sites a:first-child{color:#fff;background:#b74304}
+.fj-sites a:last-child:hover{background:#dceeff}
+.fj-sites a:focus-visible{outline:3px solid #ffad4b;outline-offset:-4px}
+.fj-sites a:after{content:"";width:6px;height:6px;transform:rotate(45deg);border-right:2px solid currentColor;border-top:2px solid currentColor;margin-inline:5px}
+.fj-sites a:first-child:after{order:-1;transform:rotate(-135deg)}
+.fj-sites svg{display:block;flex-shrink:0;width:1.32em;height:1.32em;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.95}
+.fj-sites a:first-child svg{color:#ffdf9e}
+.fj-sites strong{font:inherit;font-weight:800}
+.fj-sites a span{font-size:.84em;letter-spacing:.025em;line-height:1.15;border-left:1px solid #a4bcd5;padding-left:.84em}
+@media(max-width:680px){
+.fj-sites a{font-size:14px;gap:7px;letter-spacing:.015em}
+.fj-sites a span{display:none}
+.fj-sites a:after{width:5px;height:5px;margin-inline:1px}
+}
+.fj-sites a:first-child span{border-left-color:#ffe3be99}
+.fj-sites a:first-child:hover{background:#a43c03}
+@media print{.fj-sites{display:none}}
 .wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 56px;}
 header.page-head {
-background: #fff;
+background: linear-gradient(118deg,#ffe7c5,#fffaf2);
 border-radius: 16px;
 padding: 34px 28px 26px;
-box-shadow: 0 2px 10px rgba(0,0,0,.05);
+box-shadow: 0 2px 10px rgba(132,68,16,.05);
 margin-top: 18px;
 }
-.company { color: #2e7d4f; font-weight: bold; font-size: 14px; letter-spacing:.08em;}
-h1 { font-size: 26px; line-height: 1.5; margin: 10px 0 14px; color: #234;}
-.lead { margin: 0; color: #444;}
+.company { color: #a43c03; font-weight: bold; font-size: 14px; letter-spacing:.08em;}
+h1 { word-break:keep-all; overflow-wrap:anywhere; font-size: 26px; line-height: 1.5; margin: 10px 0 14px; color: #58301d;}
+.lead { margin: 0; color: #563421;}
 section {
 background: #fff;
 border-radius: 16px;
 padding: 26px 28px;
-box-shadow: 0 2px 10px rgba(0,0,0,.05);
+box-shadow: 0 2px 10px rgba(132,68,16,.05);
 margin-top: 20px;
 }
 h2 {
 font-size: 19px;
 margin: 0 0 12px;
 padding-left: 12px;
-border-left: 6px solid #ffb45f;
-color: #234;
+border-left: 6px solid #e76a18;
+color: #58301d;
 line-height: 1.5;
 }
 p { margin: 8px 0;}
+li::marker { color:#a43c03; font-weight:bold;}
 ol.rules { margin: 8px 0 4px; padding-left: 1.4em;}
 ol.rules li { margin: 10px 0;}
 ul.notes { margin: 8px 0; padding-left: 1.2em;}
 ul.notes li { margin: 6px 0;}
 .window-box {
 background: #fff8eb;
-border: 2px solid #ffb45f;
+border: 1px solid #eb9953;
 border-radius: 12px;
 padding: 18px 20px;
 margin-top: 14px;
 }
-.window-box.w-title { font-weight: bold; font-size: 17px; margin-bottom: 6px;}
-.window-box a { color: #1a5fb4;}
+.window-box .w-title { font-weight: bold; font-size: 17px; margin-bottom: 6px;}
+.window-box a { color: #a43c03; overflow-wrap:anywhere;}
 .tel { font-size: 20px; font-weight: bold; letter-spacing:.03em;}
-.date { text-align: right; color: #666; margin-top: 10px; font-size: 14px;}
-footer { text-align: center; margin-top: 30px; color: #666; font-size: 14px;}
-footer a { color: #2e7d4f;}
+.date { text-align: right; color: #6e533f; margin-top: 10px; font-size: 14px;}
+footer { text-align: center; margin-top: 30px; color: #6e533f; font-size: 14px;}
+footer a { color: #a43c03;}
 @media (max-width: 600px) {
-h1 { font-size: 22px;}
+h1 { font-size: clamp(19px, 5.6vw, 22px);}
+.wrap { padding: 0 14px 36px;}
+.window-box { padding: 16px 12px;}
 section, header.page-head { padding: 22px 18px;}
 }
 </style>
 </head>
 <body>
+<nav class="fj-sites noPrint" aria-label="採用区分"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></svg><strong>採用検索</strong><span>中途・パート</span></a><a href="./newgrad/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5q6 5 12 0v-5m4-2v7"/></svg><strong>新卒採用</strong><span>募集要項・説明会</span></a></nav>
 <div class="wrap">
 
 <header class="page-head">
 <div class="company">株式会社藤江</div>
-<h1>採用活動におけるハラスメント防止について</h1>
+<h1>採用活動における<wbr>ハラスメント防止について</h1>
 <p class="lead">株式会社藤江は、応募してくださるすべての方が安心して就職活動に臨めるよう、採用活動におけるハラスメントの防止に取り組んでいます。</p>
 </header>
 
@@ -115,7 +138,7 @@ section, header.page-head { padding: 22px 18px;}
 </section>
 
 <footer>
-<p><a href="index.html">藤江おしごと発見（採用のご案内）へ戻る</a></p>
+<p><a href="index.html">中途・パートの採用検索へ戻る</a></p>
 <p>株式会社藤江</p>
 </footer>
 

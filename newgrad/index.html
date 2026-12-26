@@ -1013,6 +1013,67 @@ html{scroll-behavior:smooth}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+#fj28 .fj-sites a:first-child:not([aria-current]){color:#934113;background:#fff0da}
+#fj28 .fj-sites a:first-child:not([aria-current]):hover{color:#7d2c05;background:#ffe3bb}
+#fj28 .fj-sites a:first-child:not([aria-current]) span{border-color:#d3aa82}
+#fj28 .depth-links{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:10px 0}
+#fj28 .depth-links a{display:flex;justify-content:center;align-items:center;gap:9px;line-height:1.4;min-height:46px;padding:6px 20px;font-size:15px;font-weight:750;color:var(--navy)}
+#fj28 .depth-links a:after{content:"";width:6px;height:6px;border:2px solid var(--blue);border-top:0;border-left:0;transform:translateY(-2px) rotate(45deg)}
+#fj28 .depth-links a:hover{text-decoration:underline;text-underline-offset:.35em}
+#fj28 .depth-note{background:#eff7ff;border-radius:16px;padding:22px 25px;margin-block:22px}
+#fj28 .depth-note h3{margin-bottom:8px}
+#fj28 .depth-list{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;line-height:1.75;margin:22px 0}
+#fj28 .depth-list dt{font-weight:800;color:var(--navy)}
+#fj28 .depth-list dd{margin:0}
+#fj28 #research-memo label{display:flex;align-items:center;gap:12px;min-height:54px;cursor:pointer;font-weight:700;border-bottom:1px solid #cee1ee;padding-block:10px}
+#fj28 #research-memo input{margin:0;width:21px;height:21px;flex-shrink:0;accent-color:var(--blue)}
+#fj28 #research-memo textarea{display:block;box-sizing:border-box;width:100%;height:8.5em;margin:20px 0 0;border:1px solid #9bbfdf;background:#fff;color:var(--ink);padding:12px 16px;border-radius:12px;resize:vertical;font:inherit;line-height:1.65;font-size:16px}
+#fj28 #research-memo .btn:disabled{opacity:.55;cursor:default}
+#fj28 #research-memo :focus-visible{outline:3px solid #1972c6;outline-offset:3px}
+#fj28 .depth-section .actions a.plain{min-height:44px}
+#fj28 #training-program{padding-top:0}
+@media(max-width:760px){
+#fj28 .depth-links{display:grid;grid-template-columns:1fr 1fr;padding:4px 0;width:92%}
+#fj28 .depth-links a{gap:6px;letter-spacing:0;font-size:14px;padding:8px 0}
+#fj28 .depth-note{padding:18px}
+#fj28 .depth-list{grid-template-columns:1fr;gap:4px}
+#fj28 .depth-list dd+dt{margin-top:10px}
+#fj28 .depth-section .actions{gap:3px 16px}
+}
+
+
+#fj28 #manga{text-align:center;padding-block:36px 65px}
+#fj28 #manga h2{margin-bottom:4px}
+#fj28 .comic-stage{display:flex;gap:6px;justify-content:center;margin:18px auto 0}
+#fj28 .comic-page{display:block;cursor:zoom-in;flex:none;width:min(49%,max(300px,44vh));color:var(--deep);font-size:15px;font-weight:700}
+#fj28 .comic-page img{width:100%;background:var(--faint);aspect-ratio:1055/1491;box-shadow:0 4px 18px #1139631f;border:1px solid var(--line)}
+#fj28 .comic-page span{display:inline-flex;align-items:center;min-height:44px;gap:6px}
+#fj28 .comic-page span:after{content:"＋";display:inline-grid;place-items:center;border:1.5px solid;border-radius:100%;width:17px;height:17px;line-height:1}
+#fj28 .comic-tools{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:16px;color:var(--navy);font-weight:800;font-size:15px}
+#fj28 .comic-tools button{min-height:44px;color:var(--deep);border-radius:30px;padding:0 22px;background:var(--faint)}
+#fj28 .comic-tools button:enabled:hover{background:#dbedff}
+#fj28 .comic-tools button:disabled{color:#5b6d7a;background:#f5f6f8;cursor:default}
+#fj28 .comic-tools span{min-width:7em}
+#fj28 .comic-error{font-size:15px;color:var(--ink);display:block;margin:14px auto}
+#fj28 #fj-modal.with-comic{width:min(97vw,1090px);max-height:96vh;max-height:96dvh;border-radius:16px}
+#fj28 .with-comic .modal-inner{padding:8px}
+#fj28 .with-comic #fj-close-button{margin:0;top:0}
+#fj28 #fj-modal.with-comic h2{font-size:17px;display:flex;align-items:center;min-height:44px;padding-left:8px}
+#fj28 .comic-zoom{position:relative;overflow:auto;overscroll-behavior:contain;max-height:calc(96vh - 134px);max-height:calc(96dvh - 134px);margin-top:6px}
+#fj28 .comic-zoom img{width:1055px;max-width:none;margin:auto}
+#fj28 .comic-zoom.fit img{width:auto;max-width:100%;max-height:calc(96vh - 134px);max-height:calc(96dvh - 134px)}
+#fj28 .with-comic .comic-tools{gap:6px;margin-top:6px}
+#fj28 .with-comic .comic-tools button{font-size:14px;padding-inline:12px}
+@media(min-width:761px){
+#fj28 .comic-stage[data-spread="0"] .comic-page:not([data-leaf="0"]),#fj28 .comic-stage[data-spread="1"] .comic-page:not([data-leaf="1"]),#fj28 .comic-stage[data-spread="2"] .comic-page:not([data-leaf="2"]){display:none}
+}
+@media(max-width:760px){
+#fj28 #manga{width:94%;padding-top:24px}
+#fj28 #manga .comic-tools{display:none}
+#fj28 .comic-stage{flex-direction:column;gap:20px}
+#fj28 .comic-page{width:100%}
+}
 </style>
 </head><body>
 
@@ -1110,9 +1171,9 @@ html{scroll-behavior:smooth}
       <div class="study" id="study">
         <img src="assets/fupyon.webp" width="1254" height="1254" alt="ふーぴょん" loading="lazy">
         <div><h3>マンガで読む、藤江の企業研究</h3>
-          <p>就活から入社、初めての給食室までをマンガで紹介。給食の用語や藤江の歴史も、公式ページで調べられます。</p>
+          <p>就活から入社、初めての給食室までをマンガで紹介。給食の用語や藤江の歴史も、企業研究ページで調べられます。</p>
         </div>
-        <a class="btn line" href="https://www.fujinoe.com/recruit/kigyoukennkyu.html#manga"><svg class="ico"><use href="#fj-book"/></svg>マンガを読む</a>
+        <a class="btn line" href="#manga"><svg class="ico"><use href="#fj-book"/></svg>マンガを読む</a>
       </div>
     </div>
   </section>
@@ -1186,7 +1247,7 @@ html{scroll-behavior:smooth}
         <div><h3>配属先が違っても、同期と学べる。</h3><p>社内の研修機関「FUJINOE CAREER COLLEGE」では、包丁の使い方や衛生管理を実習で学びます。現場で悩んだら、若手の先輩が務めるメンターや研修担当者に相談できます。</p>
           <a class="plain" href="#training">新卒研修の一年を見る</a></div>
         <div><h3>その先に、どんな道がある？</h3><p>入社2年後を目安に、副責任者のサブチーフを目指せます。現場をまとめるチーフや、資格を活かして学校栄養士や本社栄養士として働く道もあります。</p>
-          <a class="plain" href="https://www.fujinoe.com/recruit/interview.html">社員インタビューを読む</a></div>
+          <a class="plain" href="../#interviews">社員インタビューを読む</a></div>
       </div>
       <details class="stories"><summary>給食室から広がる、先輩たちのキャリア</summary><div class="answer">
       <p><b>現場のリーダーへ</b><br>サブチーフが作業の進み具合を見ながら仲間を支え、チーフは衛生管理から人員配置まで給食室全体をまとめます。</p>
@@ -1314,6 +1375,7 @@ html{scroll-behavior:smooth}
       <button type="button" class="topic-image" data-album="10" aria-haspopup="dialog" aria-label="写真を開く　野菜の下ごしらえ"><img src="assets/greens.webp" alt="給食室で葉野菜を切るスタッフ" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button>
     </div>
   </section>
+<nav class="depth-links wrap" aria-label="高校生採用のページ内メニュー"><a href="#school-flow">応募の流れ</a><a href="#school-family">先生・保護者の方</a><a href="#school-faq">よくある質問</a><a href="#training-year">入社後の研修</a></nav>
   <section class="story-section wrap compact" id="school-flow">
     <p class="eyebrow">HOW TO APPLY</p>
     <h2>まずは、進路指導の先生へ。</h2>
@@ -1324,13 +1386,21 @@ html{scroll-behavior:smooth}
       <li><h3>学校を通じて応募</h3><p>履歴書などの応募書類を準備し、学校から提出します。応募時期や必要書類は学校の案内に沿ってください。</p></li>
       <li><h3>面接、その後の連絡</h3><p>面接では、給食の仕事に興味を持ったきっかけを、自分の言葉で話してみてください。選考結果は学校に届きます。</p></li>
     </ol>
-    <div class="actions"><a class="btn blue" href="https://www.fujinoe.com/dcms_media/other/%E8%97%A4%E6%B1%9F%E6%A7%98_%E3%81%8A%E4%BB%95%E4%BA%8B%E7%B4%B9%E4%BB%8B%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88_fix_A4.pdf">仕事紹介を見る（PDF・全2ページ）</a><a class="plain" href="https://www.fujinoe.com/recruit/highschool.html">藤江公式の高校生採用ページ</a></div>
-    <p class="note">公式ページの求人票は卒業年度をご確認ください。2028年卒の募集条件や予定は、学校に届く該当年度の求人票でご確認いただけます。</p>
+    <div class="actions"><a class="btn blue" href="https://www.fujinoe.com/dcms_media/other/%E8%97%A4%E6%B1%9F%E6%A7%98_%E3%81%8A%E4%BB%95%E4%BA%8B%E7%B4%B9%E4%BB%8B%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88_fix_A4.pdf">仕事紹介を見る（PDF・全2ページ）</a><a class="plain" href="#school">給食室の一日を写真で見る</a></div>
+    <div class="depth-note" id="school-family">
+      <h3>先生・保護者の皆様へ</h3>
+      <p>藤江は2007年から高校新卒の採用を続けています。入社後は、先輩の実技指導に加え、メンターや研修担当者にも仕事の悩みを相談できます。学校での会社説明や本社見学のご希望は、進路指導の先生から人事部にご相談ください。</p>
+      <div class="actions"><a class="plain" href="tel:0356255817">人事部　03-5625-5817</a><a class="plain" href="#training-career">成長を支える仕組み</a></div>
+    </div>
+    <details><summary>2027年3月卒業予定の方の求人票</summary><div class="answer">
+      <a class="plain" href="https://www.fujinoe.com/dcms_media/other/2027%E9%AB%98%E5%8D%92%E6%B1%82.pdf">高校生向け求人票（2027年卒・PDF）</a>
+      <p class="note">2028年卒の方は、学校に届くご自身の卒業年度の求人票で、募集条件と日程をご確認ください。</p>
+    </div></details>
   </section>
   <section class="muted-section"><div class="wrap compact story-section">
-    <h2>初めての仕事、ここが気になる。</h2>
+    <h2 id="school-faq">初めての仕事、ここが気になる。</h2>
     <details><summary>調理の経験が少なくても大丈夫？</summary><div class="answer">入社後に手洗いや食材の扱い方など、給食づくりの基本を学べます。必要な資格は職種ごとに違うので、希望する職種の求人票で確認しましょう。</div></details>
-    <details><summary>朝からどんなことをするの？</summary><div class="answer">朝礼の後は、届いた食材の確認や準備。お昼までに調理し、クラスごとに分けます。午後は食器を洗い、次の日の準備をします。<br><a class="plain" href="#school">学校給食の一日を写真で見る</a></div></details>
+    <details><summary>朝からどんなことをするの？</summary><div class="answer">学校給食の一例では、朝7時に出勤し、届いた食材を確認します。午前中に調理し、お昼に合わせてクラスごとに取り分けます。午後は洗浄、記録、翌日の準備をして16時ごろに退勤します。勤務時間は配属先によって異なります。<br><a class="plain" href="#school">学校給食の一日を写真で見る</a></div></details>
     <details><summary>入社後に困ったとき、誰に聞ける？</summary><div class="answer">配属先の先輩に加えて、研修を担当する社員にも相談できます。<br><a class="plain" href="#training">研修と相談の仕組みを見る</a></div></details>
     
   </div></section>
@@ -1342,11 +1412,12 @@ html{scroll-behavior:smooth}
         <p class="topic-label"><svg class="ico" aria-hidden="true"><use href="#fj-book"/></svg>企業研究</p>
         <h1>一日約<em>10万食。</em><br>どこでつくるの？</h1>
         <p>藤江が主に給食をつくるのは、学校や保育園の中。食べる子どもたちのすぐ近くに、それぞれの給食室があります。</p>
-        <div class="actions"><a class="btn blue" href="https://www.fujinoe.com/recruit/kigyoukennkyu.html#manga">マンガで藤江を知る</a><a class="plain" href="#word-game">給食クイズに挑戦</a></div>
+        <div class="actions"><a class="btn blue" href="#manga">マンガで藤江を知る</a><a class="plain" href="#word-game">給食クイズに挑戦</a></div>
       </div>
       <button type="button" class="topic-image" data-album="9" aria-haspopup="dialog" aria-label="写真を開く　給食室で仲間と一緒に"><img src="assets/kitchen.webp" alt="ピンクのエプロンを着た3人が、調理台に並んで作業する様子" width="1108" height="1477" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button>
     </div>
   </section>
+  <nav class="depth-links wrap" aria-label="企業研究のページ内メニュー"><a href="#research-words">給食用語・沿革</a><a href="#word-game">給食クイズ</a><a href="#research-memo">質問メモ</a><a href="#manga">採用漫画</a></nav>
   <section class="story-section wrap">
     <div class="intro">
       <div><p class="eyebrow">COMPANY PROFILE</p><h2>藤江って、どんな会社？</h2>
@@ -1360,6 +1431,29 @@ html{scroll-behavior:smooth}
         <p class="note">2026年12月時点。学校給食の調理と栄養士業務を合わせて184校です。</p>
       </div>
     </div>
+  </section>
+  <section class="wrap compact story-section depth-section" id="research-words" style="padding-top:0">
+    <p class="eyebrow">KITCHEN NOTES</p><h2>給食室のことばと、藤江の歩み</h2>
+    <details><summary>カレーが教室に届くまで</summary><div class="answer">
+      <dl class="depth-list">
+        <dt>検収</dt><dd>届いたじゃがいもやにんじんを見て、注文した量と合っているか、傷みがないかを確かめます。</dd>
+        <dt>切裁</dt><dd>火の通り方をそろえるために、大きさを意識して野菜を切ります。</dd>
+        <dt>加熱調理</dt><dd>大きな釜の底から具材を混ぜ、加熱の状態を確認して記録します。</dd>
+        <dt>配缶</dt><dd>できあがったカレーを、学年とクラスの人数に応じて食缶に分けます。</dd>
+      </dl><a class="plain" href="#work">実際の仕事を写真で見る</a></div>
+    </details>
+    <details><summary>給食をつくる場所と、受託する仕事</summary><div class="answer"><dl class="depth-list">
+      <dt>親子給食</dt><dd>一つの学校で調理して近隣の学校にも届ける方式です。給食センターから複数の学校に届ける「センター方式」とは調理場所が異なります。</dd>
+      <dt>給食受託</dt><dd>学校や自治体などから、献立に基づく調理、配缶、洗浄、衛生管理などの仕事を引き受けます。</dd>
+      <dt>栄養士業務受託</dt><dd>食材の発注、献立づくり、アレルギー対応、食育など、契約に応じた栄養士の仕事を担います。</dd>
+      <dt>ドライ運用</dt><dd>調理場の床ができるだけぬれないように作業することです。</dd>
+    </dl></div></details>
+    <details><summary>藤江の歩み</summary><div class="answer"><dl class="depth-list">
+      <dt>1976年</dt><dd>「安全な食事を提供する」を理念に藤江を設立。</dd>
+      <dt>1986年</dt><dd>学校給食の受託を開始。</dd>
+      <dt>2012年</dt><dd>栄養士の業務にも受託の範囲を広げました。</dd>
+      <dt>2016年</dt><dd>社員向けの研修機関「フジノエキャリアカレッジ」を設立。</dd>
+    </dl><a class="plain" href="#training">研修の内容を見る</a></div></details>
   </section>
   <section class="word-section" id="word-game">
     <div class="wrap compact story-section">
@@ -1381,6 +1475,48 @@ html{scroll-behavior:smooth}
     <p class="note">マイナビ2028「働き方データ」の2026年度表記による会社全体の数値です。職種別の勤務条件は募集要項でご確認ください。</p>
     <div class="actions"><a class="btn blue" href="https://job.mynavi.jp/28/pc/search/corp203111/outline.html">マイナビ2028で会社概要を見る</a><a class="btn line" href="https://job.rikunabi.com/company_jobs/440097289/">リクナビで藤江を見る</a><a class="plain" href="#jobs">学校と保育園の条件を比べる</a></div>
   </section>
+  <section class="muted-section depth-section" id="research-memo"><div class="wrap compact story-section">
+    <p class="eyebrow">QUESTION MEMO</p><h2>説明会で何を聞きたい？</h2>
+    <p>聞きたいことを選ぶと、説明会に持っていける質問メモができます。</p>
+    <label><input type="checkbox">給食の時間に間に合わせるため、いつ、誰と声をかけ合いますか？</label>
+    <label><input type="checkbox">アレルギー対応の給食は、どの段階で誰が確認しますか？</label>
+    <label><input type="checkbox">一年目に初めて任された料理と、先輩のアドバイスを教えてください。</label>
+    <textarea id="fj-questions" readonly aria-label="説明会で聞きたいことのメモ" placeholder="選んだ質問がここに並びます"></textarea>
+    <div class="actions"><button type="button" class="btn blue" id="fj-copy-questions" disabled>質問をコピー</button><a href="#event" class="plain">説明会の日程を見る</a></div>
+    <p class="note" id="fj-memo-status" role="status">選んだ内容は送信されません。ページを離れる前にコピーできます。</p>
+  </div></section>
+  <section class="wrap story-section" id="manga" aria-labelledby="comic-title">
+    <p class="eyebrow">RECRUIT MANGA</p>
+    <h2 id="comic-title">未来に向かう君へ</h2>
+    <p>給食をつくる仕事に出会った、<wbr><span style="display:inline-block">わたしの就活物語。</span></p>
+    <div class="comic-tools">
+      <button type="button" disabled>← 前へ</button><span aria-live="polite">表紙</span><button type="button">次へ →</button>
+    </div>
+    <p class="comic-error" hidden role="status">画像を読み込めませんでした。<a class="plain" href="https://www.fujinoe.com/recruit/kigyoukennkyu.html#manga">藤江公式サイトでマンガを読む</a></p>
+    <div class="comic-stage" data-spread="0">
+      <button type="button" class="comic-page" data-leaf="0" aria-haspopup="dialog">
+        <img src="https://www.fujinoe.com/dcms_media/image/fj-manga-v3-00_cover.webp" width="1055" height="1491" loading="lazy" decoding="async" alt="給食をつくる仕事に出会った、わたしの就活物語。">
+        <span>表紙を拡大</span>
+      </button>
+      <button type="button" class="comic-page" data-leaf="1" aria-haspopup="dialog">
+        <img src="https://www.fujinoe.com/dcms_media/image/fj-manga-v3-01_kitchen.webp" width="1055" height="1491" loading="lazy" decoding="async" alt="自校式給食の厨房と、両国本社へ向かう栄養士志望の学生。">
+        <span>1ページを拡大</span>
+      </button>
+      <button type="button" class="comic-page" data-leaf="1" aria-haspopup="dialog">
+        <img src="https://www.fujinoe.com/dcms_media/image/fj-manga-v3-02_briefing.webp" width="1055" height="1491" loading="lazy" decoding="async" alt="会社説明会で先輩から研修や同期の話を聞き、藤江で働きたいと思う。">
+        <span>2ページを拡大</span>
+      </button>
+      <button type="button" class="comic-page" data-leaf="2" aria-haspopup="dialog">
+        <img src="https://www.fujinoe.com/dcms_media/image/fj-manga-v3-03_interview.webp" width="1055" height="1491" loading="lazy" decoding="async" alt="面接で「おかわりしたくなる給食を作りたい」と伝え、内定。">
+        <span>3ページを拡大</span>
+      </button>
+      <button type="button" class="comic-page" data-leaf="2" aria-haspopup="dialog">
+        <img src="https://www.fujinoe.com/dcms_media/image/fj-manga-v3-04_school_lunch.webp" width="1055" height="1491" loading="lazy" decoding="async" alt="入社式から新人研修を経て学校の給食室へ。カレーをおかわりする子どもの声。">
+        <span>4ページを拡大</span>
+      </button>
+    </div>
+    <div class="actions" style="justify-content:center"><a class="btn blue" href="#event">説明会の日程を見る</a><a class="plain" href="#training-year">一年目の研修を見る</a></div>
+  </section>
 </div>
 <div id="training" data-page role="tabpanel" tabindex="0" aria-labelledby="fj-tab-training" hidden>
   <section class="feature train-feature">
@@ -1394,6 +1530,7 @@ html{scroll-behavior:smooth}
       <button type="button" class="topic-image" data-album="15" aria-haspopup="dialog" aria-label="写真を開く　ぶどう畑で、仲間と一緒に"><img src="assets/vineyard.webp" alt="ぶどう園で大きな房を手に記念撮影する4人" width="1477" height="1108" loading="lazy" decoding="async"><span><svg class="ico" aria-hidden="true"><use href="#fj-camera"/></svg>拡大</span></button>
     </div>
   </section>
+<nav class="depth-links wrap" aria-label="研修のページ内メニュー"><a href="#training-year">一年の流れ</a><a href="#training-program">研修内容</a><a href="#training-career">キャリア・相談</a><a href="#training-work">研修と勤務</a></nav>
   <section class="wrap story-section" id="training-year">
     <p class="eyebrow">FIRST YEAR</p><h2>一年目は、何を学ぶ？</h2>
     <p>2016年に開設した社内の研修機関「フジノエキャリアカレッジ」。本社や千歳調理研修所で学んだことを、配属先で先輩と一緒に実践します。</p>
@@ -1403,9 +1540,28 @@ html{scroll-behavior:smooth}
       <div><dt>10〜12月</dt><dd><b>仲間と力を合わせる</b>登山や集合研修で、声をかけ合う大切さを体験します。</dd></div>
       <div><dt>1〜3月</dt><dd><b>一年を振り返る</b>任せてもらえるようになった作業を振り返り、次の目標を決めます。</dd></div>
     </dl>
-    <p class="note">年間の一例です。内容や時期は年度によって変わります。学校給食勤務では、年7回の土曜研修日に振替休日があります。</p>
+    <p class="note">年間の一例です。時期や内容は年度によって異なります。</p>
   </section>
-  <section class="muted-section"><div class="wrap story-section intro">
+  <section class="wrap compact story-section depth-section" id="training-program">
+    <p class="eyebrow">TRAINING PROGRAM</p><h2>給食室の仕事を、どう練習する？</h2>
+    <p>例えば「同じ献立を、決まった時間に、安全に届ける」という課題。調理実習や事例の話し合いで手順を学び、配属先で先輩と確かめながら実践します。</p>
+    <dl class="depth-list">
+      <dt>衛生と安全</dt><dd>手洗いをはじめ、アレルギーへの対応、異物の混入や食中毒の予防、けがや緊急時の対応を学びます。</dd>
+      <dt>調理実習</dt><dd>食材の扱い方や包丁の使い方を練習します。保育園では子どもの成長に合わせた切り方や仕上がりも考えます。</dd>
+      <dt>現場実習（OJT）</dt><dd>研修で覚えた作業を先輩と一緒に進めます。迷った場面は、次の研修で同期や担当者にも相談できます。</dd>
+    </dl>
+    <details><summary>経験や役割に合わせた研修</summary><div class="answer"><dl class="depth-list">
+      <dt>パートスタッフ</dt><dd>作業の基本や衛生管理、職場での声のかけ方を学びます。</dd>
+      <dt>学校・保育園の社員</dt><dd>配属先ごとの調理技術や衛生上の注意点を学びます。</dd>
+      <dt>チーフ・サブチーフ</dt><dd>作業の進み具合や安全の管理、後輩の育成を学びます。</dd>
+      <dt>サブマネージャー</dt><dd>各職場の課題を持ち寄り、チームを支えるための改善案を出し合います。</dd>
+    </dl></div></details>
+    <details><summary>研修で参考にする衛生管理の資料</summary><div class="answer">
+      <a class="plain" href="https://www.mext.go.jp/a_menu/sports/syokuiku/08040316.htm">文部科学省「学校給食調理場における手洗いマニュアル」</a><br>
+      <a class="plain" href="https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000168026.pdf">厚生労働省「大量調理施設衛生管理マニュアル」（PDF）</a>
+    </div></details>
+  </section>
+  <section class="muted-section" id="training-career"><div class="wrap story-section intro">
     <div>
       <p class="eyebrow">CAREER</p><h2>青いつばの帽子は、<br>サブチーフのしるし。</h2>
       <p>一年目は衛生と調理の基本を覚え、二年目は周りに声をかけて後輩を支える練習をします。三年目には、給食室の副責任者「サブチーフ」を目指す道があります。</p>
@@ -1416,7 +1572,12 @@ html{scroll-behavior:smooth}
       <p>3か月ごとにチェック表を使って、できるようになったことと、次に練習したいことを一緒に確認します。</p>
     </div>
   </div></section>
-  <div class="wrap actions end-links"><a class="btn blue" href="https://www.fujinoe.com/recruit/training.html">公式サイトで研修を詳しく見る</a><a class="plain" href="#people">先輩の声を読む</a><a class="plain" href="#event">説明会の日程を見る</a></div>
+  <section class="wrap compact story-section depth-section" id="training-work">
+    <p class="eyebrow">WORK &amp; LEARNING</p><h2>研修の日や、学校の夏休みは？</h2>
+    <p>社員研修は勤務時間に含まれます。学校給食の社員には、年7回の土曜研修に対して、夏休みや冬休みなどの期間に振替休日があります。</p>
+    <p>学校の夏休み中も給与は全額支給されます。期間中は研修に参加したり、ほかの施設へ応援に行ったりすることがあります。勤務条件は配属先や雇用形態によって異なります。</p>
+    <div class="actions"><a class="btn blue" href="#jobs">新卒の募集要項を見る</a><a class="plain" href="../#interviews">社員インタビュー</a><a class="plain" href="#event">説明会の日程を見る</a></div>
+  </section>
 </div>
 <div id="harassment" data-page role="region" tabindex="0" aria-label="ハラスメント防止・相談窓口" hidden>
   <section class="feature care-feature"><div class="wrap feature-inner">
@@ -1448,7 +1609,7 @@ html{scroll-behavior:smooth}
       <div><dt>面接での質問</dt><dd>容姿や恋愛、結婚、出産、家族構成など、選考と関わりのないことは聞きません。</dd></div>
       <div><dt>社員との面会</dt><dd>原則として社員は面会の日時と場所を事前に人事部へ届け出ます。社員と求職者が一対一で飲酒を伴う食事をすることはありません。</dd></div>
     </dl>
-    <div class="actions"><a class="btn blue" href="https://www.fujinoe.com/recruit/harassment-prevention.html">公式の防止方針を全文読む</a><a class="plain" href="#consult">相談窓口を確認する</a></div>
+    <div class="actions"><a class="btn blue" href="../harassment-prevention.html">公式の防止方針を全文読む</a><a class="plain" href="#consult">相談窓口を確認する</a></div>
     <p class="note">2026年12月10日制定の「採用活動におけるハラスメント防止について」を要約しています。</p>
   </section>
 </div>
@@ -1476,6 +1637,24 @@ const root=document.getElementById('fj28');
 if(!root || root.dataset.ready)return;
 root.dataset.ready='true';
 const one=s=>root.querySelector(s), all=s=>Array.from(root.querySelectorAll(s));
+const checks=all('#research-memo input'),memo=one('#fj-questions'),copyMemo=one('#fj-copy-questions'),memoStatus=one('#fj-memo-status');
+function updateMemo(){
+  memo.value=checks.filter(c=>c.checked).map(c=>'・'+c.parentNode.textContent.trim()).join('\n');
+  copyMemo.disabled=!memo.value;
+  memoStatus.textContent='選んだ内容は送信されません。ページを離れる前にコピーできます。';
+}
+checks.forEach(c=>c.addEventListener('change',updateMemo));
+copyMemo.addEventListener('click',async()=>{
+  if(!memo.value)return;
+  try{
+    await navigator.clipboard.writeText(memo.value);
+    memoStatus.textContent='質問をコピーしました。スマホのメモなどに貼り付けてお使いください。';
+  }catch{
+    memo.focus();memo.select();
+    memoStatus.textContent='選択した文章を、端末のコピー機能でコピーできます。';
+  }
+});
+updateMemo();
 const support=one('#fj-support');
 one('#fj-call').addEventListener('click',()=>{
   const number=['03','5625','5811'];
@@ -1687,6 +1866,56 @@ function showContent(markup){
   modal.scrollTop=0;
   one('#fj-modal-title').focus({preventScroll:true});
 }
+// The reader and the photo album share the accessible dialog, but not page state.
+const comicStage=one('.comic-stage'),comicPages=all('.comic-page');
+const [comicPrev,comicNext]=all('#manga .comic-tools button'),comicError=one('#manga .comic-error');
+function showSpread(n){
+  const spread=Math.min(2,Math.max(0,n));
+  comicStage.dataset.spread=spread;
+  one('#manga .comic-tools span').textContent=['表紙','1・2ページ','3・4ページ'][spread];
+  comicPrev.disabled=spread===0;
+  comicNext.disabled=spread===2;
+}
+comicPrev.addEventListener('click',()=>showSpread(+comicStage.dataset.spread-1));
+comicNext.addEventListener('click',()=>showSpread(+comicStage.dataset.spread+1));
+one('#manga').addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight'].includes(e.key)||!comicPrev.offsetWidth)return;
+  e.preventDefault();
+  showSpread(+comicStage.dataset.spread+(e.key==='ArrowLeft'?-1:1));
+  (comicNext.disabled?comicPrev:comicNext).focus({preventScroll:true});
+});
+function readComic(index){
+  modal.classList.add('with-comic');
+  showContent('<h2 id="fj-modal-title" tabindex="-1" aria-live="polite">未来に向かう君へ</h2><div class="comic-zoom" tabindex="0" aria-label="マンガ拡大表示"></div><div class="comic-tools"><button type="button">← 前へ</button><button type="button">全体を表示</button><button type="button">次へ →</button></div>');
+  const view=one('.comic-zoom'),[prev,zoom,next]=all('.with-comic .comic-tools button');
+  function turn(n){
+    index=n;
+    const img=comicPages[n].querySelector('img').cloneNode();
+    img.addEventListener('error',()=>{
+      const warning=comicError.cloneNode(true);
+      warning.hidden=false;
+      view.prepend(warning);
+    });
+    view.replaceChildren(img);
+    view.scrollTo(0,0);
+    one('#fj-modal-title').textContent='未来に向かう君へ　'+(n?n+' / 4':'表紙');
+    prev.disabled=n===0;
+    next.disabled=n===comicPages.length-1;
+  }
+  prev.onclick=()=>turn(index-1);
+  next.onclick=()=>turn(index+1);
+  zoom.onclick=()=>{
+    zoom.textContent=view.classList.toggle('fit')?'拡大する':'全体を表示';
+    view.scrollTo(0,0);
+  };
+  turn(index);
+}
+comicPages.forEach((b,i)=>{
+  const img=b.querySelector('img');
+  img.addEventListener('error',()=>{comicError.hidden=false});
+  if(img.complete&&!img.naturalWidth)comicError.hidden=false;
+  b.addEventListener('click',()=>readComic(i));
+});
 function quiz(){
   const p=answers.length;
   if(p===3){
@@ -1706,7 +1935,7 @@ function openPanel(kind){
 }
 all('[data-modal]').forEach(b=>b.addEventListener('click',()=>openPanel(b.dataset.modal)));
 close.addEventListener('click',()=>modal.close());
-modal.addEventListener('close',()=>{answers=[];modal.classList.remove('with-photos');body.replaceChildren()});
+modal.addEventListener('close',()=>{answers=[];modal.classList.remove('with-photos','with-comic');body.replaceChildren()});
 modal.addEventListener('click',e=>{
   if(e.target===modal){const rect=modal.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)modal.close();return}
   const el=e.target.closest('button,a');if(!el)return;
