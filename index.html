@@ -1765,6 +1765,65 @@ footer{background:#fffdf9}
 @media(max-width:768px){#careerTerms .term-grid{grid-template-columns:1fr}#careerTerms .term-item a{width:100%;justify-content:center}#careerTerms .term-note{font-size:14px}#careerTerms h3{margin-bottom:13px}}
 @media(max-width:480px){#careerTerms{padding:16px 12px}#careerTerms .term-item{padding:16px}#careerTerms .term-pay{display:grid;gap:2px}#careerTerms .term-pay span+span b{font-size:1.3em}#careerTerms .term-note{padding:0 4px}}
 </style>
+<style id="fj-working-guide">
+/* 就職ガイド　福利厚生・障がい者採用 */
+#guide .fg{--rust:#a03d0b;--paper:#fff6ea;--rule:#eadbca;--body:#4d362a;--em:#57301e;line-height:1.87;color:var(--body);text-align:left;padding:0 0 14px;overflow-wrap:anywhere;line-break:strict;font-size:clamp(15px,1.23vw,17px)}
+#guide .fg :is(h3,h4,p,figure,dl,dd,ol,li){margin:0;padding:0}
+#guide .fg h3{font-size:clamp(20px,2.1vw,27px);line-height:1.5;letter-spacing:.015em;color:var(--em);font-weight:850}
+#guide .fg h4,#guide .fg dt{font-weight:800;color:var(--rust);line-height:1.55;font-size:1.08em}
+#guide .fg :is(h3,h4)+p{margin-top:7px}
+#guide .fg p+p{margin-top:.7em}
+#guide .fg .fg-intro{padding:clamp(19px,3vw,36px);background:var(--paper);border-radius:16px;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto;gap:24px}
+#guide .fg .fg-intro h3{font-size:clamp(22px,2.65vw,34px);letter-spacing:.01em}
+#guide .fg .fg-intro p{max-width:40em}
+#guide .fg .fg-intro img{border-radius:12px;display:block;width:clamp(220px,27vw,365px);height:auto}
+#guide .fg .fg-link{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:10px 16px;min-height:46px;border-radius:12px;color:#fff;background:#ac4008;text-decoration:none;line-height:1.55;font-weight:800;text-align:center;font-size:1em}
+#guide .fg .fg-link:hover{background:#793008}
+#guide .fg a:focus-visible{outline:3px solid #155477;outline-offset:4px}
+#guide .fg .fg-link .rc-ico{color:inherit;flex:none;width:1.15em;height:1.15em}
+#guide .fg .fg-intro .fg-link{margin-top:14px}
+#guide .fg .fg-unit{padding:clamp(22px,3.2vw,40px) clamp(0px,1.5vw,22px)}
+#guide .fg .fg-unit+.fg-unit{border-top:1px solid var(--rule)}
+#guide .fg .fg-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,42px)}
+#guide .fg .fg-cols>:last-child{padding-left:clamp(18px,3vw,42px);border-left:1px solid var(--rule)}
+#guide .fg .fg-unit>h3+.fg-cols{margin-top:18px}
+#guide .fg .fg-items{margin-top:14px}
+#guide .fg .fg-items>div{display:grid;grid-template-columns:minmax(10.6em,25%) 1fr;align-items:baseline;padding:13px 0;gap:18px}
+#guide .fg .fg-items>div+div{border-top:1px dashed var(--rule)}
+#guide .fg .fg-aside{border-left:4px solid #e58237;background:var(--paper);padding:16px 21px;margin-top:20px;border-radius:0 12px 12px 0}
+#guide .fg .fg-aside b{color:var(--rust);display:block;line-height:1.55;margin-bottom:.35em}
+#guide .fg .fg-small{font-size:.94em;color:#675344}
+#guide .fg .fg-steps{list-style:none;counter-reset:fgstep;display:grid;gap:18px;margin-top:18px}
+#guide .fg .fg-steps li{counter-increment:fgstep;display:grid;grid-template-columns:2.35em 1fr;gap:0 14px;align-items:baseline}
+#guide .fg .fg-steps li::before{content:counter(fgstep,decimal-leading-zero);grid-row:1/3;text-align:center;border-radius:50%;align-self:start;line-height:2.35em;font-weight:850;color:var(--rust);background:#ffead5;font-variant-numeric:tabular-nums}
+#guide .fg .fg-steps li strong{font-size:1.08em;line-height:1.52;color:var(--em)}
+#guide .fg .fg-steps li span{grid-column:2}
+#guide .fg .fg-contact{display:flex;gap:16px 28px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#fff6eb;border-radius:15px;padding:clamp(18px,2.6vw,32px)}
+#guide .fg .fg-contact>div{flex:1 1 18em}
+#guide .fg .fg-contact a{font-size:1.12em}
+#guide .fg .fg-contact p{margin-top:4px}
+#guide .fg .fg-voices{background:#fff9f1;border-radius:16px;padding:clamp(18px,3vw,34px);border:0}
+#guide .fg .fg-voices+.fg-unit{border:0}
+#guide .fg .fg-pair{display:grid;gap:3px;justify-items:center}
+#guide .fg .fg-pair a{min-height:44px;display:flex;align-items:center;color:#963707;font-weight:800;text-underline-offset:4px;text-decoration:underline}
+@media(max-width:760px){
+ #guide .fg .fg-intro,#guide .fg .fg-cols,#guide .fg .fg-items>div{grid-template-columns:1fr}
+ #guide .fg .fg-intro{gap:16px;padding:18px}
+ #guide .fg .fg-intro img{width:100%;max-width:460px;justify-self:center}
+ #guide .fg .fg-intro h3{font-size:clamp(20px,5.5vw,26px);text-wrap:balance}
+ #guide .fg .fg-intro h3 span{display:inline-block}
+ #guide .fg .fg-aside b span{display:block}
+ #guide .fg .fg-unit>h3{font-size:clamp(18px,5.1vw,22px)}
+ #guide .fg .fg-cols>:last-child{border:0;padding:0}
+ #guide .fg .fg-unit:not(.fg-voices){padding-inline:1px}
+ #guide .fg .fg-items>div{gap:5px}
+ #guide .fg .fg-aside{padding:14px}
+ #guide .fg .fg-link{padding:11px 9px;width:100%}
+ #guide .fg .fg-steps li{gap:3px 10px;grid-template-columns:2em 1fr}
+ #guide .fg .fg-steps li::before{line-height:2em}
+ #guide .fg .fg-pair{justify-items:stretch}
+}
+</style>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -2162,29 +2221,103 @@ footer{background:#fffdf9}
       </div>
     </details>
     <details class="rc-expand">
-      <summary id="benefits"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>福利厚生・資格取得のサポート</summary>
-      <div class="jd-copy">
-        <h3>働きながら調理師を目指す</h3>
-        <p>調理師試験の受験に向けて、申し込みのサポートや講習、模擬試験、先輩による添削があります。パートから正社員を目指す道もあります。</p>
-        <h3>子育てに合わせて働き方を相談する</h3>
-        <p>産休・育休の手続きをまとめた手引きや、妊娠中に着られる白衣を用意しています。家庭の状況に合わせて、社員からパート、パートから社員への変更も相談できます。</p>
-        <h3>休みの日に保養所を利用する</h3>
-        <p>草津・熱海・箱根湯本の保養所は、社員・パートスタッフ本人の利用料が無料です。利用希望が重なった場合は抽選になります。</p>
+      <summary id="benefits"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>福利厚生・資格取得支援</summary>
+      <div class="fg">
+        <div class="fg-intro">
+          <div>
+            <h3><span>給食の仕事を、</span><span>長く続けるために。</span></h3>
+            <p>パートから調理師を目指したい。子育てと両立しながら働きたい。藤江には、働き方を見直すときや、新しい仕事に挑戦するときに使える制度があります。</p>
+          </div>
+          <img src="newgrad/assets/crew.webp" width="1074" height="664" alt="白衣とエプロン姿で並ぶ藤江の給食室の仲間たち" loading="lazy" decoding="async">
+        </div>
+        <div class="fg-unit fg-cols">
+          <div>
+            <h3>パートから調理師へ</h3>
+            <p>調理師試験の申し込みから、社内講習、模擬試験までをサポートします。先輩社員が答案を添削し、受験経験のある仲間が勉強のコツを伝えます。</p>
+            <p>現場で経験を積み、資格を取得して、正社員として活躍する先輩もいます。正社員登用を希望する方は、担当者にご相談ください。</p>
+            <div class="jd-links"><a href="#training">研修の様子を写真で見る</a></div>
+          </div>
+          <div>
+            <h3>出産前から復職後まで</h3>
+            <p>妊娠中は仕事の負担に配慮し、マタニティー白衣を支給します。産休・育休の手続きは、いつ、何を申請するかをまとめたハンドブックで確認できます。</p>
+            <p>復職時に正社員からパートへ変更したり、子育てが落ち着いてから正社員に戻ったりと、家庭の状況に合わせた働き方を相談できます。</p>
+          </div>
+        </div>
+        <div class="fg-unit">
+          <h3>休日は、家族や友人と温泉へ</h3>
+          <p>草津・熱海・箱根湯本の3か所に保養所があります。創業者の「よく働き、よく遊ぶ」という思いを形にした制度です。</p>
+          <div class="fg-aside"><b>正社員もパートも、ご本人の利用料は無料です。</b>ご家族やご友人と一緒に利用できます。希望日が重なった場合は抽選です。</div>
+        </div>
+        <div class="fg-unit">
+          <h3>交通費・休暇・表彰制度</h3>
+          <dl class="fg-items">
+            <div><dt>交通費・保険</dt><dd>正社員は通勤交通費を全額支給。健康保険、厚生年金、雇用保険、労災保険があります。パートの交通費や保険の加入条件は求人票で確認できます。</dd></div>
+            <div><dt>休暇・健康管理</dt><dd>年次有給休暇、産前産後休業、育児休業の制度があります。健康診断も実施しています。</dd></div>
+            <div><dt>仕事に使う備品</dt><dd>社員にはIDカードやオリジナルのネックホルダー、名刺・名刺入れなどを支給。サブチーフ以上の役職者にはスーツ購入費の補助があります。</dd></div>
+            <div><dt>永年勤続表彰・退職金</dt><dd>勤続5年ごとの節目に表彰しています。正社員には勤続3年以上で対象となる退職金制度があります。</dd></div>
+          </dl>
+          <p class="fg-small">制度の対象や利用条件は雇用形態や勤務条件によって異なります。応募する求人の募集要項もご確認ください。</p>
+        </div>
+        <div class="fg-unit fg-voices">
+          <h3>給食室の仲間とつくる一枚</h3>
+          <p>2008年に始まった「スマイルフォトコンテスト」。どんな一枚にするか、職場のみんなで考え、撮影し、作品を選びます。職場を越えて仲間と交流できる社員パーティーや、街を巡り写真を撮るフォトロゲも開催してきました。</p>
+          <p>毎年、全従業員に藤江オリジナルのTシャツやカレンダーを配っています。</p>
+        </div>
+        <div class="jd-links"><a href="#threeTap">希望の条件で求人を探す</a><a href="tel:0356255811">人事部に相談する　03-5625-5811</a></div>
       </div>
     </details>
     <a class="rc-expand jd-jump" href="#interviews"><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>先輩インタビュー｜4人の声<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
     <details class="rc-expand">
-      <summary id="inclusive"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>障がい者採用の仕事と応募方法</summary>
-      <div class="jd-copy">
-        <h3>どんな仕事がありますか？</h3>
-        <p>学校の給食室では食器や調理器具の洗浄、下準備の補助、清掃など、本社では電話応対や事務作業、清掃などがあります。得意なことや必要な配慮について相談しながら、担当する仕事を考えます。</p>
-        <h3>応募から入社後まで</h3>
-        <ol>
-          <li>応募は原則としてハローワークを通じて受け付けます。就労支援員と相談し、紹介を受けてから履歴書を送付します。</li>
-          <li>本社での面接には、原則として就労支援員も同席します。勤務時間や職場で必要な配慮について話し合います。</li>
-          <li>入社後も、藤江と就労支援員が連携して職場での生活をサポートします。</li>
-        </ol>
-        <div class="jd-links"><a href="https://www.hellowork.mhlw.go.jp/" target="_blank" rel="noopener noreferrer">ハローワークで求人を探す（別タブ）<svg class="rc-ico" aria-hidden="true"><use href="#fj-external"/></svg></a></div>
+      <summary id="inclusive"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>障がい者採用・応募方法</summary>
+      <div class="fg">
+        <div class="fg-intro">
+          <div>
+            <h3><span>どんな仕事なら</span><span>続けられそうですか？</span></h3>
+            <p>得意な作業や、仕事を覚えやすい方法を教えてください。ご本人と就労支援員の方、藤江の担当者で、担当する仕事や働き方を一緒に考えます。</p>
+          </div>
+          <div class="fg-pair"><a href="#inclusive-entry">応募から入社後までの流れ</a><a href="#inclusive-search">ハローワークでの探し方</a></div>
+        </div>
+        <div class="fg-unit">
+          <h3>働く場所と仕事の例</h3>
+          <div class="fg-cols">
+            <div><h4>学校の給食室</h4><p>主な仕事は、食器や調理器具の洗浄です。返ってきた食器の汚れを落とし、洗浄機にかけ、洗い上がりを確認して所定の場所へ戻します。</p><p>慣れてきたら、食器の準備、食材の下処理の補助、清掃なども、体力や希望に合わせて相談します。</p></div>
+            <div><h4>本社</h4><p>電話の受付や事務作業、事務所や共用スペースの清掃などを担当する仲間がいます。一人ひとりの得意なことや必要な配慮に合わせて、担当する作業を決めます。</p><p class="fg-small">ここで紹介しているのは勤務例です。募集中の職種・勤務地は求人票でご確認ください。</p></div>
+          </div>
+          <div class="fg-aside"><b><span>給食室の一日　</span><span>9時から15時までの勤務例</span></b>出勤後に着替えて手を洗い、午前中は準備や調理の補助をします。午後は食器を洗い、給食室を清掃して、片付けを終えたら退勤です。<p>10時から15時までの勤務や、週3〜5日で日数を相談できる職場もあります。勤務時間・休憩・休日は求人票でご確認ください。</p></div>
+        </div>
+        <div class="fg-unit">
+          <h3>面接で相談できること</h3>
+          <dl class="fg-items">
+            <div><dt>作業の教わり方</dt><dd>「一度に一つずつ説明してほしい」「先にお手本を見たい」など、分かりやすい方法を一緒に考えます。最初は先輩と手順を確認しながら進めます。</dd></div>
+            <div><dt>体力や職場の設備</dt><dd>給食室によって、作業スペースや通路の広さ、段差、換気設備の音が違います。移動のしやすさや音が気になる場合は、配属先の状況を確認し、どんな対応が可能か相談します。</dd></div>
+            <div><dt>通勤・時間・連絡方法</dt><dd>通勤時間や交通手段、働きたい曜日、困ったときに相談しやすい方法を伺います。伝えにくいことは、支援員の方と一緒に整理してからお話しいただけます。</dd></div>
+          </dl>
+        </div>
+        <div class="fg-unit fg-voices">
+          <h3>働く先輩の声</h3>
+          <p class="fg-small">藤江で働く2人のインタビューから、仕事に慣れるまでの経験をご紹介します。</p>
+          <div class="fg-cols" style="margin-top:16px">
+            <div><h4>本社で清掃を担当する先輩</h4><p>入社前は仕事を覚えられるか不安だったそうです。一つずつ教わるうちに落ち着いて取り組めるように。今は、きれいになった事務所で感謝の言葉をもらうと、役に立てたと感じるそうです。</p></div>
+            <div><h4>学校で洗浄を担当する先輩</h4><p>最初に難しかったのは、周りの動きを見ながら作業の順番を覚えること。繰り返すうちに自分の担当が分かってきたそうです。困ったときは、支援員と一緒に職場に伝えたいことを整理しています。</p></div>
+          </div>
+        </div>
+        <div class="fg-unit">
+          <h3 id="inclusive-entry">応募から入社後まで</h3>
+          <p>障がい者採用のご応募は、原則としてハローワークを通じて受け付けています。</p>
+          <ol class="fg-steps">
+            <li><strong>ハローワークで相談</strong><span>藤江の求人票を見ながら、希望する勤務地や時間、仕事内容を確認します。</span></li>
+            <li><strong>紹介を受けて応募</strong><span>紹介を受けたら、求人票の案内に沿って履歴書などをお送りください。</span></li>
+            <li><strong>本社で面接</strong><span>原則として就労支援員の方にも同行をお願いしています。得意な作業や勤務時間、仕事に必要な配慮を確認します。</span></li>
+            <li><strong>採用後の準備と勤務開始</strong><span>勤務条件と配属先を確認して、入社手続きを進めます。給食室で働く方には、白衣や帽子の着用、手洗い、健康診断や細菌検査について事前にご案内します。</span></li>
+            <li><strong>働き始めてからも相談</strong><span>藤江の担当者と支援員が連携し、作業で困っていることや、働き続けるために必要なサポートを一緒に確認します。</span></li>
+          </ol>
+        </div>
+        <div class="fg-unit">
+          <h3 id="inclusive-search">ハローワークでの探し方</h3>
+          <p>求人区分は「障害のある方のための求人」を選びます。フリーワードに「藤江」と入力し、検索対象の「事業所名」にチェックを入れて検索してください。</p>
+          <div class="jd-links"><a href="https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=initDisp&amp;screenId=GECA110010" target="_blank" rel="noopener noreferrer">ハローワークで求人を探す（別タブ）<svg class="rc-ico" aria-hidden="true"><use href="#fj-external"/></svg></a></div>
+        </div>
+        <div class="fg-contact"><div><h3>ご本人・支援機関の方へ</h3><p>支援機関の方からも直接お問い合わせいただけます。</p><p class="fg-small">株式会社藤江 人事部　平日 9時〜17時</p></div><a href="tel:0356255811" class="fg-link"><svg class="rc-ico" aria-hidden="true"><use href="#fj-phone"/></svg>03-5625-5811</a></div>
       </div>
     </details>
   </section>
