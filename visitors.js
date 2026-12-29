@@ -52,3 +52,69 @@
   start();
   window.addEventListener('pageshow',e => { if (e.persisted) start(); });
 })();
+
+/* Aggregate recruiting sessions and job-board clicks separately from lifetime visits.
+   Only one fixed event name leaves the browser. A click is not an application. */
+(() => {
+  'use strict';
+  if (!['https://studiotomo1976.github.io', 'https://www.fujinoe.com'].includes(location.origin) ||
+      document.documentElement.classList.contains('opening-graduate-guide') ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  const section = document.querySelector('[data-visitors]')?.dataset.visitors;
+  if (section !== 'career' && section !== 'newgrad') return;
+  const query = new URLSearchParams(location.search);
+  const key = 'fj-recruit-funnel-v1';
+  const idle = 30 * 60 * 1000;
+  const endpoint = 'https://fujinoe-recruit-count.toom00.chatgpt.site/events';
+  let arriving = query.get('src') === 'fujinoe' || /^https:\/\/(?:www\.)?fujinoe\.com\//i.test(document.referrer);
+  function emit(name) {
+    fetch(endpoint, {
+      method: 'POST', body: name, headers: { 'Content-Type': 'text/plain' },
+      credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store',
+      redirect: 'error', keepalive: true
+    }).catch(() => {});
+  }
+  function record(outbound = false) {
+    // Visiting the resume helper from the graduate site is not a career landing.
+    if (!outbound && section === 'career' && query.get('from') === 'newgrad' && location.hash === '#resume') return;
+    const update = () => {
+      try {
+        const now = Date.now();
+        let state = JSON.parse(localStorage.getItem(key) || 'null');
+        if (!Number.isFinite(state?.at) || now < state.at || now - state.at >= idle) state = {};
+        state.at = now;
+        if (arriving) state.official = true;
+        arriving = false;
+        const names = [section + '_session'];
+        if (state.official) names.push(section + '_official');
+        if (outbound) {
+          names.push(section + '_outbound');
+          if (state.official) names.push(section + '_official_outbound');
+        }
+        const fresh = names.filter(name => !state[name]);
+        for (const name of fresh) state[name] = true;
+        localStorage.setItem(key, JSON.stringify(state));
+        fresh.forEach(emit);
+      } catch {} // Without storage, skip tracking and keep navigation intact.
+    };
+    if (navigator.locks) navigator.locks.request(key, update).catch(() => {});
+    else update();
+  }
+  function visit() {
+    if (document.visibilityState === 'visible') record();
+  }
+  function activate(e) {
+    if (!e.isTrusted || e.defaultPrevented || e.altKey || e.button !== (e.type === 'auxclick' ? 1 : 0)) return;
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.hasAttribute('download') || a.protocol !== 'https:') return;
+    const board = (a.host === 'job-gear.net' && /^\/fujinoe2?\//.test(a.pathname)) ||
+      a.host === 'job.mynavi.jp' || a.host === 'job.rikunabi.com';
+    if (board) record(true);
+    else if (a.origin === location.origin) visit();
+  }
+  visit();
+  document.addEventListener('visibilitychange', visit);
+  window.addEventListener('pageshow', e => { if (e.persisted) visit(); });
+  window.addEventListener('click', activate);
+  window.addEventListener('auxclick', activate);
+})();
