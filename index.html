@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="17.1"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="17.2"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -1729,7 +1729,21 @@ footer{background:#fffdf9}
 @media print{#fj-visits{display:none!important}}
 </style>
 <script defer src="visitors.js"></script>
-<style>nav.fj-sites,#fj28 nav.fj-sites{grid-template-columns:clamp(106px,14vw,190px) repeat(2,minmax(0,1fr))}nav.fj-sites a.fj-home-tab,#fj28 nav.fj-sites a.fj-home-tab,.links .fj-home-tab{display:flex;align-items:center;justify-content:center;gap:6px;background:white;color:#074981;min-height:44px;font-size:14px;text-decoration:none;border-right:1px solid #d7e5f0}.links .fj-home-tab{padding-right:12px}nav.fj-sites a.fj-home-tab:after{display:none}.fj-home-tab:hover b{text-decoration:underline}@media(max-width:760px){nav.fj-sites,#fj28 nav.fj-sites{grid-template-columns:64px repeat(2,minmax(0,1fr))}nav.fj-sites a.fj-home-tab,#fj28 nav.fj-sites a.fj-home-tab,.links .fj-home-tab{flex-direction:column;font-size:11px;gap:2px;padding:3px 4px;line-height:1.1}.fj-home-tab svg{width:17px;height:17px}.links{gap:6px}.links .fj-home-tab{border:none;min-width:36px}}@media(max-width:410px){nav.fj-sites a,#fj28 nav.fj-sites a{padding-inline:2px;gap:3px;font-size:13px}}@media print{.fj-home-tab{display:none!important}}</style></head>
+<style>nav.fj-sites,#fj28 nav.fj-sites{grid-template-columns:clamp(106px,14vw,190px) repeat(2,minmax(0,1fr))}nav.fj-sites a.fj-home-tab,#fj28 nav.fj-sites a.fj-home-tab,.links .fj-home-tab{display:flex;align-items:center;justify-content:center;gap:6px;background:white;color:#074981;min-height:44px;font-size:14px;text-decoration:none;border-right:1px solid #d7e5f0}.links .fj-home-tab{padding-right:12px}nav.fj-sites a.fj-home-tab:after{display:none}.fj-home-tab:hover b{text-decoration:underline}@media(max-width:760px){nav.fj-sites,#fj28 nav.fj-sites{grid-template-columns:64px repeat(2,minmax(0,1fr))}nav.fj-sites a.fj-home-tab,#fj28 nav.fj-sites a.fj-home-tab,.links .fj-home-tab{flex-direction:column;font-size:11px;gap:2px;padding:3px 4px;line-height:1.1}.fj-home-tab svg{width:17px;height:17px}.links{gap:6px}.links .fj-home-tab{border:none;min-width:36px}}@media(max-width:410px){nav.fj-sites a,#fj28 nav.fj-sites a{padding-inline:2px;gap:3px;font-size:13px}}@media print{.fj-home-tab{display:none!important}}</style><style id="schedule-search">
+@media(min-width:1100px){#threeTap .rc-fields{grid-template-columns:1.1fr 1.1fr 1.15fr .85fr 1fr;gap:14px}}
+@media(min-width:420px) and (max-width:1099px){#threeTap .rc-fields{grid-template-columns:repeat(2,minmax(0,1fr))}#threeTap .rc-fields label:first-child{grid-column:1/-1}}
+@media(min-width:800px){#rcCriteria .searchFields label:first-child{grid-column:1/-1}}
+#threeTap .rc-fields select{max-width:100%;text-overflow:ellipsis}
+#threeTap .rc-fields select:disabled,#rcCriteria select:disabled{opacity:.57}
+#threeTap .schedule-help{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;font-size:.91rem;line-height:1.7;color:#624b3c;text-align:center;margin:13px auto 0}
+#threeTap .schedule-help a,#threeTap .schedule-help button{font:inherit;font-weight:700;color:var(--navy);background:none;border:none;padding:6px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#threeSummary{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+#threeTap .schedule-help button[hidden]{display:none}
+#threeTap .part-bonus{margin:13px auto 0;font-size:clamp(.88rem,1.4vw,1rem);line-height:1.8;color:#784521}
+#threeTap .part-bonus span{display:inline-block}
+#threeTap .part-bonus strong{color:#a33800}
+</style>
+</head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -1809,19 +1823,21 @@ footer{background:#fffdf9}
   </section>
   <div class="rc-tint noPrint">
     <section id="threeTap" aria-labelledby="threeHeading" class="rc-shell rc-block">
-      <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">希望に合う求人を探す</h2></div>
+      <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">希望に合う求人を探す</h2><p class="part-bonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong>。</span><span>期間限定で、まもなく終了します。</span></p></div>
       <div class="rc-finder">
         <div class="rc-fields">
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>勤務地<select id="simpleRegion"><option value="">すべての地域</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label>
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg>雇用形態<select id="simpleType"><option value="">指定しない</option><option>パート・アルバイト</option><option>正社員</option><option>契約社員</option><option>新卒</option><option>障がい者雇用</option></select></label>
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>職種<select id="simpleWorkplace"><option value="">指定しない</option><option value="school">学校給食</option><option value="nursery">保育園・福祉</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務スタッフ</option><option value="area">本社</option><option value="sdiet">学校栄養士</option></select></label>
-          <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務日数・時間 <small>メモ用</small><select id="simpleHours"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option><option>9:00～14:30</option><option>9:00～15:00</option><option>10:00～15:00</option><option>早番・遅番</option><option>相談したい</option></select></label>
+          <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務日数<select id="simpleDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
+          <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務時間<select id="simpleHours"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
         </div>
         <p aria-live="polite" id="threeSummary"></p>
         <div class="rc-go"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe/" id="simpleGo" rel="noopener noreferrer" target="_blank">公式求人サイトで探す</a>
         <button type="button" id="rcReset">条件をクリア</button></div>
         <a id="simple27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a>
-        <p class="rc-note">勤務日数・時間はメモ用です。契約社員の募集は各求人票でご確認ください。</p>
+        <div class="schedule-help"><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
+        <p class="rc-note">勤務日数・時間は求人サイトのキーワード検索に反映します。表記の違いで見つからない場合は、日数・時間を外してお試しください。</p>
       </div>
       <div class="rc-tools"><a href="#rcCriteria" id="rcAdvanced">詳しく探す・条件を比較 <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#searchJob">職種・地域から探す <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#routeCheck">通勤経路を調べる <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
       <details class="rc-expand" id="rcDetails">
@@ -1848,11 +1864,12 @@ footer{background:#fffdf9}
 <div class="officialTab hidden" id="workplaces" role="tabpanel"><div class="officialLinkGrid">
 <a href="https://job-gear.net/fujinoe2/kyujin_l.htm?BCD=MLJ&amp;FTS=&amp;L=BMSList&amp;NOI=20&amp;SCD_=FF0801:NN0601&amp;SCD_=GG1202&amp;SD=UD,ID&amp;_KKCD_=01&amp;_KKCD_=03&amp;_KKCD_=04">学校給食</a><a href="https://job-gear.net/fujinoe2/kyujin_l.htm?BCD=MLJ&amp;FTS=&amp;L=BMSList&amp;NOI=20&amp;SCD_=FF0801:NN0601&amp;SCD_=GG0701&amp;SD=UD,ID&amp;_KKCD_=01&amp;_KKCD_=03&amp;_KKCD_=04">保育園・幼稚園</a><a href="https://job-gear.net/fujinoe2/kyujin_l.htm?BCD=MLJ&amp;FTS=&amp;L=BMSList&amp;NOI=20&amp;SCD_=GG1204&amp;SD=UD,ID&amp;_KKCD_=01&amp;_KKCD_=03&amp;_KKCD_=04">福祉施設</a><a href="https://job-gear.net/fujinoe2/kyujin_l.htm?BCD=MLJ&amp;FTS=&amp;L=BMSList&amp;NOI=20&amp;SCD_=AA0101&amp;SD=UD,ID">本社・事務</a>
 </div></div>
-<p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。お祝い金も対象求人や期間が限定されます。最新情報は必ず各求人票をご確認ください。</p>
-</div><div class="searchPanel" id="rcCriteria"><div class="searchIntro"><span class="roundIcon"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg></span><div><strong>希望条件で探す</strong><small>勤務時間は希望のメモとして比較できます。</small></div></div> <div class="searchFields"> <label>気になる仕事<select id="wantedJob"><option value="">すべての仕事</option><option value="school">学校給食（調理・洗浄）</option><option value="nursery">保育園・福祉</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務</option><option value="area">本社（巡回・栄養士）</option><option value="sdiet">学校栄養士</option></select></label> <label>希望するエリア<select id="wantedRegion"><option value="">選ばずに全求人を見る</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label> <label>希望する働き方<select id="wantedType"><option value="">まだ決めていない</option><option value="part">パート・アルバイト</option><option value="full">正社員・中途採用</option><option value="contract">契約社員</option><option value="new">新卒採用</option></select></label> <label>勤務日数・時間の希望<select id="wantedSchedule"><option value="">まだ決めていない</option><option value="短時間・扶養内などを相談したい">短時間勤務を希望</option><option value="週3～4日で働きたい">週3～4日を希望</option><option value="週5日・フルタイムを希望">週5日・フルタイム</option><option value="勤務日数を相談したい">まずは相談したい</option></select></label> </div><div class="searchSummary" id="searchSummary" role="status">条件を選ぶと、ここに希望が表示されます。</div> <a class="btn btnPrimary searchLink" href="https://job-gear.net/fujinoe/" id="goJobSearch" rel="noopener noreferrer" target="_blank">公式採用HPで募集を確認する</a><a id="advanced27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a> <p class="small noticeLite">対応する検索条件はリンク先へ引き継ぎますが、実際の求人や勤務時間は必ず移動先でご確認ください。</p><div class="noPrint" style="margin-top:12px;text-align:center"><a class="btn btnSoft" href="#threeTap">求人検索に戻る</a></div></div> <section id="savedConditions" aria-labelledby="savedTitle" class="savedConditions noPrint">
+<p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。パートのお祝い金は対象求人に限り一律1万円です。期間限定で、まもなく終了します。対象・支給条件は各求人票でご確認ください。</p>
+</div><div class="searchPanel" id="rcCriteria"><div class="searchIntro"><span class="roundIcon"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg></span><div><strong>希望条件で探す</strong><small>勤務日数と時間はキーワードで検索します。</small></div></div> <div class="searchFields"> <label>気になる仕事<select id="wantedJob"><option value="">すべての仕事</option><option value="school">学校給食（調理・洗浄）</option><option value="nursery">保育園・福祉</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務</option><option value="area">本社（巡回・栄養士）</option><option value="sdiet">学校栄養士</option></select></label> <label>希望するエリア<select id="wantedRegion"><option value="">選ばずに全求人を見る</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label> <label>希望する働き方<select id="wantedType"><option value="">まだ決めていない</option><option value="part">パート・アルバイト</option><option value="full">正社員・中途採用</option><option value="contract">契約社員</option><option value="new">新卒採用</option></select></label> <label>勤務日数<select id="wantedWeeklyDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
+          <label>勤務時間<select id="wantedSchedule"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label> </div><div class="searchSummary" id="searchSummary" role="status">条件を選ぶと、ここに希望が表示されます。</div> <a class="btn btnPrimary searchLink" href="https://job-gear.net/fujinoe/" id="goJobSearch" rel="noopener noreferrer" target="_blank">公式採用HPで募集を確認する</a><a id="advanced27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a> <div class="schedule-help"><button type="button" id="advancedClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div><p class="small noticeLite">求人票の表記によっては、条件に合っていても検索結果に出ない場合があります。募集状況や勤務条件はリンク先でご確認ください。</p><div class="noPrint" style="margin-top:12px;text-align:center"><a class="btn btnSoft" href="#threeTap">求人検索に戻る</a></div></div> <section id="savedConditions" aria-labelledby="savedTitle" class="savedConditions noPrint">
  <div class="miniHeading"><span class="roundedMark" aria-hidden="true">3</span><div><h3 id="savedTitle">気になる条件を、3つまで比較</h3><p>学校給食と保育園給食など、候補を並べて見比べられます。</p></div></div>
  <div class="savedActions"><button id="saveCondition" type="button" class="btn btnMacaron">今の条件を追加する ＋</button><button id="clearConditions" type="button" class="btn btnSoft">比較をリセット</button></div>
- <div id="savedConditionList" class="savedGrid" aria-live="polite"><p class="small">気になる仕事・地域・雇用形態を選んで「追加する」を押してください。</p></div>
+ <div id="savedConditionList" class="savedGrid" aria-live="polite"><p class="small">比較したい条件を選んで「今の条件を追加する」を押してください。</p></div>
  <p class="tinyNote">比較するのは希望条件です。実際の求人3件を自動取得するものではありません。求人の募集状況と給与・勤務条件は必ず公式求人票でご確認ください。</p>
 </section><div class="routeSection noPrint" id="routeCheck">
  <h3>自宅や駅からの通勤時間を調べる</h3><p>求人票に書かれた勤務先の住所や最寄り駅がわかったら、地図で経路を確認できます。</p>
@@ -2141,10 +2158,10 @@ footer{background:#fffdf9}
 <div class="rc-heading"><p>FAQ</p><h2 id="askTitle">よくある質問</h2></div>
 <div class="miniFaq">
 <details><summary>未経験でも応募できますか？</summary><p>はい。調理補助のお仕事は、未経験から始められる求人も多くあります。未経験からスタートした先輩もたくさん活躍中です。募集条件は求人ごとに異なりますので、詳しくは求人票をご確認ください。</p></details>
-<details><summary>勤務日数・時間は相談できますか？</summary><p>はい。勤務日数や時間は、面接時にご相談いただけます。基本は週3日からの勤務が中心ですが、ご事情がある場合は、はじめの1か月のみ週2日からご相談いただける場合もあります。まずはお気軽にご相談ください。</p></details>
+<details><summary id="scheduleHelp">勤務日数・時間は相談できますか？</summary><p>はい。勤務日数や時間は、面接時にご相談いただけます。基本は週3日からの勤務が中心ですが、ご事情がある場合は、はじめの1か月のみ週2日からご相談いただける場合もあります。まずはお気軽にご相談ください。</p></details>
 <details><summary>パートのWEB面接はできますか？</summary><p>はい。パート採用では、全営業所でWEB面接に対応しています。なお、2次選考が必要な場合は、本社での面接をお願いすることがあります。</p></details>
 <details><summary>面接には何を持っていきますか？</summary><p>写真付きの履歴書をご準備ください。手書きでも、パソコン・スマートフォンで作成したものでも大丈夫です。当社の<a href="#resume" data-resume-link="1">かんたん履歴書</a>もご利用いただけます。その他の持ち物は面接案内をご確認ください。</p></details>
-<details><summary>お祝い金のある求人はありますか？</summary><p>お祝い金が設定されている求人もあります。ただし、対象となる求人・期間・支給条件は限定されており、予告なく終了する場合があります。支給をお約束するものではありませんので、実施状況は対象の求人票をご確認ください。募集は予告なく終了する場合がありますので、気になる求人はお早めにご確認ください。</p></details><details><summary>応募すれば必ず面接になりますか？</summary><p>応募内容と求人条件を確認のうえ、選考についてご案内しています。面接の実施やご案内の内容は、応募先や募集状況によって異なります。</p></details>
+<details><summary>パート採用のお祝い金はいくらですか？</summary><p>対象のパート求人では、お祝い金は一律1万円です。期間限定で、まもなく終了します。対象となる求人と支給条件は、応募先の求人票でご確認ください。</p></details><details><summary>応募すれば必ず面接になりますか？</summary><p>応募内容と求人条件を確認のうえ、選考についてご案内しています。面接の実施やご案内の内容は、応募先や募集状況によって異なります。</p></details>
 <details><summary>応募する前に履歴書が必要ですか？</summary><p>応募方法や必要書類は求人によって異なります。面接には写真付きの履歴書をご準備ください。<a href="#resume">藤江のかんたん履歴書</a>から作成することもできます。</p></details>
 <details><summary>未経験でも仕事を教えてもらえますか？</summary><p>はい。衛生管理や基本的な作業は、先輩と確認しながら少しずつ覚えていきます。<a href="#training">藤江の研修・教育について</a>もご覧ください。</p></details></div>
 <a class="btn btnSoft full" href="tel:0356255811">採用担当に電話で相談　03-5625-5811</a>
@@ -2465,39 +2482,54 @@ const REGION_LINKS={'':'https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyuj
 const REGION_TERMS={'tokyoWard_13101':'千代田区','tokyoWard_13104':'新宿区','tokyoWard_13105':'文京区','tokyoWard_13107':'sumida','tokyoWard_13108':'江東区','tokyoWard_13110':'目黒区','tokyoWard_13111':'大田区','tokyoWard_13112':'世田谷区','tokyoWard_13113':'渋谷区','tokyoWard_13114':'中野区','tokyoWard_13115':'杉並区','tokyoWard_13118':'荒川区','tokyoWard_13119':'板橋区','tokyoWard_13120':'練馬区','tokyoWard_13121':'足立区','tokyoWard_13122':'葛飾区','tokyoWard_13123':'江戸川区','tokyoCity_kiyose':'清瀬市','tokyoCity_mitaka':'三鷹市','tokyoCity_hino':'日野','tokyoCity_kokubunji':'国分寺','kanagawaCity_yokohama':'横浜市','kanagawaCity_sagamihara':'相模原市','chibaCity_ichikawa':'市川市','saitamaCity_saitama':'さいたま市'};
 
 const DIRECT_JOB_LINKS={school:'https://job-gear.net/fujinoe2/all/jGG1202/MLJ_1_20_DUD,ID/MLkyujin_l.htm',nursery:'https://job-gear.net/fujinoe2/all/jGG0701/MLJ_1_20_DUD,ID/MLkyujin_l.htm',driver:JOBS.driver.url,janitor:JOBS.janitor.url,area:JOBS.area.url,sdiet:JOBS.sdiet.url};
-window.FujinoeSearchResolve=function({job='',region='',employment='' }={}){
+window.FujinoeSearchResolve=function({job='',region='',employment='',days='',hours=''}={}){
+ const day=days.trim().normalize('NFKC');
+ const time=hours.trim().normalize('NFKC').replace(/^(\d{1,2}):(\d{2})\s*[~〜-]\s*(\d{1,2}):(\d{2})$/,(_,h1,m1,h2,m2)=>h1.padStart(2,'0')+':'+m1+'～'+h2.padStart(2,'0')+':'+m2);
+ const keywords=[REGION_TERMS[region],day,time].filter(Boolean).join(' ');
+ const contract=employment==='contract'?'契約社員の募集は各求人票でご確認ください。':'';
+
  const code={school:['GG1202'],nursery:['GG0701','GG1204'],driver:['LL0301'],janitor:['FF0801:NN0601'],area:['AA0101'],sdiet:['GG0801']};
  if(employment==='new')return {url:'newgrad/',applied:['新卒'],notice:'新卒採用の募集要項をご確認ください。'};
  const types=employment==='full'?['01']:employment==='part'?['03','04']:[];
- if((region && REGION_TERMS[region]) || (job && code[job]) || types.length){
-  const q=new URLSearchParams({BCD:'MLJ',FTS:region&&REGION_TERMS[region]?REGION_TERMS[region]:'',L:'BMSList',NOI:'20',SD:'UD,ID'});
+ if(keywords || (job && code[job]) || types.length){
+  const q=new URLSearchParams({BCD:'MLJ',FTS:keywords,L:'BMSList',NOI:'20',SD:'UD,ID'});
   const applied=[];
   if(region&&REGION_TERMS[region])applied.push('地域');
   if(job&&code[job]){code[job].forEach(c=>q.append('SCD_',c));applied.push('職種');}
   if(types.length){types.forEach(v=>q.append('_KKCD_',v));applied.push('雇用形態');}
+  if(day)applied.push('勤務日数');
+  if(time)applied.push('勤務時間');
   return {url:'https://job-gear.net/fujinoe2/kyujin_l.htm?'+q.toString(),applied,
-   notice:'検索条件は公式求人サイトへ引き継ぎますが、募集状況や職種の分類により関連求人が表示される場合があります。勤務時間は各求人票をご確認ください。'};
+   notice:contract+((day||time)?'日数・時間はキーワード検索です。勤務条件は各求人票でご確認ください。':'最新の募集状況は各求人票でご確認ください。')};
  }
  return {url:job?DIRECT_JOB_LINKS[job]||'https://job-gear.net/fujinoe/':'https://job-gear.net/fujinoe/',
-  applied:job?['職種']:[],notice:'希望する地域・雇用形態・勤務時間は、移動先でお選びください。'};
+  applied:job?['職種']:[],notice:contract||'公式求人サイトで最新の募集状況を確認できます。'};
 };
 
+function setScheduleState(daySelect,timeSelect,button,disabled){
+ for(const field of [daySelect,timeSelect]){
+  field.disabled=disabled;
+  if(disabled)field.value='';
+ }
+ button.hidden=!(daySelect.value||timeSelect.value);
+}
 function updateSearchSummary(){
- const get=id=>$(id).selectedOptions[0].textContent;
  const job=$('wantedJob').value,region=$('wantedRegion').value,employment=$('wantedType').value;
- const conditions=[job?get('wantedJob'):'すべての仕事',region?get('wantedRegion'):'全エリア',employment?get('wantedType'):'雇用形態未指定',$('wantedSchedule').value?get('wantedSchedule'):'勤務時間は求人で確認'];
  const newGrad=employment==='new';
- const resolved=window.FujinoeSearchResolve({job,region,employment});
- const matched=resolved.applied.join('・')||'全求人';
- $('searchSummary').textContent=conditions.join(' ・ ')+` ／ ${matched}の条件で検索します。${resolved.notice}`;
+ setScheduleState($('wantedWeeklyDays'),$('wantedSchedule'),$('advancedClearSchedule'),newGrad);
+ const resolved=window.FujinoeSearchResolve({job,region,employment,days:$('wantedWeeklyDays').value,hours:$('wantedSchedule').value});
+ const conditions=['wantedJob','wantedRegion','wantedType','wantedWeeklyDays','wantedSchedule'].map($).filter(el=>el.value).map(el=>el.selectedOptions[0].textContent);
+ $('searchSummary').textContent=newGrad?resolved.notice:(conditions.length?conditions.join(' ・ ')+' ／ ':'')+resolved.notice;
  $('goJobSearch').href=resolved.url;
  $('goJobSearch').target=newGrad?'_self':'_blank';
- if(newGrad)$('searchSummary').textContent='新卒の募集要項と説明会は、新卒採用ページでご案内しています。';
  $('advanced27').hidden=!newGrad;
  $('goJobSearch').textContent=newGrad?'2028年卒の採用情報を見る':'公式求人サイトで探す';
 }
-
-for(const id of ['wantedJob','wantedRegion','wantedType','wantedSchedule']) $(id).addEventListener('change',updateSearchSummary);
+$('advancedClearSchedule').addEventListener('click',()=>{
+ $('wantedWeeklyDays').value=$('wantedSchedule').value='';
+ updateSearchSummary();$('wantedWeeklyDays').focus();
+});
+for(const id of ['wantedJob','wantedRegion','wantedType','wantedWeeklyDays','wantedSchedule']) $(id).addEventListener('change',updateSearchSummary);
 updateSearchSummary();
 for(const a of document.querySelectorAll('.quickNav a[data-tab]')){
  a.addEventListener('click',e=>{
@@ -2998,30 +3030,33 @@ window.addEventListener('hashchange',route);
 if(location.hash)route();
 const observer=new MutationObserver(()=>{if(!$('resume').classList.contains('hidden'))document.body.classList.add('resumeMode');else document.body.classList.remove('resumeMode');});
 observer.observe($('resume'),{attributes:true,attributeFilter:['class']});
-const filters=['simpleRegion','simpleType','simpleWorkplace','simpleHours'].map($);
-const [region,type,work,hours]=filters;
+const filters=['simpleRegion','simpleType','simpleWorkplace','simpleDays','simpleHours'].map($);
+const [region,type,work,days,hours]=filters;
 const typeCodes={'パート・アルバイト':'part','正社員':'full','契約社員':'contract','新卒':'new'};
 function updateFilters(){
  const go=$('simpleGo');
- const resolved=window.FujinoeSearchResolve({region:region.value,job:work.value,employment:typeCodes[type.value]||''});
  const graduate=type.value==='新卒',special=type.value==='障がい者雇用';
+ setScheduleState(days,hours,$('simpleClearSchedule'),graduate||special);
+ const resolved=window.FujinoeSearchResolve({region:region.value,job:work.value,employment:typeCodes[type.value]||'',days:days.value,hours:hours.value});
  const terms=filters.filter(el=>el.value).map(el=>el.selectedOptions[0].textContent);
  go.target=graduate||special?'_self':'_blank';
  go.href=special?'#inclusive':resolved.url;
  $('simple27').hidden=!graduate;
  go.textContent=graduate?'2028年卒の募集要項・説明会':special?'障がい者採用を見る':resolved.applied.length?'この条件で求人を見る':'すべての求人を見る';
- $('threeSummary').textContent=special?'仕事内容と応募方法をご案内します。':graduate?'新卒採用ページで募集内容をご確認ください。':terms.length?'希望条件　'+terms.join('・'):'気になる条件だけ選べます。';
+ $('threeSummary').textContent=special?'仕事内容と応募方法をご案内します。':graduate?'新卒採用ページで募集内容をご確認ください。':terms.length?'希望条件　'+terms.join(' ・ '):'気になる条件だけ選べます。';
+ if(type.value==='契約社員')$('threeSummary').textContent+=' ／ 契約社員の募集は各求人票でご確認ください。';
  $('rcReset').disabled=!terms.length;
 }
 filters.forEach(el=>el.addEventListener('change',updateFilters));
+$('simpleClearSchedule').addEventListener('click',()=>{days.value=hours.value='';updateFilters();days.focus()});
 $('rcReset').addEventListener('click',()=>{filters.forEach(el=>el.selectedIndex=0);updateFilters();region.focus({preventScroll:true})});
 $('rcAdvanced').addEventListener('click',()=>{
  $('wantedRegion').value=region.value;
  $('wantedJob').value=work.value;
  $('wantedType').value=typeCodes[type.value]||'';
- const schedule=$('wantedSchedule');
- if(hours.value&&![...schedule.options].some(o=>o.value===hours.value))schedule.add(new Option(hours.value,hours.value));
- schedule.value=hours.value;updateSearchSummary();
+ $('wantedWeeklyDays').value=days.value;
+ $('wantedSchedule').value=hours.value;
+ updateSearchSummary();
 });
 updateFilters();
 const payType=$('payType'),payValue=$('payValue'),payHours=$('payHours'),payDays=$('payDays'),annual=$('payAnnualDays'),res=$('payResult');
@@ -3181,12 +3216,13 @@ const note=document.createElement('small');note.textContent=row.notice;
 const del=document.createElement('button');del.type='button';del.className='savedDelete';del.textContent='削除';del.setAttribute('aria-label',`候補 ${i+1}を比較から削除`);del.addEventListener('click',()=>{saved.splice(i,1);render();});
 card.append(label,detail,note,link,del);panel.append(card);});}
 $('saveCondition')?.addEventListener('click',()=>{
- const data={jobText:selectValue('wantedJob'),regionText:selectValue('wantedRegion'),typeText:selectValue('wantedType'),scheduleText:selectValue('wantedSchedule')};
+ const data={jobText:selectValue('wantedJob'),regionText:selectValue('wantedRegion'),typeText:selectValue('wantedType'),scheduleText:[$('wantedWeeklyDays').value,$('wantedSchedule').value].filter(Boolean).join('・')||'勤務日数・時間は指定なし'};
  const job=$('wantedJob').value,region=$('wantedRegion').value,employment=$('wantedType').value;
- if(!job&&!region&&!employment){$('wantedJob').focus();window.FujinoeJoy?.toast?.('まずは希望を1つ選んでください');alert('気になる仕事、地域、雇用形態のいずれかを選んでください。');return;}
- const key=[job,region,employment,$('wantedSchedule').value].join('|');if(saved.some(x=>x.key===key)){alert('同じ条件は比較に追加されています。');return;}
+ const days=$('wantedWeeklyDays').value,hours=$('wantedSchedule').value;
+ if(!job&&!region&&!employment&&!days&&!hours){$('wantedJob').focus();window.FujinoeJoy?.toast?.('まずは希望を1つ選んでください');alert('比較したい条件を1つ以上選んでください。');return;}
+ const key=[job,region,employment,days,hours].join('|');if(saved.some(x=>x.key===key)){alert('同じ条件は比較に追加されています。');return;}
  if(saved.length>=3){alert('比較できるのは3つまでです。不要な候補を削除してから追加してください。');return;}
- const resolved=window.FujinoeSearchResolve({job,region,employment});saved.push({...data,key,...resolved});render();
+ const resolved=window.FujinoeSearchResolve({job,region,employment,days,hours});saved.push({...data,key,...resolved});render();
 });
 $('clearConditions')?.addEventListener('click',()=>{if(!saved.length)return;if(confirm('比較した条件をすべて削除しますか？')){saved.length=0;render();}});
 $('routeButton')?.addEventListener('click',()=>{const destination=$('routeDestination').value.trim(),origin=$('routeOrigin').value.trim();const status=$('routeMessage');
