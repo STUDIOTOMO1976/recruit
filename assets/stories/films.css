@@ -19,11 +19,11 @@
 .fv-clip .fc-work{--fc-paper:#12516a;--fc-highlight:#ffda84}
 .fv-frame .fc-photo{display:block;position:absolute;overflow:hidden;inset:0 0 0 39%;background:#e8d8b5}
 .fv-clip .fv-frame .fc-photo img,#fj28 .fv-clip .fv-frame .fc-photo img{
-  position:absolute;display:block;inset:-16.667% 0 auto 0;width:100%;height:133.334%;
+  position:absolute;display:block;inset:var(--fc-y,-16.667%) auto auto var(--fc-x,0);width:var(--fc-w,100%);height:var(--fc-h,133.334%);
   max-width:none;max-height:none;object-fit:cover;object-position:var(--fc-focus,50%) center;
   margin:0;padding:0;box-shadow:none;border:0;border-radius:0;filter:none;
 }
-.fv-clip .fv-frame .fc-photo img.fc-flat,#fj28 .fv-clip .fv-frame .fc-photo img.fc-flat{inset:0;height:100%}
+.fv-clip .fv-frame .fc-photo img.fc-flat,#fj28 .fv-clip .fv-frame .fc-photo img.fc-flat{inset:0;width:100%;height:100%}
 .fv-frame .fc-photo:after{content:"";position:absolute;inset:67% 0 0;background:linear-gradient(0deg,#0b202d55,transparent)}
 .fv-frame .fc-cut,.fv-frame .fc-cut:before{display:block;position:absolute;border-radius:0 100% 100% 0/0 85% 85% 0}
 .fv-frame .fc-cut{left:0;width:48%;height:100%;top:0;border-radius:0 16% 16% 0/0 50% 50% 0;background:var(--fc-highlight)}
@@ -111,3 +111,22 @@ a.fv-more:after{content:"→";flex:none;font-family:sans-serif}
 #training-movies>.fv-row .fv-frame{border-radius:9px}
 @media(min-width:851px){#training-movies>.fv-row a.fv-clip{grid-template-columns:minmax(0,36%) minmax(0,1fr)}}
 @media(max-width:360px){#training-movies>.fv-row .fv-text{font-size:14px}}
+
+/* Keep the existing recruitment search page intact. Match film crops by video ID. */
+html[data-app-version] .fv-clip[href$="=MMfFbBZGKxs"] .fc-photo{--fc-x:-64.820%;--fc-y:-23.253%;--fc-w:219.672%;--fc-h:178.667%}
+html[data-app-version] .fv-clip[href$="=PXK0fT-_wgc"] .fc-photo{background:url("../../newgrad/assets/kitchen.webp") 50% center/cover no-repeat}
+html[data-app-version] .fv-clip[href$="=PXK0fT-_wgc"] .fc-photo img{display:none}
+html[data-app-version] .fv-clip[href$="=Q7QvXxGOoI0"] .fc-photo{--fc-x:-30.098%;--fc-y:-17.333%;--fc-w:165.574%;--fc-h:134.667%}
+html[data-app-version] .fv-clip[href$="=VPp9MNC7sRc"] .fc-photo{--fc-x:-71.377%;--fc-y:-126.860%;--fc-w:363.934%;--fc-h:296.000%}
+html[data-app-version] .fv-clip[href$="=Y0QJkTm3P_c"] .fc-photo{--fc-x:-76.689%;--fc-y:-64.547%;--fc-w:232.787%;--fc-h:189.333%}
+html[data-app-version] .fv-clip[href$="=nwowWPNKbvo"] .fc-photo{--fc-x:-91.541%;--fc-y:-37.200%;--fc-w:196.721%;--fc-h:160.000%}
+html[data-app-version] .fv-clip[href$="=k7hZPN_vjP0"] .fc-photo{--fc-x:-55.213%;--fc-y:-48.133%;--fc-w:209.836%;--fc-h:170.667%}
+html[data-app-version] .fv-clip[href$="=J0X9CnaDyjw"] .fc-photo{--fc-x:-45.066%;--fc-y:-59.143%;--fc-w:224.590%;--fc-h:182.667%}
+html[data-app-version] .fv-clip[href$="=VSBFOigDT9w"] .fc-photo{--fc-x:-6.885%;--fc-y:-59.143%;--fc-w:224.590%;--fc-h:182.667%}
+html[data-app-version] .fv-clip[href$="=bSEkIKaV2rk"] .fc-photo{--fc-x:-21.820%;--fc-y:-17.333%;--fc-w:165.574%;--fc-h:134.667%}
+html[data-app-version] .fv-clip[href$="=BO3Fx-E3GsY"] .fc-photo{--fc-x:-25.131%;--fc-y:-17.333%;--fc-w:165.574%;--fc-h:134.667%}
+html[data-app-version] .fv-clip[href$="=Nw4jCjCpbNM"] .fc-photo{--fc-x:-28.443%;--fc-y:-17.333%;--fc-w:165.574%;--fc-h:134.667%}
+html[data-app-version] .fv-clip[href$="=uLv2yVyq9kE"] .fc-photo{background:url("../../training/practice.webp") 50% center/cover no-repeat}
+html[data-app-version] .fv-clip[href$="=uLv2yVyq9kE"] .fc-photo img{display:none}
+html[data-app-version] .fv-clip[href$="=SZyOS5wAVEM"] .fc-photo{--fc-x:-83.131%;--fc-y:-40.610%;--fc-w:201.639%;--fc-h:164.000%}
+html[data-app-version] .fv-clip[href$="=NxjmavEhNXg"] .fc-photo{--fc-x:-105.639%;--fc-y:-26.367%;--fc-w:237.705%;--fc-h:193.333%}
