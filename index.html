@@ -1767,61 +1767,114 @@ footer{background:#fffdf9}
 </style>
 <style id="fj-working-guide">
 /* 就職ガイド　福利厚生・障がい者採用 */
-#guide .fg{--rust:#a03d0b;--paper:#fff6ea;--rule:#eadbca;--body:#4d362a;--em:#57301e;line-height:1.87;color:var(--body);text-align:left;padding:0 0 14px;overflow-wrap:anywhere;line-break:strict;font-size:clamp(15px,1.23vw,17px)}
+#guide .fg{--rust:#a13b0b;--paper:#fff6ea;--rule:#ecdece;--em:#542e1a;color:#4d382b;line-height:1.83;text-align:left;padding:0 0 14px;overflow-wrap:anywhere;line-break:strict;font-size:clamp(15px,1.23vw,17px)}
 #guide .fg :is(h3,h4,p,figure,dl,dd,ol,li){margin:0;padding:0}
-#guide .fg h3{font-size:clamp(20px,2.1vw,27px);line-height:1.5;letter-spacing:.015em;color:var(--em);font-weight:850}
-#guide .fg h4,#guide .fg dt{font-weight:800;color:var(--rust);line-height:1.55;font-size:1.08em}
+#guide .fg h3{font-size:clamp(20px,2vw,27px);line-height:1.5;letter-spacing:.015em;color:var(--em);font-weight:850;text-wrap:balance}
+#guide .fg :is(h4,dt){font-weight:800;color:var(--rust);line-height:1.55;font-size:1.08em}
 #guide .fg :is(h3,h4)+p{margin-top:7px}
-#guide .fg p+p{margin-top:.7em}
-#guide .fg .fg-intro{padding:clamp(19px,3vw,36px);background:var(--paper);border-radius:16px;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto;gap:24px}
-#guide .fg .fg-intro h3{font-size:clamp(22px,2.65vw,34px);letter-spacing:.01em}
-#guide .fg .fg-intro p{max-width:40em}
-#guide .fg .fg-intro img{border-radius:12px;display:block;width:clamp(220px,27vw,365px);height:auto}
-#guide .fg .fg-link{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:10px 16px;min-height:46px;border-radius:12px;color:#fff;background:#ac4008;text-decoration:none;line-height:1.55;font-weight:800;text-align:center;font-size:1em}
-#guide .fg .fg-link:hover{background:#793008}
-#guide .fg a:focus-visible{outline:3px solid #155477;outline-offset:4px}
-#guide .fg .fg-link .rc-ico{color:inherit;flex:none;width:1.15em;height:1.15em}
-#guide .fg .fg-intro .fg-link{margin-top:14px}
-#guide .fg .fg-unit{padding:clamp(22px,3.2vw,40px) clamp(0px,1.5vw,22px)}
+#guide .fg p+p{margin-top:.65em}
+#guide .fg :is(a,button):focus-visible{outline:3px solid #155477;outline-offset:3px}
+#guide .fg .fg-small{font-size:.94em;color:#675344}
+#guide .fg .fg-intro{padding:clamp(18px,3vw,36px);background:var(--paper);border-radius:18px;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 37%;column-gap:24px}
+#guide .fg .fg-intro h3{font-size:clamp(23px,2.65vw,34px);letter-spacing:.01em}
+#guide .fg .fg-intro h3 span{display:inline-block}
+#guide .fg .fg-intro p{max-width:38em;margin-top:10px}
+#guide .fg .fg-intro>img{display:block;grid-area:1/2/3/3;justify-self:center;width:100%;height:auto;border-radius:14px}
+#guide .fg .fg-hello{grid-template-columns:minmax(0,1fr) 26%;background:linear-gradient(115deg,#fff5e5,#fff9f1)}
+#guide .fg .fg-hello>img{max-width:190px;border-radius:0}
+#guide .fg .fg-pair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+#guide .fg .fg-pair a{display:flex;align-items:center;justify-content:center;gap:.46em;min-height:48px;padding:8px 4px;color:var(--rust);font-weight:800;line-height:1.45;text-decoration:none;border:1px solid #efd5bc;border-radius:12px}
+#guide .fg .fg-pair a:hover{background:var(--paper);border-color:#d88d4c}
+#guide .fg .fg-pair a::after{content:"";width:.4em;height:.4em;border-right:2px solid;border-bottom:2px solid;transform:translateY(-2px) rotate(45deg);flex:none;margin-left:.12em}
+#guide .fg .fg-unit{padding:clamp(24px,3.3vw,40px) clamp(0px,1.5vw,22px)}
 #guide .fg .fg-unit+.fg-unit{border-top:1px solid var(--rule)}
-#guide .fg .fg-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,42px)}
-#guide .fg .fg-cols>:last-child{padding-left:clamp(18px,3vw,42px);border-left:1px solid var(--rule)}
-#guide .fg .fg-unit>h3+.fg-cols{margin-top:18px}
-#guide .fg .fg-items{margin-top:14px}
+#guide .fg .fg-unit h3 .rc-ico{width:1.12em;height:1.12em;color:#bd500d;vertical-align:-.18em;margin-right:.36em}
+#guide .fg .fg-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin:18px 0}
+#guide .fg .jd-shot{aspect-ratio:4/3;height:auto;border:none;box-shadow:none}
+#guide .fg .fg-gallery figcaption{margin-top:12px;line-height:1.65}
+#guide .fg .fg-gallery b{display:block;color:var(--em);font-size:1.08em;margin-bottom:4px}
+#guide .fg .fg-gallery b span{color:var(--rust);font-weight:850;font-variant-numeric:tabular-nums;margin-right:.55em}
+#guide .fg .fg-day{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:17px 20px;border-radius:13px;background:var(--paper);margin:14px 0;list-style:none}
+#guide .fg .fg-day li{line-height:1.65;position:relative}
+#guide .fg .fg-day b{display:block;font-size:1.12em;color:var(--rust)}
+#guide .fg .fg-day li+li:before{content:"";width:8px;height:8px;border:solid #cc7642;border-width:2px 2px 0 0;transform:rotate(45deg);position:absolute;top:42%;left:-20px}
+#guide .fg .fg-items{margin-top:10px}
 #guide .fg .fg-items>div{display:grid;grid-template-columns:minmax(10.6em,25%) 1fr;align-items:baseline;padding:13px 0;gap:18px}
 #guide .fg .fg-items>div+div{border-top:1px dashed var(--rule)}
-#guide .fg .fg-aside{border-left:4px solid #e58237;background:var(--paper);padding:16px 21px;margin-top:20px;border-radius:0 12px 12px 0}
-#guide .fg .fg-aside b{color:var(--rust);display:block;line-height:1.55;margin-bottom:.35em}
-#guide .fg .fg-small{font-size:.94em;color:#675344}
-#guide .fg .fg-steps{list-style:none;counter-reset:fgstep;display:grid;gap:18px;margin-top:18px}
-#guide .fg .fg-steps li{counter-increment:fgstep;display:grid;grid-template-columns:2.35em 1fr;gap:0 14px;align-items:baseline}
-#guide .fg .fg-steps li::before{content:counter(fgstep,decimal-leading-zero);grid-row:1/3;text-align:center;border-radius:50%;align-self:start;line-height:2.35em;font-weight:850;color:var(--rust);background:#ffead5;font-variant-numeric:tabular-nums}
+#guide .fg .fg-items dt .rc-ico{margin-right:.42em;vertical-align:-.22em}
+#guide .fg .fg-feature{display:grid;grid-template-columns:29% minmax(0,1fr);gap:clamp(21px,3.4vw,44px);align-items:center}
+#guide .fg .fg-feature .jd-shot{aspect-ratio:3/4;max-width:232px;justify-self:center}
+#guide .fg .fg-feature.fg-team{grid-template-columns:minmax(0,1fr) 39%}
+#guide .fg .fg-team .jd-shot{aspect-ratio:389/259;max-width:389px}
+#guide .fg .fg-note{background:var(--paper);padding:16px 20px;margin-top:14px;border-radius:12px}
+#guide .fg .fg-note b{display:block;color:var(--rust);font-size:1.08em;margin-bottom:.15em}
+#guide .fg .fg-face{display:flex;align-items:center;gap:14px}
+#guide .fg .fg-face img,#guide .fg .fg-contact img{width:clamp(72px,8.8vw,105px);height:auto;flex:none}
+#guide .fg .fg-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3.2vw,44px);margin-top:17px}
+#guide .fg .fg-cols>:last-child{padding-left:clamp(20px,3vw,36px);border-left:1px solid var(--rule)}
+#guide .fg .fg-voices{background:#fff8ef;border-radius:18px;padding:clamp(18px,3vw,34px);border:none}
+#guide .fg .fg-voices+.fg-unit,#guide .fg .fg-unit+.fg-voices{border:none}
+#guide .fg .fg-steps{list-style:none;counter-reset:fgstep;display:grid;gap:16px;margin-top:18px}
+#guide .fg .fg-steps li{counter-increment:fgstep;display:grid;grid-template-columns:2.25em 1fr;gap:2px 13px;align-items:baseline}
+#guide .fg .fg-steps li::before{content:counter(fgstep);grid-row:1/3;text-align:center;border-radius:50%;align-self:start;line-height:2.25em;font-weight:850;color:var(--rust);background:#ffead5}
 #guide .fg .fg-steps li strong{font-size:1.08em;line-height:1.52;color:var(--em)}
 #guide .fg .fg-steps li span{grid-column:2}
-#guide .fg .fg-contact{display:flex;gap:16px 28px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#fff6eb;border-radius:15px;padding:clamp(18px,2.6vw,32px)}
+#guide .fg .fg-contact{display:flex;gap:14px 22px;flex-wrap:wrap;align-items:center;background:var(--paper);border-radius:15px;padding:clamp(16px,2.6vw,30px)}
 #guide .fg .fg-contact>div{flex:1 1 18em}
-#guide .fg .fg-contact a{font-size:1.12em}
+#guide .fg .fg-contact a{font-size:1.12em;display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:10px 16px;min-height:46px;border-radius:12px;color:#fff;background:#a73d08;text-decoration:none;line-height:1.55;font-weight:800}
+#guide .fg .fg-contact a:hover{background:#793008}
 #guide .fg .fg-contact p{margin-top:4px}
-#guide .fg .fg-voices{background:#fff9f1;border-radius:16px;padding:clamp(18px,3vw,34px);border:0}
-#guide .fg .fg-voices+.fg-unit{border:0}
-#guide .fg .fg-pair{display:grid;gap:3px;justify-items:center}
-#guide .fg .fg-pair a{min-height:44px;display:flex;align-items:center;color:#963707;font-weight:800;text-underline-offset:4px;text-decoration:underline}
+@media(min-width:761px){
+ #guide .fg .fg-intro h3{align-self:end}
+ #guide .fg .fg-intro p{align-self:start;margin-top:14px}
+}
+#guide .fg .fg-baths{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.6vw,18px);margin-top:17px}
+#guide .fg .fg-baths .jd-shot{aspect-ratio:1.42}
+#guide .fg .fg-note+.fg-small{margin-top:10px}
+#guide .fg .fg-voices .fg-face img{height:clamp(72px,8.8vw,105px);object-fit:contain}
+#guide .fg .fg-face+p{margin-top:9px}
 @media(max-width:760px){
- #guide .fg .fg-intro,#guide .fg .fg-cols,#guide .fg .fg-items>div{grid-template-columns:1fr}
- #guide .fg .fg-intro{gap:16px;padding:18px}
- #guide .fg .fg-intro img{width:100%;max-width:460px;justify-self:center}
- #guide .fg .fg-intro h3{font-size:clamp(20px,5.5vw,26px);text-wrap:balance}
- #guide .fg .fg-intro h3 span{display:inline-block}
- #guide .fg .fg-aside b span{display:block}
- #guide .fg .fg-unit>h3{font-size:clamp(18px,5.1vw,22px)}
- #guide .fg .fg-cols>:last-child{border:0;padding:0}
+ #guide .fg .fg-intro,#guide .fg .fg-cols,#guide .fg .fg-items>div,#guide .fg .fg-feature,#guide .fg .fg-feature.fg-team{grid-template-columns:minmax(0,1fr)}
+ #guide .fg .fg-intro{padding:17px;gap:10px}
+ #guide .fg .fg-intro p{margin:0}
+ #guide .fg .fg-intro>img{grid-area:auto;max-width:410px}
+ #guide .fg .fg-intro h3{font-size:clamp(20px,5.65vw,27px)}
+ #guide .fg .fg-hello{grid-template-columns:minmax(0,1fr) 31%;gap:10px 5px}
+ #guide .fg .fg-hello>img{grid-area:1/2;max-width:110px}
+ #guide .fg .fg-hello p{grid-column:1/-1}
+ #guide .fg .fg-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #guide .fg .fg-pair a{font-size:clamp(14px,3.7vw,16px);gap:.35em;min-height:45px}
+ #guide .fg .fg-unit h3{font-size:clamp(18px,5.1vw,22px)}
  #guide .fg .fg-unit:not(.fg-voices){padding-inline:1px}
+ #guide .fg .fg-cols>:last-child{padding:18px 0 0;border:none;border-top:1px solid var(--rule)}
+ #guide .fg .fg-gallery{grid-template-columns:minmax(0,1fr);gap:19px}
+ #guide .fg .fg-gallery figure{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:13px}
+ #guide .fg .fg-gallery figcaption{margin:0;font-size:1em;line-height:1.6}
+ #guide .fg .fg-gallery b span{margin-right:.32em}
+ #guide .fg .fg-gallery .jd-shot{border-radius:11px}
+ #guide .fg .fg-day{grid-template-columns:1fr;gap:0;padding:9px 15px}
+ #guide .fg .fg-day li{display:grid;grid-template-columns:3.7em 1fr;padding:8px 0;align-items:baseline}
+ #guide .fg .fg-day li+li{border-top:1px dashed #ead7c2}
+ #guide .fg .fg-day li+li:before{display:none}
  #guide .fg .fg-items>div{gap:5px}
- #guide .fg .fg-aside{padding:14px}
- #guide .fg .fg-link{padding:11px 9px;width:100%}
+ #guide .fg .fg-feature{gap:14px}
+ #guide .fg .fg-feature:not(.fg-team) .jd-shot{grid-row:2;max-width:400px;aspect-ratio:16/10}
+ #guide .fg .fg-note{padding:14px}
  #guide .fg .fg-steps li{gap:3px 10px;grid-template-columns:2em 1fr}
  #guide .fg .fg-steps li::before{line-height:2em}
- #guide .fg .fg-pair{justify-items:stretch}
+ #guide .fg .fg-contact{display:grid;grid-template-columns:1fr auto;gap:10px}
+ #guide .fg .fg-contact img{grid-column:2;grid-row:1}
+ #guide .fg .fg-contact a{grid-column:1/-1}
+}
+@media(max-width:360px){
+ #guide .fg .fg-hello h3{font-size:18px;letter-spacing:0}
+ #guide .fg .fg-pair a{gap:.24em;font-size:14px}
+ #guide .fg .fg-gallery figure{gap:10px;grid-template-columns:37% 1fr}
+ #guide .fg .fg-gallery b{font-size:1em}
+ #guide .fg .fg-face{gap:8px}
+}
+@media(orientation:portrait){
+ #rcAlbum.jd-view #rcPhoto:is([src^="assets/guide/"],[src="newgrad/assets/team49.jpg"]){height:min(72vw,calc(96dvh - 176px))}
 }
 </style>
 </head>
@@ -2222,46 +2275,66 @@ footer{background:#fffdf9}
     </details>
     <details class="rc-expand">
       <summary id="benefits"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>福利厚生・資格取得支援</summary>
-      <div class="fg">
+      <div class="fg" data-album="福利厚生のアルバム">
         <div class="fg-intro">
-          <div>
-            <h3><span>給食の仕事を、</span><span>長く続けるために。</span></h3>
-            <p>パートから調理師を目指したい。子育てと両立しながら働きたい。藤江には、働き方を見直すときや、新しい仕事に挑戦するときに使える制度があります。</p>
-          </div>
+          <h3><span>給食の仕事を、</span><span>長く続けるために。</span></h3>
+          <p>調理師試験の勉強を先輩がサポートします。子育てに合わせて、正社員からパートへの切り替えも相談できます。</p>
           <img src="newgrad/assets/crew.webp" width="1074" height="664" alt="白衣とエプロン姿で並ぶ藤江の給食室の仲間たち" loading="lazy" decoding="async">
         </div>
-        <div class="fg-unit fg-cols">
+        <div class="fg-pair">
+          <a href="#benefits-study"><svg class="rc-ico" aria-hidden="true"><use href="#fj-cap"/></svg>資格取得</a>
+          <a href="#benefits-parent"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>子育て</a>
+          <a href="#benefits-rest"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>保養所</a>
+          <a href="#benefits-terms"><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>休暇・保険</a>
+        </div>
+        <div class="fg-unit fg-feature" id="benefits-study">
+          <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　藤江の社内研修"><img src="training/class.webp" alt="資料を広げて講義を聞く社員たち" width="1152" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">藤江の社内研修</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
           <div>
-            <h3>パートから調理師へ</h3>
-            <p>調理師試験の申し込みから、社内講習、模擬試験までをサポートします。先輩社員が答案を添削し、受験経験のある仲間が勉強のコツを伝えます。</p>
-            <p>現場で経験を積み、資格を取得して、正社員として活躍する先輩もいます。正社員登用を希望する方は、担当者にご相談ください。</p>
+            <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-cap"/></svg>パートから調理師へ</h3>
+            <p>調理師試験の申し込みから受験勉強まで、先輩社員がサポートします。</p>
+            <ol class="fg-steps">
+              <li><strong>申し込み</strong><span>試験の申し込み手順を一緒に確認します。</span></li>
+              <li><strong>社内講習と模擬試験</strong><span>先輩が答案を添削し、受験経験のある仲間が勉強のコツを伝えます。</span></li>
+              <li><strong>資格を取ったら</strong><span>パートで経験を積み、資格取得後に正社員になった先輩もいます。登用を希望する方はご相談ください。</span></li>
+            </ol>
             <div class="jd-links"><a href="#training">研修の様子を写真で見る</a></div>
           </div>
-          <div>
-            <h3>出産前から復職後まで</h3>
-            <p>妊娠中は仕事の負担に配慮し、マタニティー白衣を支給します。産休・育休の手続きは、いつ、何を申請するかをまとめたハンドブックで確認できます。</p>
-            <p>復職時に正社員からパートへ変更したり、子育てが落ち着いてから正社員に戻ったりと、家庭の状況に合わせた働き方を相談できます。</p>
+        </div>
+        <div class="fg-unit" id="benefits-parent">
+          <div class="fg-face">
+            <img src="assets/art19-10d04963.webp" width="290" height="290" loading="lazy" decoding="async" alt="">
+            <h3>子育てと仕事の両立</h3>
           </div>
-        </div>
-        <div class="fg-unit">
-          <h3>休日は、家族や友人と温泉へ</h3>
-          <p>草津・熱海・箱根湯本の3か所に保養所があります。創業者の「よく働き、よく遊ぶ」という思いを形にした制度です。</p>
-          <div class="fg-aside"><b>正社員もパートも、ご本人の利用料は無料です。</b>ご家族やご友人と一緒に利用できます。希望日が重なった場合は抽選です。</div>
-        </div>
-        <div class="fg-unit">
-          <h3>交通費・休暇・表彰制度</h3>
           <dl class="fg-items">
-            <div><dt>交通費・保険</dt><dd>正社員は通勤交通費を全額支給。健康保険、厚生年金、雇用保険、労災保険があります。パートの交通費や保険の加入条件は求人票で確認できます。</dd></div>
-            <div><dt>休暇・健康管理</dt><dd>年次有給休暇、産前産後休業、育児休業の制度があります。健康診断も実施しています。</dd></div>
-            <div><dt>仕事に使う備品</dt><dd>社員にはIDカードやオリジナルのネックホルダー、名刺・名刺入れなどを支給。サブチーフ以上の役職者にはスーツ購入費の補助があります。</dd></div>
-            <div><dt>永年勤続表彰・退職金</dt><dd>勤続5年ごとの節目に表彰しています。正社員には勤続3年以上で対象となる退職金制度があります。</dd></div>
+            <div><dt>妊娠中</dt><dd>仕事の負担に配慮し、マタニティー白衣を支給します。</dd></div>
+            <div><dt>産休・育休に入るとき</dt><dd>いつ、何を申請するかをハンドブックで確認できます。</dd></div>
+            <div><dt>職場に戻るとき</dt><dd>復職時に正社員からパートへ変更したり、子育てが落ち着いてから正社員に戻ったりと、家庭の状況に合わせて働き方を相談できます。</dd></div>
+          </dl>
+        </div>
+        <div class="fg-unit" id="benefits-rest">
+          <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>休日は、家族や友人と温泉へ</h3>
+          <p>「よく働き、よく遊ぶ」という創業者の思いから、<strong>草津・熱海・箱根湯本</strong>の3か所に保養所を設けています。</p>
+          <div class="fg-baths"><button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　保養所の露天風呂"><img src="assets/guide/open-air.jpg" alt="木々に囲まれた露天風呂" width="625" height="468" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">保養所の露天風呂</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　保養所の内風呂"><img src="assets/guide/indoor.jpg" alt="窓から庭が見える内風呂" width="654" height="435" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">保養所の内風呂</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
+          <div class="fg-note"><b>正社員もパートも、ご本人の利用料は無料です</b>ご家族やご友人と一緒に利用できます。希望日が重なった場合は抽選です。</div>
+        </div>
+        <div class="fg-unit" id="benefits-terms">
+          <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>交通費・休暇・表彰制度</h3>
+          <dl class="fg-items">
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>通勤交通費</dt><dd>正社員は全額支給です。パートの支給条件は求人票でご確認ください。</dd></div>
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg>保険・健康管理</dt><dd>健康保険、厚生年金、雇用保険、労災保険があります。パートの加入条件は求人票に記載しています。健康診断も実施しています。</dd></div>
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>休暇・休業</dt><dd>年次有給休暇、産前産後休業、育児休業の制度があります。</dd></div>
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg>仕事に使う備品</dt><dd>社員にはIDカード、オリジナルのネックホルダー、名刺・名刺入れなどを支給。サブチーフ以上の役職者にはスーツ購入費の補助もあります。</dd></div>
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg>表彰・退職金</dt><dd>勤続5年ごとの節目に表彰しています。正社員は勤続3年以上で退職金制度の対象になります。</dd></div>
           </dl>
           <p class="fg-small">制度の対象や利用条件は雇用形態や勤務条件によって異なります。応募する求人の募集要項もご確認ください。</p>
         </div>
-        <div class="fg-unit fg-voices">
-          <h3>給食室の仲間とつくる一枚</h3>
-          <p>2008年に始まった「スマイルフォトコンテスト」。どんな一枚にするか、職場のみんなで考え、撮影し、作品を選びます。職場を越えて仲間と交流できる社員パーティーや、街を巡り写真を撮るフォトロゲも開催してきました。</p>
-          <p>毎年、全従業員に藤江オリジナルのTシャツやカレンダーを配っています。</p>
+        <div class="fg-unit fg-voices fg-feature fg-team">
+          <div>
+            <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>給食室の仲間とつくる一枚</h3>
+            <p>2008年に始まった「スマイルフォトコンテスト」。職場のみんなでアイデアを出し合い、撮影して、応募する一枚を選びます。</p>
+            <p>職場を越えて交流する社員パーティーや、街を歩きながら写真を撮るフォトロゲも開催してきました。毎年、全従業員に藤江オリジナルのTシャツやカレンダーを配っています。</p>
+          </div>
+          <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室の仲間たち（2017年）"><img src="newgrad/assets/team49.jpg" alt="笑顔のイラストや文字が入ったお皿を持って並ぶ仲間たち" width="389" height="259" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室の仲間たち（2017年）</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
         </div>
         <div class="jd-links"><a href="#threeTap">希望の条件で求人を探す</a><a href="tel:0356255811">人事部に相談する　03-5625-5811</a></div>
       </div>
@@ -2269,36 +2342,54 @@ footer{background:#fffdf9}
     <a class="rc-expand jd-jump" href="#interviews"><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>先輩インタビュー｜4人の声<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
     <details class="rc-expand">
       <summary id="inclusive"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>障がい者採用・応募方法</summary>
-      <div class="fg">
-        <div class="fg-intro">
-          <div>
-            <h3><span>どんな仕事なら</span><span>続けられそうですか？</span></h3>
-            <p>得意な作業や、仕事を覚えやすい方法を教えてください。ご本人と就労支援員の方、藤江の担当者で、担当する仕事や働き方を一緒に考えます。</p>
+      <div class="fg" data-album="給食室での作業例">
+        <div class="fg-intro fg-hello">
+          <h3><span>得意なことから、</span><span>一つずつ。</span></h3>
+          <img src="assets/guide/chick-washing.webp" width="1220" height="1289" alt="スポンジでお皿を洗うぴよっちゅ" loading="lazy" decoding="async">
+          <p>食器洗い、清掃、事務など、どんな作業が得意ですか？　ご本人、就労支援員の方、藤江の担当者で働き方を一緒に考えます。</p>
+        </div>
+        <div class="fg-pair">
+          <a href="#inclusive-work"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>仕事内容</a>
+          <a href="#inclusive-day"><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>一日の流れ</a>
+          <a href="#inclusive-entry"><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg>応募の流れ</a>
+          <a href="#inclusive-search"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>求人検索</a>
+        </div>
+        <div class="fg-unit" id="inclusive-work">
+          <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>学校の給食室での仕事</h3>
+          <p>給食が終わったら、食器や調理器具を洗います。写真を押すと拡大できます。</p>
+          <div class="fg-gallery">
+            <figure><button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　食器の洗浄"><img src="assets/guide/dishes.webp" alt="食器かごにカップやトレーを並べているところ" width="828" height="621" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">食器の洗浄</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><figcaption><b><span>01</span>食器を洗う</b>食器を下洗いして、洗浄機にかけます。</figcaption></figure>
+            <figure><button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　食器の片付け"><img src="assets/guide/rack.webp" alt="食器かごに入った食器を整理する様子" width="922" height="691" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">食器の片付け</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><figcaption><b><span>02</span>片付ける</b>汚れがないか確かめ、元の場所に戻します。</figcaption></figure>
+            <figure><button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室の清掃"><img src="assets/guide/cleaning.webp" alt="ふきんでステンレスの作業台を拭く様子" width="883" height="662" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室の清掃</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><figcaption><b><span>03</span>清掃する</b>作業台を拭き、給食室をきれいにします。</figcaption></figure>
           </div>
-          <div class="fg-pair"><a href="#inclusive-entry">応募から入社後までの流れ</a><a href="#inclusive-search">ハローワークでの探し方</a></div>
+          <p>慣れてきたら、食器の準備や食材の下処理のお手伝いなども、体力や希望に合わせて相談します。</p>
+          <div class="fg-note"><h4>本社での仕事もあります</h4><p>電話の受付や事務、事務所や共用スペースの清掃などを担当する仲間もいます。得意なことや必要な配慮に合わせて担当を決めます。</p></div>
+          <p class="fg-small">写真と仕事内容は一例です。募集中の職種・勤務地は求人票でご確認ください。</p>
+        </div>
+        <div class="fg-unit" id="inclusive-day">
+          <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>給食室の一日（勤務例）</h3>
+          <ol class="fg-day">
+            <li><b>9時</b>出勤・着替え・手洗い</li>
+            <li><b>午前</b>準備や調理のお手伝い</li>
+            <li><b>午後</b>食器の洗浄と清掃</li>
+            <li><b>15時</b>片付けを終えて退勤</li>
+          </ol>
+          <p>10時から15時まで働ける職場や、週3〜5日で勤務日数を相談できる職場もあります。勤務時間・休憩・休日は求人票でご確認ください。</p>
         </div>
         <div class="fg-unit">
-          <h3>働く場所と仕事の例</h3>
-          <div class="fg-cols">
-            <div><h4>学校の給食室</h4><p>主な仕事は、食器や調理器具の洗浄です。返ってきた食器の汚れを落とし、洗浄機にかけ、洗い上がりを確認して所定の場所へ戻します。</p><p>慣れてきたら、食器の準備、食材の下処理の補助、清掃なども、体力や希望に合わせて相談します。</p></div>
-            <div><h4>本社</h4><p>電話の受付や事務作業、事務所や共用スペースの清掃などを担当する仲間がいます。一人ひとりの得意なことや必要な配慮に合わせて、担当する作業を決めます。</p><p class="fg-small">ここで紹介しているのは勤務例です。募集中の職種・勤務地は求人票でご確認ください。</p></div>
-          </div>
-          <div class="fg-aside"><b><span>給食室の一日　</span><span>9時から15時までの勤務例</span></b>出勤後に着替えて手を洗い、午前中は準備や調理の補助をします。午後は食器を洗い、給食室を清掃して、片付けを終えたら退勤です。<p>10時から15時までの勤務や、週3〜5日で日数を相談できる職場もあります。勤務時間・休憩・休日は求人票でご確認ください。</p></div>
-        </div>
-        <div class="fg-unit">
-          <h3>面接で相談できること</h3>
+          <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>面接で相談できること</h3>
           <dl class="fg-items">
-            <div><dt>作業の教わり方</dt><dd>「一度に一つずつ説明してほしい」「先にお手本を見たい」など、分かりやすい方法を一緒に考えます。最初は先輩と手順を確認しながら進めます。</dd></div>
-            <div><dt>体力や職場の設備</dt><dd>給食室によって、作業スペースや通路の広さ、段差、換気設備の音が違います。移動のしやすさや音が気になる場合は、配属先の状況を確認し、どんな対応が可能か相談します。</dd></div>
-            <div><dt>通勤・時間・連絡方法</dt><dd>通勤時間や交通手段、働きたい曜日、困ったときに相談しやすい方法を伺います。伝えにくいことは、支援員の方と一緒に整理してからお話しいただけます。</dd></div>
+            <div><dt>作業の教わり方</dt><dd>「一つずつ説明してほしい」「先にお手本を見たい」など、分かりやすい方法を教えてください。最初は先輩と手順を確認しながら進めます。</dd></div>
+            <div><dt>体力や職場の設備</dt><dd>給食室によって、作業場所や通路の広さ、段差、換気設備の音が違います。移動のしやすさや音が気になる場合は、配属先の状況を確認し、対応を相談します。</dd></div>
+            <div><dt>通勤や連絡の方法</dt><dd>通勤時間や交通手段、働きたい曜日、相談しやすい連絡方法を伺います。伝えにくいことは、支援員の方と一緒に整理してからお話しいただけます。</dd></div>
           </dl>
         </div>
         <div class="fg-unit fg-voices">
           <h3>働く先輩の声</h3>
-          <p class="fg-small">藤江で働く2人のインタビューから、仕事に慣れるまでの経験をご紹介します。</p>
-          <div class="fg-cols" style="margin-top:16px">
-            <div><h4>本社で清掃を担当する先輩</h4><p>入社前は仕事を覚えられるか不安だったそうです。一つずつ教わるうちに落ち着いて取り組めるように。今は、きれいになった事務所で感謝の言葉をもらうと、役に立てたと感じるそうです。</p></div>
-            <div><h4>学校で洗浄を担当する先輩</h4><p>最初に難しかったのは、周りの動きを見ながら作業の順番を覚えること。繰り返すうちに自分の担当が分かってきたそうです。困ったときは、支援員と一緒に職場に伝えたいことを整理しています。</p></div>
+          <p class="fg-small">藤江で働く2人に、仕事に慣れるまでのことを聞きました。</p>
+          <div class="fg-cols">
+            <div><div class="fg-face"><img src="assets/art18-7ec09480.webp" alt="" width="290" height="290" loading="lazy" decoding="async"><h4>本社で清掃を<br>担当する先輩</h4></div><p>入社前は仕事を覚えられるか不安だったそうです。一つずつ教わるうちに落ち着いて取り組めるように。今は、きれいになった事務所で感謝の言葉をもらうと、役に立てたと感じるそうです。</p></div>
+            <div><div class="fg-face"><img src="assets/art6-115830f4.webp" alt="" width="268" height="340" loading="lazy" decoding="async"><h4>学校で洗浄を<br>担当する先輩</h4></div><p>最初に難しかったのは、周りの動きを見ながら作業の順番を覚えること。繰り返すうちに自分の担当が分かってきたそうです。困ったときは、支援員と一緒に職場に伝えたいことを整理しています。</p></div>
           </div>
         </div>
         <div class="fg-unit">
@@ -2314,10 +2405,14 @@ footer{background:#fffdf9}
         </div>
         <div class="fg-unit">
           <h3 id="inclusive-search">ハローワークでの探し方</h3>
-          <p>求人区分は「障害のある方のための求人」を選びます。フリーワードに「藤江」と入力し、検索対象の「事業所名」にチェックを入れて検索してください。</p>
+          <ol class="fg-steps">
+            <li><strong>求人区分を選ぶ</strong><span>「障害のある方のための求人」を選びます。</span></li>
+            <li><strong>会社名を入力する</strong><span>フリーワードに「藤江」と入力します。</span></li>
+            <li><strong>事業所名で検索する</strong><span>検索対象の「事業所名」にチェックを入れて検索します。</span></li>
+          </ol>
           <div class="jd-links"><a href="https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=initDisp&amp;screenId=GECA110010" target="_blank" rel="noopener noreferrer">ハローワークで求人を探す（別タブ）<svg class="rc-ico" aria-hidden="true"><use href="#fj-external"/></svg></a></div>
         </div>
-        <div class="fg-contact"><div><h3>ご本人・支援機関の方へ</h3><p>支援機関の方からも直接お問い合わせいただけます。</p><p class="fg-small">株式会社藤江 人事部　平日 9時〜17時</p></div><a href="tel:0356255811" class="fg-link"><svg class="rc-ico" aria-hidden="true"><use href="#fj-phone"/></svg>03-5625-5811</a></div>
+        <div class="fg-contact"><img src="assets/art15-f177b5c1.webp" width="340" height="227" alt="" loading="lazy" decoding="async"><div><h3>人事部へのご相談</h3><p>ご本人も支援機関の方もお問い合わせいただけます。</p><p class="fg-small">株式会社藤江 人事部<br>平日 9時〜17時</p></div><a href="tel:0356255811"><svg class="rc-ico" aria-hidden="true"><use href="#fj-phone"/></svg>03-5625-5811</a></div>
       </div>
     </details>
   </section>
@@ -3816,8 +3911,16 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
    ['team53.jpg','給食室を支える仲間たち。'],
    ...nurseryPhotos
  ];
- const practice=[...document.querySelectorAll('.jd-shot')];
- const trainingPhotos=practice.map(btn=>[btn.querySelector('img').getAttribute('src'),btn.querySelector('span').textContent,btn.querySelector('img').alt]);
+ const practice=[...document.querySelectorAll('.jd-shot')].filter(btn=>!btn.closest('[data-album]'));
+ const shotDetails=btn=>[btn.querySelector('img').getAttribute('src'),btn.querySelector('span').textContent,btn.querySelector('img').alt];
+ const trainingPhotos=practice.map(shotDetails);
+ const albumTitles=new Map([[trainingPhotos,'研修と職場のアルバム']]);
+ document.querySelectorAll('#guide .fg[data-album]').forEach(group=>{
+   const buttons=[...group.querySelectorAll('.jd-shot')];
+   const list=buttons.map(shotDetails);
+   albumTitles.set(list,group.dataset.album);
+   buttons.forEach((btn,i)=>btn.addEventListener('click',()=>openPhotos(list,i)));
+ });
  const workplaceTitle=get('rcAlbumTitle').textContent;
  let frames=photos,frame=0,touch;
  function show(n){
@@ -3825,14 +3928,14 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
    const [src,caption,alt]=frames[frame];
    album.classList.toggle('work-landscape',src.startsWith('nursery/'));
    album.classList.toggle('work-small',src==='nursery/01.webp');
-   photo.src=frames===trainingPhotos?src:'newgrad/assets/'+src;photo.alt=alt||caption;
+   photo.src=albumTitles.has(frames)?src:'newgrad/assets/'+src;photo.alt=alt||caption;
    get('rcCount').textContent=(frame+1)+' / '+frames.length;
    get('rcCaption').textContent=caption;
  }
  function openPhotos(list,index){
    frames=list;touch=null;
-   album.classList.toggle('jd-view',frames===trainingPhotos);
-   get('rcAlbumTitle').textContent=frames===trainingPhotos?'研修と職場のアルバム':frames===nurseryPhotos?'保育園の給食と食育':workplaceTitle;
+   album.classList.toggle('jd-view',albumTitles.has(frames));
+   get('rcAlbumTitle').textContent=albumTitles.get(frames)||(frames===nurseryPhotos?'保育園の給食と食育':workplaceTitle);
    show(index);album.showModal();document.body.classList.add('rc-lock');
  }
  practice.forEach((btn,i)=>btn.addEventListener('click',()=>openPhotos(trainingPhotos,i)));
