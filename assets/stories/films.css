@@ -1,0 +1,76 @@
+/* 藤江の採用サイトで共通の動画リンク */
+.fv-shelf,.fv-row,.fv-wide{--fv-ink:#193f51;--fv-tint:var(--tone,#a94a1a);--fv-line:#8f674736;min-width:0}
+#fj28 .fv-shelf,#fj28 .fv-row{--fv-ink:#073952;--fv-tint:#126288;--fv-line:#27618133}
+.fv-shelf{margin:clamp(22px,4vw,46px) auto;padding-block:clamp(19px,3vw,30px);border-block:1px solid var(--fv-line)}
+.fv-shelf>.fv-caption,#fj28 .fv-shelf>.fv-caption{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;color:var(--fv-ink);font-size:clamp(17px,2vw,21px);line-height:1.55;margin:0 0 16px;padding:0;text-align:left;letter-spacing:.035em;font-weight:800}
+.fv-caption>span{font:700 12px/1.4 Arial,sans-serif;letter-spacing:.08em;color:var(--fv-tint);margin-left:auto}
+.fv-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.6vw,32px)}
+.fv-row.fv-single{grid-template-columns:1fr}
+.fv-row a.fv-clip,#fj28 .fv-row a.fv-clip{display:grid;align-items:center;grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:clamp(11px,1.6vw,19px);text-align:left;min-width:0;color:var(--fv-ink);text-decoration:none;margin:0;padding:0;border:0;background:transparent;box-shadow:none;font-weight:700;letter-spacing:.025em;line-height:1.55}
+.fv-clip .fv-frame{display:block;position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:linear-gradient(125deg,#694431,#b4713e)}
+.fv-clip .fv-frame img,#fj28 .fv-clip .fv-frame img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;margin:0;border:0;border-radius:0}
+.fv-clip .fv-frame:after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(transparent,rgba(18,12,8,.56));pointer-events:none}
+.fv-clip .fv-play{position:absolute;display:grid;place-items:center;background:#132934d9;bottom:7%;left:5%;width:21%;max-width:46px;aspect-ratio:1;border-radius:50%;border:1.5px solid white;z-index:1}
+.fv-play:before{content:"";width:34%;height:40%;margin-left:7%;background:white;clip-path:polygon(0 0,100% 50%,0 100%)}
+.fv-clip .fv-time{position:absolute;right:4%;bottom:7%;color:white;background:#161311df;border-radius:4px;font:600 12px/1.45 Arial,sans-serif;letter-spacing:.035em;padding:1px 5px;z-index:1}
+.fv-clip .fv-text{display:block;font-size:clamp(15px,1.32vw,18px);text-wrap:pretty;line-break:strict;overflow-wrap:anywhere}
+.fv-clip .fv-label,#fj28 .fv-clip .fv-label{display:block;font-weight:700;font-size:12px;line-height:1.5;color:var(--fv-tint);margin:0 0 5px;letter-spacing:.04em}
+.fv-clip .fv-label:after{content:" ↗";font-family:sans-serif}
+.fv-row .fv-clip:is(:hover,:focus-visible) .fv-play{background:#c9470a}
+.fv-row .fv-clip:is(:hover,:focus-visible) .fv-text,.fv-more:hover{text-decoration:underline;text-underline-offset:4px}
+.fv-row .fv-clip:focus-visible,.fv-more:focus-visible{outline:3px solid #156587;outline-offset:5px;border-radius:8px}
+.fv-wide .fv-row a.fv-clip,#fj28 .fv-wide .fv-row a.fv-clip{grid-template-columns:1fr;align-content:start;gap:12px}
+.fv-wide .fv-frame{border-radius:16px}
+.fv-wide .fv-clip .fv-text{font-size:clamp(16px,1.55vw,21px)}
+a.fv-more,#fj28 a.fv-more{font-size:15px;line-height:1.55;color:var(--tone,#115372);display:inline-flex;align-items:center;gap:.65em;min-height:44px;font-weight:750;text-underline-offset:4px;letter-spacing:.02em}
+a.fv-more:after{content:"→";flex:none;font-family:sans-serif}
+.fv-shelf>a.fv-more,#fj28 .fv-shelf>a.fv-more{margin-top:14px}
+#jobCompare .fv-row{border-block:1px solid var(--fv-line);padding:15px 0;gap:15px;margin:8px 0 12px;grid-template-columns:1fr}
+#jobCompare .fv-clip{grid-template-columns:minmax(90px,36%) 1fr}
+#jobCompare .fv-text{font-size:clamp(14px,1.12vw,16px)}
+#moreContents .fv-row{margin:14px 0 0}
+#moreContents .fv-row .fv-clip{grid-template-columns:1fr;gap:7px}
+#moreContents .fv-text,#moreContents a.fv-more{font-size:14px}
+#seniorVoices .jd-story{display:flex;flex-direction:column}
+#seniorVoices .jd-story a.fv-more{margin-top:auto;padding-top:10px}
+#seniorVoices .jd-story h4{margin-block:12px 5px}
+#seniorVoices .jd-story>p{margin-bottom:4px}
+#seniorVoices .fv-center{display:flex;justify-content:center;margin:20px auto 34px}
+#guide .fg .fg-gallery figure.fg-film{display:block}
+.fg-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#1e2525;object-fit:contain;border-radius:14px}
+.fg-film .fv-silent{display:block;font-size:13px;color:#57534e;margin-top:4px}
+#guide .fg #inclusive-work .fg-gallery .jd-shot{aspect-ratio:16/9}
+.fv-feature{max-width:840px;margin:20px auto 60px}
+@media(max-width:850px){
+ .fv-row{grid-template-columns:1fr;gap:18px}
+ .fv-wide .fv-row a.fv-clip,#fj28 .fv-wide .fv-row a.fv-clip{grid-template-columns:minmax(0,42%) 1fr;align-content:center;gap:14px}
+ .fv-wide .fv-clip .fv-text{font-size:16px}
+ .fv-wide .fv-frame{border-radius:12px}
+}
+@media(max-width:750px){
+ #guide .fg #inclusive-work .fg-gallery .jd-shot{aspect-ratio:4/3}
+ .fg-film video{border-radius:12px}
+}
+@media(max-width:520px){
+ .fv-clip .fv-time{font-size:11px}
+ .fv-clip .fv-label,#fj28 .fv-clip .fv-label{letter-spacing:0;font-size:12px;margin-bottom:2px}
+ .fv-caption>span{font-size:11px}
+ .fv-wide .fv-row .fv-clip .fv-text{font-size:15px}
+ .fv-clip .fv-frame{border-radius:9px}
+ .fv-row .fv-clip .fv-text{letter-spacing:0}
+}
+@media(max-width:360px){
+ .fv-shelf>.fv-caption>span{display:none}
+ .fv-row .fv-clip .fv-text,.fv-wide .fv-row .fv-clip .fv-text{font-size:14px}
+}
+@media print{.fv-shelf,.fv-row,.fv-center{display:none!important}}
+
+#training-part{row-gap:12px}
+#training-part .fv-shelf{grid-column:1/-1;margin:18px 0 0;width:100%;border-bottom:none;padding-bottom:0}
+#training-movies .fv-practice,#fj28 #training-movies .fv-practice{margin-top:clamp(22px,3vw,36px);padding-top:22px;border-top:1px solid var(--fv-line);font-size:clamp(16px,1.5vw,19px)}
+#training-movies{scroll-margin-top:90px}
+#fj28 #training-movies,#fj28 #graduate-movies{scroll-margin-top:155px}
+#training-movies>.fv-row .fv-text{font-size:clamp(14px,1.23vw,17px)}
+#training-movies>.fv-row .fv-frame{border-radius:9px}
+@media(min-width:851px){#training-movies>.fv-row a.fv-clip{grid-template-columns:minmax(0,36%) minmax(0,1fr)}}
+@media(max-width:360px){#training-movies>.fv-row .fv-text{font-size:14px}}
