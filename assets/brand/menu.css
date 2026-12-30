@@ -1,0 +1,68 @@
+/* Official Fujinoe global navigation. Keep these styles local to the masthead. */
+.fn-head,header.fn-head#top,#fj28 header.fn-head#fj-head{
+ --fh:76px;--fl:174px;position:sticky;top:0;z-index:2000;background:#fff;
+ width:100%;max-width:100%;height:var(--fh);padding:0;margin:0;border:0;
+ box-shadow:0 1px 0 #0001;color:#000;
+ font:700 15px/1.45 "Noto Sans JP","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;
+ letter-spacing:0;text-align:left
+}
+.fn-head *{box-sizing:border-box}
+.fn-head [hidden]{display:none!important}
+.fn-head .fn-container{height:100%;width:min(1100px,96%);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0}
+.fn-head :is(a,button),#fj28 .fn-head :is(a,button){display:flex;align-items:center;gap:9px;padding:0;margin:0;color:inherit;border:none;background:transparent;box-shadow:none;font:inherit;text-decoration:none;text-shadow:none;letter-spacing:0;border-radius:0;min-width:0;min-height:0;cursor:pointer;appearance:none;transform:none;text-align:left}
+.fn-head .fn-logo,#fj28 .fn-head .fn-logo{display:block;flex:none;width:var(--fl);line-height:0}
+.fn-head .fn-logo img,#fj28 .fn-head .fn-logo img{display:block;width:100%;height:auto;max-width:100%;border:0;border-radius:0;object-fit:contain}
+.fn-head .fn-nav{display:flex;position:relative;align-items:center;gap:6px;margin:0 36px 0 0;padding:0;min-width:0;width:auto;font:inherit}
+.fn-head .fn-item{position:relative;flex:none;display:block}
+.fn-head .fn-warm{color:#cd4a00}
+.fn-head .fn-blue{color:#064c96}
+.fn-head .fn-item>:is(a,button),#fj28 .fn-head .fn-item>:is(a,button){min-height:44px;padding:0 5px;white-space:nowrap;gap:11px}
+.fn-head .fn-trigger:after{content:"";width:7px;height:7px;transform:translateY(-2px) rotate(45deg);border:solid #111;border-width:0 1.7px 1.7px 0;margin-right:4px}
+.fn-head .fn-trigger[aria-expanded=true]:after{transform:translateY(2px) rotate(225deg)}
+.fn-head .fn-trigger[aria-expanded=true]:before{content:"";position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);border:9px solid transparent;border-bottom:13px solid #111}
+.fn-head .fn-sub{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);border-radius:13px;box-shadow:0 6px 24px #132a431c;background:white;color:#111;min-width:222px;width:max-content;padding:14px 12px}
+.fn-head .fn-item:nth-last-child(2) .fn-sub{left:auto;right:0;transform:none}
+.fn-head .fn-sub a,#fj28 .fn-head .fn-sub a{position:relative;display:flex;align-items:center;min-height:35px;font-weight:400;font-size:14px;padding:5px 8px;gap:12px;border-radius:6px;white-space:nowrap}
+.fn-head .fn-sub a span:before{content:"";display:inline-block;width:.42em;height:.42em;border-right:1.5px solid;border-top:1.5px solid;transform:translateY(-.1em) rotate(45deg);margin-right:5px}
+.fn-head a[target="_blank"] span:after{content:"↗";font:normal 13px Arial;margin-left:5px}
+.fn-head .fn-sub svg{height:16px;width:16px;display:block;flex-shrink:0}
+.fn-head .fn-toggle,#fj28 .fn-head .fn-toggle{display:none}
+.fn-head :is(a,button):focus-visible{outline:3px solid #1479aa;outline-offset:-3px}
+@media(hover:hover){.fn-head .fn-item>a:hover,.fn-head .fn-trigger:hover{opacity:.75}.fn-head .fn-sub a:hover,#fj28 .fn-head .fn-sub a:hover{background:#fff4e8;color:#a03e00}}
+@media(min-width:992px) and (max-width:1199px){
+ .fn-head,header.fn-head#top,#fj28 header.fn-head#fj-head{--fl:144px;--fh:68px;font-size:14px}
+ .fn-head .fn-nav{gap:3px;margin-right:0}
+}
+@media(max-width:991px){
+ .fn-head,header.fn-head#top,#fj28 header.fn-head#fj-head{--fl:150px;--fh:60px}
+ .fn-head .fn-container{width:100%;padding:0 12px 0 14px}
+ .fn-head .fn-toggle,#fj28 .fn-head .fn-toggle{width:44px;height:44px;display:grid;place-items:center}
+ .fn-head .fn-toggle span,.fn-head .fn-toggle span:before,.fn-head .fn-toggle span:after{width:25px;height:3px;background:#333;display:block;border-radius:8px}
+ .fn-head .fn-toggle span{position:relative}
+ .fn-head .fn-toggle span:before,.fn-head .fn-toggle span:after{content:"";position:absolute;top:-8px;left:0}
+ .fn-head .fn-toggle span:after{top:8px}
+ .fn-head .fn-toggle[aria-expanded=true] span{background:transparent}
+ .fn-head .fn-toggle[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+ .fn-head .fn-toggle[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+ .fn-head .fn-nav{display:none;position:absolute;top:100%;right:0;width:min(100%,480px);max-height:calc(100vh - var(--fh));max-height:calc(100dvh - var(--fh));overflow:auto;overscroll-behavior:contain;background:#fff;margin:0;padding:4px 18px calc(16px + env(safe-area-inset-bottom));box-shadow:0 12px 20px #1c24321c;border-top:1px solid #eee}
+ .fn-head .fn-toggle[aria-expanded=true]+.fn-nav{display:block}
+ .fn-head .fn-item{border-bottom:1px solid #e9e9e9}
+ .fn-head .fn-item>:is(a,button),#fj28 .fn-head .fn-item>:is(a,button){width:100%;min-height:48px;justify-content:space-between;padding-inline:8px}
+ .fn-head .fn-trigger[aria-expanded=true]:before{display:none}
+ .fn-head .fn-sub{position:static;transform:none;box-shadow:none;background:#f7f8fa;width:100%;min-width:0;margin:0 0 8px;padding:6px}
+ .fn-head .fn-sub a,#fj28 .fn-head .fn-sub a{min-height:44px;white-space:normal}
+}
+#fj28 .fn-study{display:flex;align-items:center;justify-content:center;gap:22px;margin:auto;max-width:1100px;border-bottom:1px solid #f3e1d4}
+#fj28 .fn-study #fj-topics{display:flex;position:static;flex:auto;width:100%;height:52px;min-height:0;align-items:stretch;max-width:680px;padding:0;margin:0}
+#fj28 .fn-study #fj-topics button{flex:1;min-width:0;flex-direction:row;gap:5px;font-size:14px}
+#fj28 .fn-study #fj-topics .ico{width:18px;height:18px}
+#fj28 .fn-study .entry-pair{display:flex;gap:8px}
+#fj28 .fn-study .entry{font-size:13px;min-height:34px;padding:6px 14px;background:#b44806;color:white}
+@media(max-width:850px){
+ #fj28 .fn-study{display:block}
+ #fj28 .fn-study #fj-topics{max-width:100%;height:54px}
+ #fj28 .fn-study #fj-topics button{flex-direction:column;font-size:clamp(11px,3vw,14px);gap:2px;padding-inline:1px}
+ #fj28 .fn-study .entry-pair,#fj28 .fn-study .entry{display:none}
+}
+@media print{.fn-head,#fj28 .fn-study{display:none!important}}
+@media(min-width:992px){.fn-head .fn-sub{max-height:calc(100vh - var(--fh) - 8px);max-height:calc(100dvh - var(--fh) - 8px);overflow:auto;overscroll-behavior:contain}}

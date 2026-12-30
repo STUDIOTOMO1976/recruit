@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="17.5"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="17.6"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -1878,6 +1878,8 @@ footer{background:#fffdf9}
 }
 </style>
 <link rel="stylesheet" href="assets/stories/films.css?v=20261230-2">
+<link href="assets/brand/menu.css?v=20261231a" rel="stylesheet">
+<script defer src="assets/brand/menu.js?v=20261231a"></script>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -1908,37 +1910,68 @@ footer{background:#fffdf9}
 <symbol id="fj-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
 <symbol id="fj-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8m-8 4h.1m4 0h.1m4 0h.1m-8 4h.1m4 0h.1m4 0v3.5M8 18.5h.1m4 0h.1"/></symbol>
 </svg>
-<nav class="fj-sites noPrint" aria-label="採用区分"><a class="fj-home-tab" href="https://www.fujinoe.com/" aria-label="藤江のホームページへ戻る" title="藤江のホームページへ戻る"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"/></svg><b>ホーム</b></a><a href="#threeTap" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></svg><strong>採用検索</strong><span>中途・パート</span></a><a href="newgrad/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5q6 5 12 0v-5m4-2v7"/></svg><strong>新卒採用</strong><span>募集要項・説明会</span></a></nav>
-<header id="top" class="noPrint">
-  <div class="rc-bar">
-    <a class="rc-brand" href="#top" aria-label="株式会社藤江 採用トップ">
-      <img src="newgrad/assets/suit.webp" width="290" height="290" alt="">
-      <span>株式会社藤江<small>FUJINOE <b>RECRUIT</b></small></span>
-    </a>
-    <nav class="rc-nav" aria-label="主な採用情報">
-      <a href="#workHeading"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>仕事を知る</a>
-      <a href="#diagnosis"><svg class="rc-ico" aria-hidden="true"><use href="#fj-quiz"/></svg>適職診断</a>
-      <a href="#resume"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pen"/></svg>履歴書作成</a>
-      <a href="#askStaff"><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>よくある質問</a>
-      <a href="#salaryCalc"><svg class="rc-ico" aria-hidden="true"><use href="#fj-calc"/></svg>年収試算</a>
-    </nav>
-    <div class="rc-actions">
-      <a class="rc-search rc-pill" href="#threeTap"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>求人を探す</a>
-      <button type="button" id="rcMenuButton" aria-label="メニューを開く" aria-expanded="false" aria-controls="rcMenu"><svg class="rc-ico" aria-hidden="true"><use href="#fj-menu"/></svg></button>
-    </div>
-    <nav id="rcMenu" aria-label="採用メニュー" hidden>
-      <a href="#threeTap">求人を探す</a><a href="#careerTerms">中途正社員の給与・休日</a><a href="#jobCompare">学校と保育園の違い</a>
-      <a href="#workHeading">藤江の6つの仕事</a><a href="#seniorVoices">先輩の声</a>
-      <a href="#diagnosis">適職診断</a><a href="#salaryCalc">年収シミュレーター</a>
-      <a href="#resume">履歴書を作る</a><a href="#applyFlow">応募の流れ</a>
-      <a href="#askStaff">よくある質問</a><a href="#firstMonth">入社後の流れ</a>
-      <a href="#guide">就職ガイド</a><a href="interviews/">先輩インタビュー</a>
-      <a href="#training">研修・スキルアップ</a><a href="#benefits">福利厚生</a>
-      <a href="newgrad/">2028年卒の説明会</a><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募 <span aria-hidden="true">↗</span></a><a href="newgrad/#highschool">高校生採用</a>
-      <a href="#inclusive">障がい者採用</a><a href="tel:0356255811">電話で相談する</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="fn-head noPrint">
+<div class="fn-container">
+<a class="fn-logo" href="https://www.fujinoe.com/"><img src="assets/brand/fujinoe-20261229.webp" width="1208" height="390" alt="株式会社藤江 ホーム"></a>
+<button class="fn-toggle" type="button" aria-controls="fn-global" aria-expanded="false" aria-label="メニューを開く"><span></span></button>
+<nav class="fn-nav" id="fn-global" aria-label="グローバルナビゲーション">
+<div class="fn-item"><a href="https://www.fujinoe.com/">HOME</a></div>
+<div class="fn-item"><a href="https://www.fujinoe.com/company.html">会社案内</a></div>
+<div class="fn-item"><button class="fn-trigger" type="button" aria-expanded="false" aria-controls="fn-panel-2">お仕事内容</button><div class="fn-sub" id="fn-panel-2" hidden>
+<a href="https://www.fujinoe.com/works.html"><span>お仕事内容 TOP</span></a>
+<a href="https://www.fujinoe.com/strength.html"><span>ふじのえの想い</span></a>
+<a href="https://www.fujinoe.com/works/syokuiku.html"><span>食育活動</span></a>
+<a href="https://www.fujinoe.com/works/sdgs.html"><span>SDGs＆CSR</span></a>
+<a href="https://www.fujinoe.com/works/iso.html"><span>品質管理</span></a>
+<a href="https://www.fujinoe.com/works/eiseikanri.html"><span>衛生管理</span></a>
+<a href="https://www.fujinoe.com/works/kennkoukei.html"><span>健康経営</span></a>
+<a href="https://www.fujinoe.com/works/mental.html"><span>メンタルヘルス</span></a>
+</div></div>
+<div class="fn-item"><button class="fn-trigger" type="button" aria-expanded="false" aria-controls="fn-panel-3">ふじのえランド</button><div class="fn-sub" id="fn-panel-3" hidden>
+<a href="https://studiotomo1976.github.io/fujinoeland/" target="_blank" rel="noopener noreferrer"><span>ふじのえランド TOP</span></a>
+<a href="https://studiotomo1976.github.io/school-lunch-cook/" target="_blank" rel="noopener noreferrer"><span>SCHOOL LUNCH COOK</span></a>
+<a href="https://studiotomo1976.github.io/FAD/" target="_blank" rel="noopener noreferrer"><span>FU-PYON ADVENTURE</span></a>
+<a href="https://studiotomo1976.github.io/FMA/" target="_blank" rel="noopener noreferrer"><span>FU-PYON MATCH</span></a>
+<a href="https://studiotomo1976.github.io/FKH/" target="_blank" rel="noopener noreferrer"><span>給食室のひみつ</span></a>
+<a href="https://studiotomo1976.github.io/FM/" target="_blank" rel="noopener noreferrer"><span>給食ミュージアム</span></a>
+<a href="https://studiotomo1976.github.io/FQ/" target="_blank" rel="noopener noreferrer"><span>給食クイズ</span></a>
+<a href="https://studiotomo1976.github.io/fujinoeland/" target="_blank" rel="noopener noreferrer"><span>ふじのえガチャ</span></a>
+<a href="https://ncode.syosetu.com/n4266lj/" target="_blank" rel="noopener noreferrer"><span>学校給食未来録</span></a>
+<a href="https://studiotomo1976.github.io/fujinoeland/#characters" target="_blank" rel="noopener noreferrer"><span>キャラクター紹介</span></a>
+<a href="https://studiotomo1976.github.io/fujinoeland/recipes.html" target="_blank" rel="noopener noreferrer"><span>給食レシピ</span></a>
+<a href="https://studiotomo1976.github.io/fujinoeland/shokuiku.html" target="_blank" rel="noopener noreferrer"><span>食育教材</span></a>
+</div></div>
+<div class="fn-item"><button class="fn-trigger" type="button" aria-expanded="false" aria-controls="fn-panel-4">SNS</button><div class="fn-sub" id="fn-panel-4" hidden>
+<a href="https://www.instagram.com/fujinoe1976/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.8" r=".65"/></svg><span>Instagram</span></a>
+<a href="https://www.youtube.com/channel/UCtdTrKtPgWd4hHwuv9qFtww/videos" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="m10 9 5 3-5 3z" fill="white" stroke="white"/></svg><span>YouTube</span></a>
+<a href="https://www.tiktok.com/@fujinoe_official" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path stroke-width="3.3" d="M14 3v13a4.5 4.5 0 1 1-5-4.5M14 3q.7 5.2 6 6"/></svg><span>TikTok</span></a>
+<a href="https://studiotomo1976.github.io/fujinoeland/families.html" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span>LINEスタンプ</span></a>
+</div></div>
+<div class="fn-item fn-warm"><a href="#threeTap">求人検索</a></div>
+<div class="fn-item fn-warm"><button class="fn-trigger" type="button" aria-expanded="false" aria-controls="fn-panel-6">中途・パート</button><div class="fn-sub" id="fn-panel-6" hidden>
+<a href="#top"><span>中途・パート採用 TOP</span></a>
+<a href="#guide"><span>就職ガイド</span></a>
+<a href="#interviews"><span>先輩インタビュー</span></a>
+<a href="#training"><span>研修制度</span></a>
+<a href="#benefits"><span>福利厚生</span></a>
+<a href="#inclusive"><span>障がい者採用</span></a>
+<a href="#applyFlow"><span>応募の流れ</span></a>
+<a href="https://job-gear.net/fujinoe/" target="_blank" rel="noopener noreferrer"><span>求人一覧</span></a>
+</div></div>
+<div class="fn-item fn-blue"><button class="fn-trigger" type="button" aria-expanded="false" aria-controls="fn-panel-7">新卒採用</button><div class="fn-sub" id="fn-panel-7" hidden>
+<a href="newgrad/"><span>2028年卒 新卒採用 TOP</span></a>
+<a href="newgrad/#jobs"><span>募集要項</span></a>
+<a href="newgrad/#event"><span>説明会・座談会</span></a>
+<a href="newgrad/#highschool"><span>高校生採用</span></a>
+<a href="newgrad/#research"><span>企業研究</span></a>
+<a href="newgrad/#training"><span>研修・キャリア</span></a>
+<a href="https://job.mynavi.jp/28/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer"><span>マイナビ2028</span></a>
+<a href="https://job.rikunabi.com/company_jobs/440097289/" target="_blank" rel="noopener noreferrer"><span>リクナビ</span></a>
+</div></div>
+<div class="fn-item"><a href="https://www.fujinoe.com/media/">ブログ</a></div>
+</nav>
+</div></header>
+
 <main id="recruit-main">
   <section class="rc-hero noPrint" aria-labelledby="rcTitle">
     <div class="rc-picture">
@@ -3890,19 +3923,6 @@ document.querySelectorAll('.bottomDock a, .bottomDock button').forEach(a=>a.addE
  const get=id=>document.getElementById(id);
  const markScroll=()=>document.body.classList.toggle('rc-past',window.scrollY>56);
  markScroll();window.addEventListener('scroll',markScroll,{passive:true});
- const menu=get('rcMenu'),menuButton=get('rcMenuButton');
- const setMenu=open=>{
-   menu.hidden=!open;
-   menuButton.setAttribute('aria-expanded',String(open));
-   menuButton.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');
-   menuButton.querySelector('use').setAttribute('href',open?'#fj-close':'#fj-menu');
- };
- menuButton.addEventListener('click',()=>setMenu(menu.hidden));
- document.addEventListener('click',e=>{if(!menu.hidden&&!menuButton.contains(e.target))setMenu(false)});
- document.addEventListener('focusin',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!menuButton.contains(e.target))setMenu(false)});
- document.addEventListener('keydown',e=>{
-   if(e.key==='Escape'&&!menu.hidden){setMenu(false);menuButton.focus()}
- });
  const tabs=[...document.querySelectorAll('.searchTab')];
  tabs.forEach((tab,index)=>{
    tab.id='tab-'+tab.dataset.stab;tab.setAttribute('aria-controls',tab.dataset.stab);
