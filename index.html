@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.2.1"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.2.2"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2298,11 +2298,18 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap .fj-choices .fj-shift[aria-pressed=true],#threeTap .fj-part label:has(input:checked){background:var(--deep);color:#fff;border-color:var(--deep)}
 #threeTap .fj-shift[aria-pressed=true]:before{content:'✓';font-family:Arial,sans-serif}
 #threeTap .fj-choices :is(button,input,select):focus-visible,.fj-current:focus-visible,.fj-path a:focus-visible,.fj-start a:focus-visible{outline:3px solid #dc5908;outline-offset:3px}
-#threeTap .fj-supportline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px;margin:16px auto 0;border-top:1px solid var(--line);padding-top:9px}
+#threeTap .fj-supportline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px auto 0;padding-top:18px;border-top:1px solid var(--line)}
+#threeTap .fj-supportline a{display:grid;grid-template-columns:21px minmax(0,1fr) 17px;align-items:center;gap:8px;min-height:56px;padding:10px 13px;border:1px solid var(--line);border-radius:16px;background:var(--search-surface);box-shadow:0 2px 0 var(--pale);color:var(--navy);font-size:.9375rem;font-weight:700;line-height:1.5;letter-spacing:0;text-align:left;text-decoration:none;line-break:strict;overflow-wrap:anywhere;transition:background-color .16s,border-color .16s,box-shadow .16s}
+#threeTap .fj-supportline a>span>span{display:inline-block;max-width:100%}
+#threeTap .fj-supportline .rc-ico{width:21px;height:21px;color:var(--orange-icon)}
+#threeTap .fj-supportline .rc-ico:last-child{width:17px;height:17px;color:var(--blue);stroke-width:2.2}
+#threeTap .fj-supportline a:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+@media(hover:hover){#threeTap .fj-supportline a:hover{background:var(--cream);border-color:var(--search-border);box-shadow:0 3px 8px #84441012}}
+#threeTap .fj-supportline a:active{background:var(--pale);box-shadow:none}
 @media(max-width:1020px){#threeTap .fj-supportline{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:374px){#threeTap .fj-supportline{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){#threeTap .fj-supportline{grid-template-columns:minmax(0,1fr);gap:10px;padding-top:15px}
+ #threeTap .fj-supportline a{min-height:52px;padding:9px 12px;gap:8px;font-size:.92rem;border-radius:14px}}
 #threeTap .fj-more a,#threeTap .fj-lanes a,#threeTap .fj-start a,#threeTap .fj-learning a,#threeTap .fj-social a{color:#095888;font-weight:750;text-decoration:underline;text-underline-offset:.22em;line-height:1.75;font-size:1rem}
-#threeTap .fj-supportline a{display:grid;place-items:center;min-height:44px;color:var(--deep);font-size:.94rem;font-weight:700;text-decoration:underline;text-underline-offset:.22em;line-height:1.6;padding:6px 0;text-wrap:balance;line-break:strict;overflow-wrap:anywhere}
 #vacancies .fj-order{width:fit-content;max-width:100%;padding:2px 2px 2px 14px;font-size:.94rem;margin:10px 0 8px auto;flex-wrap:wrap}
 #vacancies .fj-order select{min-height:40px}
 #vacancies .v-entry .fj-rail{font-size:1rem;color:var(--deep);font-weight:750}
@@ -2351,8 +2358,6 @@ body.fj-intl-visible{overflow:hidden}
  .fj-start .fj-steps,#threeTap .fj-path :is(.fj-milestones,.fj-lanes){grid-template-columns:1fr;gap:16px}
  #threeTap .fj-start-head{gap:6px}
  #threeTap :is(.fj-start,.fj-path) h3{font-size:1.32rem}
- #threeTap .fj-supportline{gap:0 8px}
- #threeTap .fj-supportline a{font-size:.89rem;letter-spacing:0}
  #threeTap .fj-path h3{word-break:keep-all;overflow-wrap:anywhere}
  #threeTap .fj-milestones h4{max-width:22em}
  #threeTap .fj-choices,#threeTap .fj-part{gap:8px}
@@ -2658,7 +2663,14 @@ body.fj-intl-visible{overflow:hidden}
         <a id="simple27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a>
         <div class="schedule-help"><a id="simpleExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
         <p class="rc-note" id="scheduleNote" aria-live="polite">勤務条件は各求人票でご確認ください。</p>
-        <div class="fj-supportline"><a href="#workSupport"><span>全職種でブランク歓迎<wbr>・初日までの支援</span></a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険の対象</a><a href="#fj-asaichi"><span>「あさイチ」の<wbr>取材記事</span></a><a href="#careerPath"><span>昇格・休日と<wbr>経験別の給与</span></a><a href="#applyFlow">応募から結果連絡まで</a></div>
+        <div class="fj-supportline" role="navigation" aria-label="働き方と応募のご案内">
+          <a href="#workSupport"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg><span><span>全職種でブランク歓迎</span><span>・初日までの支援</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#fj-license"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg><span>調理師資格の取得支援</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#fj-press"><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg><span>社会保険の対象</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#fj-asaichi"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg><span><span>「あさイチ」の</span><span>取材記事</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#careerPath"><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg><span><span>昇格・休日と</span><span>経験別の給与</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#applyFlow"><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg><span>応募から結果連絡まで</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+        </div>
       </div>
       <section id="freshJobs" aria-labelledby="freshHeading">
         <div class="fresh-top">
