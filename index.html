@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="20.3"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.0"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2376,6 +2376,67 @@ body.fj-intl-visible{overflow:hidden}
 }
 #threeTap #fj-press h4,#threeTap #fj-license h4{word-break:normal;overflow-wrap:normal;line-break:strict;text-wrap:balance}
 </style>
+<style id="fj-employment-info">
+#threeTap #fj-press,#threeTap #fj-license{min-width:0}
+#threeTap #insPlan{border:1px solid #b4cfdf;background:#f2f8fb;border-radius:14px;padding:0 14px;margin:14px 0}
+#threeTap #insPlan summary{cursor:pointer;list-style:disclosure-closed inside;display:list-item;color:#075587;background:transparent;font-size:1rem;line-height:1.6;font-weight:750;padding:14px 0;text-align:left}
+#threeTap #insPlan[open] summary{list-style-type:disclosure-open}
+#threeTap #insPlan summary::after,#threeTap #insPlan summary::before{content:none}
+#threeTap #insPlan .insInputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#threeTap #insPlan label{color:#204968;font-weight:700;text-align:left;display:block;line-height:1.5;font-size:.93rem;min-width:0}
+#threeTap #insPlan label:first-child{grid-column:1/-1}
+#threeTap #insPlan select{display:block;appearance:auto;background:white;border:1px solid #8baec3;width:100%;min-width:0;min-height:46px;border-radius:9px;font-size:16px;line-height:1.5;font-weight:500;color:#173d57;margin:4px 0 0;padding:7px}
+#threeTap #insPlan .insRead{padding:12px 14px;margin-bottom:14px;background:white;border-radius:10px;text-align:left}
+#threeTap #insPlan .insNote,#threeTap #insPlan #insStatus,#threeTap #fj-press .insOffice{font-size:.89rem;line-height:1.65;color:#34576c;margin:10px 0}
+#threeTap #fj-press .insOffice{display:block;margin:2px 0 0}
+#threeTap #insPlan .insRead b{color:#85440c;font-weight:750;font-size:.9rem}
+#threeTap #insPlan #insExample{font-size:1rem;line-height:1.75;letter-spacing:0;color:#163f5d;margin:4px 0 10px;user-select:text}
+#threeTap #insCopy{background:#085984;color:#fff;font-size:.94rem;line-height:1.5;border:0;border-radius:30px;font-weight:bold;cursor:pointer;min-height:44px;padding:8px 15px;margin-right:8px}
+#threeTap #insPlan :focus-visible{outline:3px solid #aa4700;outline-offset:3px}
+#selectionTiming,#payExamples{scroll-margin-top:calc(var(--head,90px) + 16px)}
+#applyFlow #selectionTiming{border-radius:15px;background:#edf6fb;padding:clamp(15px,2.4vw,26px);text-align:left;margin:8px 0 20px}
+#applyFlow #selectionTiming h3,#threeTap .payExamples caption{font-size:1.14rem;line-height:1.6;font-weight:750;color:#16466a;text-align:left;margin:0}
+#selectionTiming dl,#selectionTiming dd,#applyFlow #selectionTiming p{margin:0;line-height:1.8;font-size:1rem;color:#203f54}
+#selectionTiming dl{margin:8px 0}
+#selectionTiming dl>div{display:grid;grid-template-columns:minmax(8em,20%) 1fr;padding:10px 0;gap:6px}
+#selectionTiming dl>div+div{border-top:1px solid #ccdfed}
+#selectionTiming dt{color:#005588;font-weight:bold}
+#selectionTiming a{color:#07598a;font-weight:bold;text-decoration:underline;text-underline-offset:3px}
+#threeTap .payExamples{margin:14px 0 16px;border:1px solid #c5dbe9;border-radius:14px;overflow:hidden;text-align:left}
+#threeTap .payExamples table{display:table;width:100%;table-layout:fixed;margin:0;border-collapse:collapse;line-height:1.65;font-size:1rem;color:#153f60}
+#threeTap .payExamples caption{background:#075788;color:white;font-size:1.06rem;padding:10px 16px}
+#threeTap .payExamples caption span{margin-left:10px;white-space:nowrap;font-size:.86rem}
+#threeTap .payExamples :is(th,td){text-align:left;vertical-align:middle;border:0;padding:11px 16px;font-weight:bold}
+#threeTap .payExamples thead th{background:#edf6fb;color:#224c67;font-size:.91rem}
+#threeTap .payExamples tr>*:last-child{width:39%;text-align:right}
+#threeTap .payExamples tbody tr{border-bottom:1px solid #d9e5ed}
+#threeTap .payExamples tbody th span{display:block;color:#385265;font-weight:500;font-size:.9rem}
+#threeTap .payExamples tbody td{font-size:1.15rem;word-break:keep-all;line-break:strict;color:#93400e;font-variant-numeric:tabular-nums}
+#threeTap #payExamples p{font-size:.91rem;line-height:1.75;margin:0;padding:12px 16px}
+@media(max-width:570px){
+ #applyFlow #selectionTiming dl>div{grid-template-columns:1fr;gap:2px}
+ #threeTap .payExamples :is(th,td,caption),#threeTap #payExamples p{padding:9px 10px}
+ #threeTap .payExamples tbody td{font-size:1rem;letter-spacing:0}
+ #threeTap .payExamples tr>*:last-child{width:43%}
+}
+@media(max-width:500px),(min-width:761px) and (max-width:960px){
+ #threeTap #insPlan .insInputs{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:366px){
+ #threeTap .payExamples tbody th span{font-size:.875rem;letter-spacing:0}
+}
+#threeTap #fj-press-title{font-size:clamp(1.03rem,1.5vw,1.35rem)}
+#threeTap #fj-press .insPlaces{margin:12px 0 14px;border-block:1px solid #cedfea;color:#203f54;font-size:1rem;line-height:1.7;text-align:left}
+#threeTap #fj-press .insPlaces div{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:13px 0}
+#threeTap #fj-press .insPlaces div+div{border-top:1px dotted #abc5d7}
+#threeTap #fj-press .insPlaces dt{color:#075891;font-weight:750;min-width:4.2em}
+#threeTap #fj-press .insPlaces dd{margin:0}
+#threeTap #fj-press a#insNursery{display:inline-block;padding-top:4px}
+@media(max-width:570px),(min-width:761px) and (max-width:920px){
+ #threeTap #fj-press .insPlaces div{display:block}
+ #threeTap #fj-press .insPlaces dt{margin:0 0 4px}
+}
+</style>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -2488,7 +2549,7 @@ body.fj-intl-visible{overflow:hidden}
   </section>
   <div class="rc-tint noPrint">
     <section id="threeTap" aria-labelledby="threeHeading" class="rc-shell rc-block">
-      <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">募集中の求人を探す</h2><p class="part-bonus" id="partBonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong>。</span><span>期間限定で、まもなく終了します。</span></p></div>
+      <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">募集中の求人を探す</h2><p class="part-bonus" id="partBonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong>。</span><span>期間限定・終了日は未定です。</span></p></div>
       <div class="rc-finder" role="search" aria-label="募集中の求人を探す">
         <div class="job-query">
           <label class="query-heading" for="simpleKeyword"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>フリーワード検索<small aria-hidden="true">スペースで複数指定</small></label>
@@ -2526,13 +2587,13 @@ body.fj-intl-visible{overflow:hidden}
  </details>
         <p class="compare-intro"><span>検索結果で給与を確認し、</span><span>気になる求人を3件まで比較できます。</span></p>
         <p aria-live="polite" id="threeSummary"></p>
-        <p class="local-award" id="simpleAward" hidden>中野区中央1丁目の学校給食パートは、短時間勤務を含め、入社お祝い金は一律1万円です（期間限定・当社規定あり）。</p>
+        <p class="local-award" id="simpleAward" hidden>中野区中央1丁目の学校給食パートでは、短時間勤務を含む対象求人で入社お祝い金が一律1万円です（期間限定・当社規定あり）。終了日は未定です。</p>
         <div class="rc-go"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" id="simpleGo" rel="noopener noreferrer" target="_blank">公式求人サイトで探す</a>
         <button type="button" id="rcReset">条件をクリア</button></div>
         <a id="simple27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a>
         <div class="schedule-help"><a id="simpleExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
         <p class="rc-note" id="scheduleNote" aria-live="polite">勤務条件は各求人票でご確認ください。</p>
-        <div class="fj-supportline"><a href="#workSupport">全職種でブランク歓迎・初日までの支援</a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険の対象</a><a href="#fj-asaichi">「あさイチ」の取材記事</a><a href="#careerPath">昇格・休日と経験別の給与</a></div>
+        <div class="fj-supportline"><a href="#workSupport">全職種でブランク歓迎・初日までの支援</a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険の対象</a><a href="#fj-asaichi">「あさイチ」の取材記事</a><a href="#careerPath">昇格・休日と経験別の給与</a><a href="#applyFlow">応募から結果連絡まで</a></div>
       </div>
       <section id="freshJobs" aria-labelledby="freshHeading">
         <div class="fresh-top">
@@ -2569,16 +2630,31 @@ body.fj-intl-visible{overflow:hidden}
 <div class="fj-stories">
  <section id="fj-press" aria-labelledby="fj-press-title" class="fj-social">
    <p class="fj-intag">パートの社会保険</p>
-   <h4 id="fj-press-title"><span style="display:inline-block">加入できる勤務枠は、</span><wbr><span style="display:inline-block">一部の現場に限られます。</span></h4>
-   <p>健康保険・厚生年金に加入して働きたい方は、ご希望の勤務地や曜日、勤務時間を本社人事部にお伝えください。条件に合う募集を一緒に確認します。</p>
-   <p>契約上の勤務条件などが加入要件に該当する場合は、社会保険に加入します。</p>
-   <a href="tel:0356255811"><span class="fj-nobr">本社人事部に相談する</span> <span class="fj-nobr">03-5625-5811</span></a>
+   <h4 id="fj-press-title"><span class="fj-nobr">社会保険に加入するなら、</span><wbr><span class="fj-nobr">週5日以上が基本です。</span></h4>
+   <dl class="insPlaces">
+    <div><dt>保育園</dt><dd>すべての保育園で、社会保険に加入できる働き方が可能です。<br><a href="#vacancies?employment=part&amp;job=nursery&amp;days=%E9%80%B15%E6%97%A5&amp;q=%E4%BF%9D%E8%82%B2%E5%9C%92" id="insNursery">週5日の保育園パートを探す</a></dd></div>
+    <div><dt>学校給食</dt><dd>学校ごとに異なります。本社人事部にお問い合わせの際は、希望エリアをお伝えください。</dd></div>
+   </dl>
+   <p>週5日は勤務の目安です。契約上の勤務時間などが加入要件に該当する方は、健康保険・厚生年金に加入します。</p>
+   <details id="insPlan" hidden>
+     <summary>希望条件を選んで相談</summary>
+     <div class="insInputs">
+       <label>希望エリア<select id="insPlace"></select></label>
+       <label>勤務日数<select id="insDays"></select></label>
+       <label>勤務時間<select id="insTime"></select></label>
+     </div>
+     <p class="insNote">選んだ条件は送信されません。加入できる勤務枠の有無はお電話でご確認ください。</p>
+     <div class="insRead"><b>お電話での伝え方</b><p id="insExample" aria-live="polite" aria-atomic="true"></p>
+       <button id="insCopy" type="button">相談文をコピー</button><span id="insStatus" role="status"></span>
+     </div>
+   </details>
+   <a href="tel:0356255811"><span class="fj-nobr">本社人事部に相談する</span> <span class="fj-nobr">03-5625-5811</span></a><span class="insOffice">平日 9:00～17:00</span>
  </section>
  <section id="fj-license" class="fj-learning" aria-labelledby="fj-lic-title">
    <p class="fj-intag">調理師資格取得支援制度</p>
    <h4 id="fj-lic-title">給食室で働きながら、<wbr>調理師を目指せます。</h4>
    <div class="fj-record"><div>毎年の合格者<strong>70<span>名以上</span></strong></div><div>合格率<strong>80<span>％超</span></strong></div></div>
-   <p class="fj-source">藤江で調理師試験を受験した方の実績です。</p>
+   <p class="fj-source">藤江で調理師試験を受けた方の実績です。合格率は、全受験者のうち合格した方の割合です。</p>
    <p>申し込みの準備から社内講習、模擬試験の答案の添削まで、先輩社員が伴走します。パートで経験を積み、調理師免許を取得して正社員になった先輩もいます。</p>
    <a href="#benefits-study">資格取得までの流れを見る</a>
  </section>
@@ -2632,7 +2708,7 @@ body.fj-intl-visible{overflow:hidden}
   <p class="fj-eyebrow">経験とキャリア</p>
   <h3 id="careerPathTitle">給食室で、<wbr>次に目指す仕事。</h3>
   <div class="fj-milestones">
-   <div><h4>新卒入社から2年での<br>サブチーフ昇格率</h4><strong>90<span>％</span></strong><p>入社2年時点で在籍する新卒社員全体が対象です。昇格の時期は習熟度や評価によって異なります。</p></div>
+   <div><h4>新卒入社3年目の<br>サブチーフ昇格率</h4><strong>88<span>％</span></strong><p>新卒入社3年目の在籍者25名中22名がサブチーフに昇格した実績例です。昇格率は年度により変動します。</p></div>
    <div><h4>学校給食のチーフ・<br>サブチーフの年間休日</h4><strong>135<span>日</span></strong><p>学校給食の一般社員は年間休日125日。サブチーフに昇格すると、年間休日が10日増えます。</p></div>
   </div>
   <p class="fj-bridge"><strong>中途入社の社員も、パートから正社員に登用された方も、サブチーフやチーフを目指せます。</strong></p>
@@ -2641,7 +2717,17 @@ body.fj-intl-visible{overflow:hidden}
     <div><h4>栄養士の資格を生かす道も</h4><p>調理の経験は、献立を考えるときにも役立ちます。給食室での作業を思い浮かべながら献立を作り、教室で食育に取り組む学校栄養士の道もあります。</p><a href="interviews/#nutrition">栄養士の先輩の声を読む</a></div>
   </div>
   <details class="fj-more"><summary>経験年数・役職と給与の関係</summary>
-   <p>中途採用では経験や能力を考慮します。対象の募集では、社会人経験が1年未満の方に新卒の給与基準を適用します。学校給食のサブチーフ経験者を月給24万円以上で迎える求人もあります。</p>
+   <p>中途採用では、経験や能力を考慮して給与を決定します。学校給食では、社会人経験が1年未満の方に新卒の給与基準を適用する募集があります。</p>
+   <div class="payExamples" id="payExamples">
+    <table><caption>中途採用の月給例<span>諸手当込み</span></caption>
+     <thead><tr><th scope="col">勤務地・経験</th><th scope="col">月給</th></tr></thead>
+     <tbody>
+      <tr><th scope="row">学校給食<span>墨田区八広<br>学校給食未経験</span></th><td>23.8万円～</td></tr>
+      <tr><th scope="row">学校給食<span>墨田区八広<br>サブチーフ経験者</span></th><td>24万円～</td></tr>
+      <tr><th scope="row">保育園給食<span>墨田区緑<br>経験・能力を考慮</span></th><td>24.8万円<wbr>～30万円</td></tr>
+     </tbody></table>
+    <p>2026年12月の求人例です。学校の例は社会人経験1年以上の方が対象です。<br>固定残業代は学校が<span class="fj-nobr">11,000円（6時間分）</span>、保育園が<span class="fj-nobr">8,000円（4時間分）</span>です。残業の有無にかかわらず月給に含まれ、超過分は別途支給します。</p>
+   </div>
    <p>給与の内訳や固定残業代、応募資格は勤務先ごとにご確認ください。下のリンクから、給与欄に該当の記載がある求人を選べます。</p>
    <div class="fj-pathlinks"><a href="#vacancies?employment=full&amp;experience=starter">社会人経験1年未満の給与基準</a><a href="#vacancies?employment=full&amp;experience=leader">サブチーフ経験者の給与</a></div>
   </details>
@@ -2679,7 +2765,7 @@ body.fj-intl-visible{overflow:hidden}
 <div class="officialTab hidden" id="workplaces" role="tabpanel"><div class="officialLinkGrid">
 <a href="#vacancies?job=school">学校給食</a><a href="#vacancies?job=nursery">保育園・幼稚園</a><a href="#vacancies?job=welfare">福祉施設</a><a href="#vacancies?job=area">本社の仕事</a>
 </div></div>
-<p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。パートのお祝い金は対象求人に限り一律1万円です。期間限定で、まもなく終了します。対象・支給条件は各求人票でご確認ください。</p>
+<p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。パートのお祝い金は対象求人に限り一律1万円です。期間限定で、終了日は未定です。支給条件は各求人票でご確認ください。</p>
 </div><div class="searchPanel" id="rcCriteria"><div class="searchIntro"><span class="roundIcon"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg></span><div><strong>希望条件で探す</strong><small>条件は一つから選べます。検索結果から各求人票に進めます。</small></div></div><div class="job-query">
           <label class="query-heading" for="wantedKeyword"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>フリーワード検索<small aria-hidden="true">スペースで複数指定</small></label>
           <input id="wantedKeyword" type="search" maxlength="80" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="例：氷川台駅　パート　14時30分" aria-describedby="wantedKeywordHint">
@@ -3039,7 +3125,7 @@ body.fj-intl-visible{overflow:hidden}
           <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>交通費・休暇・表彰制度</h3>
           <dl class="fg-items">
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>通勤交通費</dt><dd>正社員は全額支給です。パートの支給条件は求人票でご確認ください。</dd></div>
-            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg>保険・健康管理</dt><dd>健康保険、厚生年金、雇用保険、労災保険があります。パートで健康保険・厚生年金の加入要件を満たす勤務枠は一部の現場に限られます。要件に該当する方は加入します。<a href="#fj-press">社会保険の加入について相談したい方へ</a>健康診断も実施しています。</dd></div>
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg>保険・健康管理</dt><dd>健康保険、厚生年金、雇用保険、労災保険があります。社会保険に加入して働くパートは週5日以上の勤務が基本です。保育園は全園で対応し、学校給食は勤務先ごとにご相談を承ります。加入要件を満たす方は加入します。<a href="#fj-press">社会保険の加入について相談したい方へ</a>健康診断も実施しています。</dd></div>
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>休暇・休業</dt><dd>年次有給休暇、産前産後休業、育児休業の制度があります。</dd></div>
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg>仕事に使う備品</dt><dd>社員にはIDカード、オリジナルのネックホルダー、名刺・名刺入れなどを支給。サブチーフ以上の役職者にはスーツ購入費の補助もあります。</dd></div>
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg>表彰・退職金</dt><dd>勤続5年ごとの節目に表彰しています。正社員は勤続3年以上で退職金制度の対象になります。</dd></div>
@@ -3136,22 +3222,30 @@ body.fj-intl-visible{overflow:hidden}
   </section>
 
   <div class="rc-shell rc-block noPrint" id="rcApply">
-    <section aria-labelledby="flowHeading" class="flowSection noPrint" id="applyFlow"> <div class="rc-heading"><p>HOW TO APPLY</p><h2 id="flowHeading">応募から面接まで</h2></div> <div class="flowWrap">
+    <section aria-labelledby="flowHeading" class="flowSection noPrint" id="applyFlow"> <div class="rc-heading"><p>HOW TO APPLY</p><h2 id="flowHeading">応募から<wbr><span class="fj-nobr">選考結果のご連絡まで</span></h2></div> <div class="flowWrap">
 <div class="flowStep"><div class="stepNum">01</div><div class="stepBody"><h3>求人を検索する</h3><p>職種や地域・区を選んで、ご希望に合う募集を探します。募集は終了する場合があります。</p></div></div>
-<div class="flowStep"><div class="stepNum">02</div><div class="stepBody"><h3>エントリーする</h3><p>公式求人サイトで募集条件を確認し、応募手続きを行います。履歴書を作成しただけでは応募完了になりません。</p><a class="textLink" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank">公式求人サイトでエントリーする</a></div></div>
+<div class="flowStep"><div class="stepNum">02</div><div class="stepBody"><h3>エントリーする</h3><p>公式求人サイトで募集条件を確認し、応募手続きを行います。履歴書を作成しただけでは応募完了になりません。応募後、<strong>原則として翌営業日まで</strong>に最初のご連絡をします。</p><a class="textLink" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank">公式求人サイトでエントリーする</a></div></div>
 <div class="flowStep"><div class="stepNum">03</div><div class="stepBody"><h3>履歴書を用意する</h3><p>写真付きの履歴書をご準備ください。手書きでも、パソコン・スマートフォンで作成しても大丈夫です。このページの「かんたん履歴書」もご利用いただけます。</p><a class="textLink" href="#resume" data-resume-link="1">かんたん履歴書を作る</a></div></div>
-<div class="flowStep"><div class="stepNum">04</div><div class="stepBody"><h3>面接を受ける</h3><p>原則翌営業日までに初回連絡を行っています。日時・場所などは応募後の案内をご確認ください。パート採用は全営業所でWEB面接に対応しており、2次選考時には本社面接をお願いする場合があります。</p></div></div>
-</div><p class="small flowAfter">面接後、選考結果をご案内します。採用が決まった場合は入社準備へ進みます。</p><div class="contactCard"><div><strong>応募についてのご相談</strong><p>株式会社藤江 人事部　平日9:00～17:00</p></div><a class="btn btnPrimary" href="tel:0356255811"><svg class="rc-ico" aria-hidden="true"><use href="#fj-phone"/></svg> 03-5625-5811</a></div><div class="flowNotice"><strong>新卒の方へ</strong><p>説明会・面接などの流れは、募集コースによって異なります。</p><nav class="grad-year-links" aria-label="卒業年別のご案内"><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a><a href="newgrad/">2028年卒の募集要項・説明会</a></nav></div> <div class="prepBox"><div class="prepTitle"><img alt="ぴよっちゅ" data-art="art2" decoding="async" height="333" loading="lazy" width="340"><div><h3>面接前チェックリスト</h3><p>面接の前に確認しよう。</p></div></div><label><input type="checkbox">応募する職種・勤務地・時間を確認した</label><label><input type="checkbox">履歴書（顔写真付き）を準備した</label><label><input type="checkbox">面接日時・会場・持ち物を確認した</label><label><input type="checkbox">希望条件・聞いてみたいことを整理した</label></div> <details class="flowDetails"><summary>面接についてよくある質問</summary><div class="faqInner"><h3>面接はどこで行いますか？</h3><p>藤江公式の就職ガイドでは、本社および現地での面接について相談できると案内しています。実際の場所は応募後の案内でご確認ください。</p><h3>履歴書は手書きでも大丈夫ですか？</h3><p>はい。手書きでも、パソコン・スマートフォンで作成したものでも大丈夫です。写真付きの履歴書をご準備ください。このページの「かんたん履歴書」もご利用いただけます。</p><h3>どんなことを聞かれますか？</h3><p>志望理由、希望する働き方、仕事や人間関係についての考え方などが例として案内されています。</p><a class="textLink" href="#guide">公式就職ガイドを見る</a></div></details> </section>
+<div class="flowStep"><div class="stepNum">04</div><div class="stepBody"><h3>面接を受ける</h3><p>日時・場所などは応募後の案内をご確認ください。パート採用は全営業所でWEB面接に対応しており、二次面接は本社でお願いする場合があります。</p></div></div>
+</div><div id="selectionTiming">
+  <h3>いつ結果がわかりますか？</h3>
+  <dl><div><dt>パート</dt><dd><strong>面接当日</strong>に合否をご連絡します。</dd></div>
+  <div><dt>中途正社員</dt><dd>原則として、取締役人事部長が自ら面接します。<strong>面接当日</strong>に合否をお伝えすることもあります。二次面接がある場合は、<strong>二次面接当日</strong>に合否をご連絡します。</dd></div>
+  <div><dt>新卒</dt><dd><strong>最終面接から1週間以内</strong>に選考結果をご連絡します。</dd></div></dl>
+  <p>採用が決まったら、<a href="#workSupport">初出勤までの準備</a>に進みます。</p>
+</div><div class="contactCard"><div><strong>応募についてのご相談</strong><p>株式会社藤江 人事部　平日9:00～17:00</p></div><a class="btn btnPrimary" href="tel:0356255811"><svg class="rc-ico" aria-hidden="true"><use href="#fj-phone"/></svg> 03-5625-5811</a></div><div class="flowNotice"><strong>新卒の方へ</strong><p>説明会・面接などの流れは、募集コースによって異なります。</p><nav class="grad-year-links" aria-label="卒業年別のご案内"><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a><a href="newgrad/">2028年卒の募集要項・説明会</a></nav></div> <div class="prepBox"><div class="prepTitle"><img alt="ぴよっちゅ" data-art="art2" decoding="async" height="333" loading="lazy" width="340"><div><h3>面接前チェックリスト</h3><p>面接の前に確認しよう。</p></div></div><label><input type="checkbox">応募する職種・勤務地・時間を確認した</label><label><input type="checkbox">履歴書（顔写真付き）を準備した</label><label><input type="checkbox">面接日時・会場・持ち物を確認した</label><label><input type="checkbox">希望条件・聞いてみたいことを整理した</label></div> <details class="flowDetails"><summary>面接についてよくある質問</summary><div class="faqInner"><h3>面接はどこで行いますか？</h3><p>藤江公式の就職ガイドでは、本社および現地での面接について相談できると案内しています。実際の場所は応募後の案内でご確認ください。</p><h3>履歴書は手書きでも大丈夫ですか？</h3><p>はい。手書きでも、パソコン・スマートフォンで作成したものでも大丈夫です。写真付きの履歴書をご準備ください。このページの「かんたん履歴書」もご利用いただけます。</p><h3>どんなことを聞かれますか？</h3><p>志望理由、希望する働き方、仕事や人間関係についての考え方などが例として案内されています。</p><a class="textLink" href="#guide">公式就職ガイドを見る</a></div></details> </section>
     <section aria-labelledby="askTitle" class="extraModule noPrint" id="askStaff">
 <div class="rc-heading"><p>FAQ</p><h2 id="askTitle">よくある質問</h2></div>
 <div class="miniFaq">
 <details><summary>しばらく仕事を離れていても応募できますか？</summary><p>はい。すべての職種でブランクのある方を歓迎しています。必要な資格や経験は求人ごとに異なります。<a href="#workSupport">本社での事前サポートを見る</a></p></details>
-<details><summary>扶養内で14時30分まで働けますか？</summary><p>パートはすべての現場で扶養内勤務が可能です。9:00～14:30の募集があるかは、求人ごとにご確認ください。社会保険の加入要件を満たす勤務枠は一部の現場に限られます。<a href="#partGuide">勤務時間と社会保険の相談について</a></p></details>
+<details><summary>扶養内で14時30分まで働けますか？</summary><p>パートはすべての現場で扶養内勤務が可能です。9:00～14:30の募集があるかは、求人ごとにご確認ください。<a href="#partGuide">扶養内の求人を探す</a></p></details>
+<details><summary>パートでも社会保険に加入できますか？</summary><p>社会保険に加入して働く場合、週5日以上の勤務が基本です。保育園は全園で対応しています。学校給食は勤務先によって異なるため、<a href="#fj-press">本社人事部に希望の地域や勤務時間をご相談ください</a>。実際の加入は契約上の勤務時間などの加入要件によります。</p></details>
 <details><summary>未経験でも応募できますか？</summary><p>はい。調理補助のお仕事は、未経験から始められる求人も多くあります。未経験からスタートした先輩もたくさん活躍中です。募集条件は求人ごとに異なりますので、詳しくは求人票をご確認ください。</p></details>
 <details><summary id="scheduleHelp">勤務日数・時間は相談できますか？</summary><p>はい。勤務日数や時間は、面接時にご相談いただけます。基本は週3日からの勤務が中心ですが、ご事情がある場合は、はじめの1か月のみ週2日からご相談いただける場合もあります。まずはお気軽にご相談ください。</p></details>
-<details><summary>パートのWEB面接はできますか？</summary><p>はい。パート採用では、全営業所でWEB面接に対応しています。なお、2次選考が必要な場合は、本社での面接をお願いすることがあります。</p></details>
+<details><summary>パートのWEB面接はできますか？</summary><p>はい。パート採用では、全営業所でWEB面接に対応しています。なお、二次面接は本社でお願いする場合があります。</p></details>
+<details><summary>応募後の連絡はいつですか？</summary><p>応募後、原則として翌営業日までに最初のご連絡をします。パートは面接当日に合否をお知らせします。<a href="#selectionTiming">中途正社員・新卒の結果連絡の時期を見る</a></p></details>
 <details><summary>面接には何を持っていきますか？</summary><p>写真付きの履歴書をご準備ください。手書きでも、パソコン・スマートフォンで作成したものでも大丈夫です。当社の<a href="#resume" data-resume-link="1">かんたん履歴書</a>もご利用いただけます。その他の持ち物は面接案内をご確認ください。</p></details>
-<details><summary>パート採用のお祝い金はいくらですか？</summary><p>対象のパート求人では、お祝い金は一律1万円です。期間限定で、まもなく終了します。対象となる求人と支給条件は、応募先の求人票でご確認ください。</p></details><details><summary>応募すれば必ず面接になりますか？</summary><p>応募内容と求人条件を確認のうえ、選考についてご案内しています。面接の実施やご案内の内容は、応募先や募集状況によって異なります。</p></details>
+<details><summary>パートのお祝い金はいくらですか？　いつまでが対象ですか？</summary><p>対象のパート求人では、お祝い金は一律1万円です。期間限定で、終了日は未定です。応募前に求人票で対象と支給条件をご確認ください。ご不明な場合は、希望する勤務地を添えて<a href="tel:0356255811">本社人事部（03-5625-5811）</a>にご確認ください。</p></details><details><summary>応募すれば必ず面接になりますか？</summary><p>応募内容と求人条件を確認のうえ、選考についてご案内しています。面接の実施やご案内の内容は、応募先や募集状況によって異なります。</p></details>
 <details><summary>応募する前に履歴書が必要ですか？</summary><p>応募方法や必要書類は求人によって異なります。面接には写真付きの履歴書をご準備ください。<a href="#resume">藤江のかんたん履歴書</a>から作成することもできます。</p></details>
 <details><summary>未経験でも仕事を教えてもらえますか？</summary><p>はい。衛生管理や基本的な作業は、先輩と確認しながら少しずつ覚えていきます。<a href="#training">藤江の研修・教育について</a>もご覧ください。</p></details></div>
 <a class="btn btnSoft full" href="tel:0356255811">採用担当に電話で相談　03-5625-5811</a>
@@ -3647,6 +3741,55 @@ function bindLocations(prefix){
  refresh();
 }
 bindLocations('simple');bindLocations('wanted');
+// A private call script. Read existing filters on entry without applying new job filters.
+const prepareInsuranceCall=(()=>{
+ const panel=$('insPlan'),place=$('insPlace'),days=$('insDays'),time=$('insTime');
+ const example=$('insExample'),status=$('insStatus');
+ const fill=(out,src,label)=>{
+   out.replaceChildren(...Array.from($(src).children,n=>n.cloneNode(true)));
+   out.querySelector('option[data-cities]')?.remove();
+   out.options[0].textContent=label;
+   out.value='';
+ };
+ fill(place,'simpleRegion','エリアは相談');
+ fill(days,'simpleDays','日数は相談');
+ fill(time,'simpleHours','時間は相談');
+ function describe(){
+   const area=cityText(place.value);
+   const schedule=[days.value,time.value].filter(Boolean).join('、');
+   example.textContent=(area?area+'で':'')+'パート勤務を希望しています。'+(schedule?'希望は'+schedule+'です。':'')+'社会保険に加入できる募集はありますか？';
+   status.textContent='';
+ }
+ const fromSearch=(region,weekly,hours)=>{
+   selectCities(place,region||'');
+   days.value=weekly||'';
+   time.value=hours||'';
+   describe();
+   panel.open=true;
+ };
+ for(const link of document.querySelectorAll('a[href="#fj-press"]')){
+   link.addEventListener('click',()=>{
+     const deep=!!link.closest('#searchJob'),prefix=deep?'wanted':'simple';
+     fromSearch(locationPanels.get(prefix).current(),$(deep?'wantedWeeklyDays':'simpleDays').value,$(deep?'wantedSchedule':'simpleHours').value);
+   });
+ }
+ for(const select of [place,days,time])select.addEventListener('change',describe);
+ $('insCopy').addEventListener('click',async()=>{
+   const msg=example.textContent;
+   try{
+     await navigator.clipboard.writeText(msg);
+     if(example.textContent===msg)status.textContent='コピーしました';
+   }catch(e){
+     const range=document.createRange(),sel=window.getSelection();
+     range.selectNodeContents(example);sel.removeAllRanges();sel.addRange(range);
+     status.textContent='選択した相談文をコピーできます';
+   }
+ });
+ describe();
+ panel.hidden=false;
+ return fromSearch;
+})();
+
 
 function districtName(key){
  const area=TOKYO_AREAS[key];
@@ -3735,6 +3878,20 @@ function railLabel(row){
 function familyShift(row){
  return partPosting(row);
 }
+function partSite(row){
+ if(!partPosting(row))return '';
+ const name=[row.role,row.title].join(' ').normalize('NFKC');
+ const nursery=/保育園|保育所/.test(name);
+ const school=/学校給食|小学校|中学校|高校|高等学校|小中高/.test(name);
+ if(/本社|本部|福祉施設|介護施設|幼稚園|こども園|巡回栄養士/.test(name)||nursery===school)return 'other';
+ return nursery?'nursery':'school';
+}
+function partCoverage(row){
+ const site=partSite(row);
+ if(site==='nursery')return '社会保険は週5日以上が基本（加入要件あり）';
+ if(site==='school')return '社会保険は本社人事部にお問い合わせください';
+ return '社会保険は勤務条件をご確認ください';
+}
 function entryCondition(row){
  return /社会人経験(?:が)?1年未満/.test(String(row.salary||'').normalize('NFKC').replace(/\s/g,''));
 }
@@ -3800,7 +3957,9 @@ function keywordMatch(row,q){
     if(/^(?:ぶらんく(?:歓迎|ok|あり)?|復職|仕事復帰)$/.test(word))return true;
     if(/^(?:駅近|駅ちか|駅ちか5分以内)$/.test(word))return !!railTime(row)&&railTime(row)<=5;
     if(/^扶養内(?:勤務)?(?:可|ok|相談)?$/.test(word))return familyShift(row);
-    if(partPosting(row)&&/社会保険|厚生年金|健康保険/.test(word))return false;
+    if(partPosting(row)&&/社会保険|厚生年金|健康保険/.test(word)){
+      return /^(?:社会保険|厚生年金|健康保険)(?:に?加入(?:可)?|あり|有|完備)?$/.test(word)&&partSite(row)==='nursery'&&matchesJob(row,{days:'週5日'});
+    }
     if(word.length>1&&word.endsWith('駅')&&(row.access||row.station))return index.stations.has(word);
     const benefit=jobBenefitTerms.find(([query])=>query.test(word));
     if(benefit)return benefit[1].test(index.claims);
@@ -3936,8 +4095,8 @@ function jobNotice(c){
  if(c.q)hints.push('求人票の記載から検索しています。待遇・休日は条件付きや応相談の場合があります。');
 
  if(c.walk)hints.push('駅からの徒歩時間が確認できた求人が対象です。バス停からの徒歩時間は含みません。');
- if(c.family||c.employment==='part')hints.push('パートは全現場で扶養内勤務が可能です。社会保険の加入条件を満たす働き方ができるのは一部の現場です。');
- if(c.q&&/社会保険|健康保険|厚生年金/.test(searchText(c.q)))hints.push('パートの社会保険加入は対象の現場が限られるため、検索結果に含めていません。本社人事部へご相談ください。');
+ if(c.q&&/社会保険|健康保険|厚生年金/.test(searchText(c.q))&&(!c.employment||c.employment==='part'))hints.push('パートは週5日勤務の候補となる保育園の求人を表示します。実際の加入は契約上の勤務条件によります。学校給食はお問い合わせください。');
+ else if(c.family||c.employment==='part')hints.push('パートは全現場で扶養内勤務が可能です。社会保険に加入して働く場合は週5日以上が基本です。保育園は全園で対応、学校給食は本社人事部にお問い合わせください。');
  if(c.experience)hints.push('該当の給与基準が記載された求人です。支給条件は各求人票でご確認ください。');
  if(['週4日','週5日'].includes(c.days))hints.push('「週3日から」などの求人も候補に含みます。希望日数は応募時にご相談ください。');
  const definitions={'短時間':'開始から終了まで6時間以内','早番':'朝8時より前に開始','遅番':'15時以降に開始','フルタイム':'正社員、実働7時間以上の記載、または開始から終了まで8時間以上'};
@@ -4305,7 +4464,7 @@ const searchSignal=(()=>{
    });
    band('職種',(cell,row)=>{cell.textContent=row.role});
    band('資格・経験',(cell,row)=>showRequirements(cell,row,true));
-   if(rows.some(partPosting))band('パートの働き方',(cell,row)=>{cell.textContent=partPosting(row)?'扶養内勤務可。社会保険の対象となる勤務枠は一部の現場に限られます。':'対象外'});
+   if(rows.some(partPosting))band('パートの働き方',(cell,row)=>{cell.textContent=partPosting(row)?'扶養内勤務可。'+partCoverage(row)+'。':'対象外'});
    band('募集内容',(cell,row)=>{cell.textContent=row.title});
    if(rows.some(row=>row.salary&&!/^(?:時給|月給|日給|年俸|年収)\s*[0-9０-９,，.．万]+\s*円(?:\s*(?:〜|～|~|から|以上)(?:\s*[0-9０-９,，.．万]+\s*円)?)?$/.test(row.salary))){
     band('給与の内訳・条件',(cell,row)=>{
@@ -4343,6 +4502,7 @@ const searchSignal=(()=>{
    const badges=append(link,'span','','fj-flags');
    for(const txt of ['ブランク歓迎',familyShift(row)?'扶養内勤務可':''].filter(Boolean))append(badges,'span',txt);
    const notes=[],terms=row.benefits||'';
+   if(partPosting(row))notes.push(partCoverage(row));
    if(!partPosting(row)&&/社会保険|雇用保険|健康保険/.test(terms)){
      const detail=terms.match(/勤務(?:時間|日数)による/);
      if(detail)notes.push('社会保険は'+detail[0].replace('による','により適用'));
@@ -4403,9 +4563,20 @@ const searchSignal=(()=>{
   list.replaceChildren();alternatives.replaceChildren();status.textContent='';
   $('vacancyTerms').textContent=c?(vacancyLabels(c).join(' ・ ')||'すべての条件'):'';
   $('vacancyHelp').textContent=c?jobNotice(c):'';
-  if(c?.q&&/社会保険|健康保険|厚生年金/.test(searchText(c.q))){
+  if(c&&(c.employment==='part'||c.family||(c.q&&/社会保険|健康保険|厚生年金/.test(searchText(c.q))))){
     const help=append($('vacancyHelp'),'a','本社人事部 03-5625-5811','fj-ins-help');
     help.href='tel:0356255811';
+    const plan=append($('vacancyHelp'),'a','希望エリアの社会保険について相談する','fj-ins-help');
+    plan.href='#fj-press';
+    plan.addEventListener('click',e=>{
+      if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+      e.preventDefault();
+      dismiss();
+      history.pushState(null,'',location.pathname+location.search+'#fj-press');
+      prepareInsuranceCall(c.region,c.days,c.hours);
+      $('fj-press').scrollIntoView({block:'start'});
+      $('insPlan').querySelector('summary').focus({preventScroll:true});
+    });
   }
   if(!c){title.textContent='条件を選び直してください';addChoice('条件をクリア',()=>go({},true));return}
   title.textContent='求人を検索中…';
