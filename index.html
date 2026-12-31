@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.1"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.2"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -1083,6 +1083,7 @@ body{background:white;letter-spacing:.02em;padding:0;line-height:1.8}
 .rc-heading h2,#quizIntro .rc-heading h2,#applyNow h2{font-size:clamp(1.65rem,2.75vw,2.65rem);color:var(--navy);letter-spacing:.045em;margin:0;font-weight:850;line-height:1.5;-webkit-text-stroke:.015em}
 .rc-heading .sub{margin:14px auto 0;color:#765944}
 /* Filters and additional search options */
+#threeTap,#vacancies{--search-muted:#725642;--search-border:#d4bda4;--search-surface:#fffdfa}
 .rc-finder{padding:clamp(24px,3vw,40px);background:#fff;border-radius:24px;text-align:center}
 .rc-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;text-align:left}
 .rc-fields label{font-weight:800;color:var(--navy);min-width:0}
@@ -1730,12 +1731,12 @@ footer{background:#fffdf9}
 </style>
 <script defer src="visitors.js"></script>
 <style>nav.fj-sites,#fj28 nav.fj-sites{grid-template-columns:clamp(106px,14vw,190px) repeat(2,minmax(0,1fr))}nav.fj-sites a.fj-home-tab,#fj28 nav.fj-sites a.fj-home-tab,.links .fj-home-tab{display:flex;align-items:center;justify-content:center;gap:6px;background:white;color:#074981;min-height:44px;font-size:14px;text-decoration:none;border-right:1px solid #d7e5f0}.links .fj-home-tab{padding-right:12px}nav.fj-sites a.fj-home-tab:after{display:none}.fj-home-tab:hover b{text-decoration:underline}@media(max-width:760px){nav.fj-sites,#fj28 nav.fj-sites{grid-template-columns:64px repeat(2,minmax(0,1fr))}nav.fj-sites a.fj-home-tab,#fj28 nav.fj-sites a.fj-home-tab,.links .fj-home-tab{flex-direction:column;font-size:11px;gap:2px;padding:3px 4px;line-height:1.1}.fj-home-tab svg{width:17px;height:17px}.links{gap:6px}.links .fj-home-tab{border:none;min-width:36px}}@media(max-width:410px){nav.fj-sites a,#fj28 nav.fj-sites a{padding-inline:2px;gap:3px;font-size:13px}}@media print{.fj-home-tab{display:none!important}}</style><style id="schedule-search">
-@media(min-width:1100px){#threeTap .rc-fields{grid-template-columns:1.1fr 1.1fr 1.15fr .85fr 1fr;gap:14px}}
-@media(min-width:420px) and (max-width:1099px){#threeTap .rc-fields{grid-template-columns:repeat(2,minmax(0,1fr))}#threeTap .rc-fields label:first-child{grid-column:1/-1}}
-@media(min-width:800px){#rcCriteria .searchFields label:first-child{grid-column:1/-1}}
+@media(min-width:721px){#threeTap .rc-finder>.rc-fields{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(min-width:420px) and (max-width:720px){#threeTap .rc-finder>.rc-fields{grid-template-columns:repeat(2,minmax(0,1fr))}#threeTap .rc-finder>.rc-fields label:first-child{grid-column:1/-1}}
+@media(min-width:721px){#rcCriteria>.searchFields label:first-child{grid-column:1/-1}}
 #threeTap .rc-fields select{max-width:100%;text-overflow:ellipsis}
 #threeTap .rc-fields select:disabled,#rcCriteria select:disabled{opacity:.57}
-#threeTap .schedule-help{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;font-size:.91rem;line-height:1.7;color:#624b3c;text-align:center;margin:13px auto 0}
+#threeTap .schedule-help{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;font-size:.91rem;line-height:1.7;color:var(--search-muted);text-align:center;margin:5px auto 0}
 #threeTap .schedule-help a,#threeTap .schedule-help button{font:inherit;font-weight:700;color:var(--navy);background:none;border:none;padding:6px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 #threeSummary{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 #threeTap .schedule-help [hidden]{display:none!important}
@@ -1883,33 +1884,33 @@ footer{background:#fffdf9}
 <style>
 /* Search results share the recruitment site's palette. */
 body.vacancy-open { overflow:hidden }
-#vacancies { box-sizing:border-box; margin:auto; padding:0; width:min(46rem,94vw); max-width:94vw; max-height:88vh; max-height:88dvh; border:none; border-radius:22px; color:#153856; background:#f1f7fc; box-shadow:0 15px 65px #0d315533; overscroll-behavior:contain; font-family:inherit; text-align:left; line-height:1.6; z-index:2147483600 }
+#vacancies { box-sizing:border-box; margin:auto; padding:0; width:min(46rem,94vw); max-width:94vw; max-height:88vh; max-height:88dvh; border:none; border-radius:22px; color:var(--ink); background:var(--pale); box-shadow:0 15px 65px #58301d33; overscroll-behavior:contain; font-family:inherit; text-align:left; line-height:1.6; z-index:2147483600 }
 #vacancies:not([open]){display:none}
 #vacancies[open]{display:flex; flex-direction:column}
-#vacancies::backdrop {background:rgb(10 37 60 / .58)}
-#vacancies.vacancy-legacy{position:fixed;inset:0;box-shadow:0 0 0 100vmax #0c294f99}
+#vacancies::backdrop {background:rgb(49 28 16 / .55)}
+#vacancies.vacancy-legacy{position:fixed;inset:0;box-shadow:0 0 0 100vmax #58301d99}
 #vacancies :is(a,button):focus-visible { outline:3px solid #cf5800; outline-offset:2px }
 #vacancies *{box-sizing:border-box;letter-spacing:normal}
 #vacancies p,#vacancies h2 {margin:0; color:inherit; text-align:left}
-#vacancies .vacancy-head{background:#0b528e; color:white; padding:16px 22px; display:flex; flex:none; align-items:center; justify-content:space-between; gap:10px; position:relative; width:100%}
+#vacancies .vacancy-head{background:var(--deep); color:white; padding:16px 22px; display:flex; flex:none; align-items:center; justify-content:space-between; gap:10px; position:relative; width:100%}
 #vacancies .vacancy-head p{font-size:.875rem;font-weight:bold}
 #vacancies .vacancy-head h2{font-size:1.42rem;line-height:1.45; padding:0}
-#vacancies button {cursor:pointer; border-radius:24px; min-height:44px; padding:8px 16px; font:inherit; font-size:.94rem; font-weight:700; color:#064d86; border:1px solid #9bbad2; background:#fff; box-shadow:none; white-space:normal; min-width:0}
+#vacancies button {cursor:pointer; border-radius:24px; min-height:44px; padding:8px 16px; font:inherit; font-size:.94rem; font-weight:700; color:var(--deep); border:1px solid var(--search-border); background:#fff; box-shadow:none; white-space:normal; min-width:0}
 #vacancies #vacancyClose{flex:none;border:0}
 #vacancies .vacancy-content {overflow-y:auto; min-height:0; padding:20px 22px calc(22px + env(safe-area-inset-bottom)); overscroll-behavior:contain;overflow-wrap:anywhere}
 #vacancyTerms{font-size:1rem;font-weight:800}
-#vacancies #vacancyHelp,#vacancies .vacancy-footnote,#vacancyStatus {font-size:.9rem; color:#3e5b71; padding-top:7px;line-height:1.65}
+#vacancies #vacancyHelp,#vacancies .vacancy-footnote,#vacancyStatus {font-size:.9rem; color:var(--search-muted); padding-top:7px;line-height:1.65}
 #vacancyStatus:empty,#vacancyHelp:empty,#vacancyAlternatives:empty{display:none}
 #vacancyAlternatives{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 #vacancyList {display:grid; gap:12px; margin:14px 0 8px}
-#vacancies a.vacancy-card {display:block; min-width:0; background:white; border-radius:14px; padding:16px 18px; border:1px solid #cedeea; color:#153856; text-decoration:none; text-align:left; font-size:1rem; line-height:1.6; overflow-wrap:anywhere}
-#vacancies .vacancy-card:hover,#vacancies button:hover{border-color:#1265a5;background:#fbfdff}
-#vacancies .vacancy-card strong {font-weight:800; font-size:1.08rem; color:#074f8b}
+#vacancies a.vacancy-card {display:block; min-width:0; background:white; border-radius:14px; padding:16px 18px; border:1px solid var(--line); color:var(--ink); text-decoration:none; text-align:left; font-size:1rem; line-height:1.6; overflow-wrap:anywhere}
+#vacancies .vacancy-card:hover,#vacancies button:hover{border-color:var(--deep);background:var(--cream)}
+#vacancies .vacancy-card strong {font-weight:800; font-size:1.08rem; color:var(--navy)}
 #vacancies .vacancy-card span {display:block;margin-top:6px}
-#vacancies .vacancy-card .v-kind{font-size:.9rem; font-weight:700; color:#445c70;margin:0 0 5px}
-#vacancies .vacancy-card .v-hours {border-top:1px solid #e4edf4; padding-top:9px;font-size:.95rem}
+#vacancies .vacancy-card .v-kind{font-size:.9rem; font-weight:700; color:var(--search-muted);margin:0 0 5px}
+#vacancies .vacancy-card .v-hours {border-top:1px solid var(--line); padding-top:9px;font-size:.95rem}
 #vacancies .vacancy-card .v-open {font-weight:800; color:#a54105; text-align:right;font-size:.94rem; text-decoration:underline;text-underline-offset:4px}
-#vacancies .vacancy-all {font-size:1rem; font-weight:700; color:#075090;display:inline-block;min-height:44px;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
+#vacancies .vacancy-all {font-size:1rem; font-weight:700; color:var(--deep);display:inline-block;min-height:44px;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
 #simpleGo[target="_self"]::after {display:none}
 #inclusive-work video{max-width:100%}
 @media(max-width:520px){
@@ -1988,36 +1989,36 @@ body.fj-intl-visible{overflow:hidden}
 #vacancies[open]{position:fixed;top:0;right:0;bottom:0;left:0;margin:auto}
 #vacancies [hidden],#vacancies.show-compare #compareTray{display:none!important}
 #vacancies.show-compare{width:min(65rem,96vw)}
-#vacancies button:disabled{cursor:default;background:#e9eff3;color:#536574;border-color:#cfdae1}
-#vacancies .v-entry{background:white;border:1px solid #c6dae9;border-radius:16px;min-width:0;overflow:hidden}
-#vacancies .v-entry.is-picked{border-color:#0763a4;box-shadow:inset 0 0 0 1px #0763a4}
+#vacancies button:disabled{cursor:default;background:var(--pale);color:var(--search-muted);border-color:var(--line)}
+#vacancies .v-entry{background:white;border:1px solid var(--line);border-radius:16px;min-width:0;overflow:hidden}
+#vacancies .v-entry.is-picked{border-color:var(--deep);box-shadow:inset 0 0 0 1px var(--deep)}
 #vacancies .v-entry a.vacancy-card{border:0;border-radius:0;padding-bottom:10px;background:transparent}
 #vacancies .v-entry a.vacancy-card:hover strong{text-decoration:underline;text-underline-offset:4px}
 #vacancies .v-entry a.vacancy-card:focus-visible{outline-offset:-4px}
 #vacancies .v-pay{font-size:1.34rem;line-height:1.45;display:block;font-weight:800;color:#a13c00;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-#vacancies .v-pay-note{font-size:.9rem;line-height:1.65;color:#43586c;margin-top:3px}
+#vacancies .v-pay-note{font-size:.9rem;line-height:1.65;color:var(--search-muted);margin-top:3px}
 #vacancies .v-location{font-weight:700;line-height:1.65}
 #vacancies .v-actions,#compareTray,#vacancies .compare-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
 #vacancies .v-actions{padding:0 17px 15px}
-#vacancies .v-actions .v-open,#vacancies .cmp-go,#vacancies #compareOpen:not(:disabled){display:inline-flex;align-items:center;justify-content:center;background:#075891;color:white;border-radius:26px;font-weight:700;text-decoration:none;border:1px solid transparent;min-height:44px;padding:8px 16px;line-height:1.5;font-size:1rem;text-align:center}
-#vacancies .v-actions .v-open:hover,#vacancies .cmp-go:hover,#vacancies #compareOpen:not(:disabled):hover{background:#003b70}
-#vacancies .pick-job[aria-pressed=true]{background:#e5f3fd;border-color:#17689b}
-#compareTray{flex:none;position:relative;background:white;border-top:1px solid #c0d6e5;box-shadow:0 -3px 14px #1838550d;padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
-#pickCount{font-size:1rem;font-weight:bold;margin-right:auto;color:#164e71}
-#vacancies #compareReset{border:0;background:none;color:#485866;font-size:.9rem;text-decoration:underline;padding-inline:6px}
+#vacancies .v-actions .v-open,#vacancies .cmp-go,#vacancies #compareOpen:not(:disabled){display:inline-flex;align-items:center;justify-content:center;background:var(--orange-cta);color:white;border-radius:26px;font-weight:700;text-decoration:none;border:1px solid transparent;min-height:44px;padding:8px 16px;line-height:1.5;font-size:1rem;text-align:center}
+#vacancies .v-actions .v-open:hover,#vacancies .cmp-go:hover,#vacancies #compareOpen:not(:disabled):hover{background:var(--deep)}
+#vacancies .pick-job[aria-pressed=true]{background:var(--cream);border-color:var(--deep)}
+#compareTray{flex:none;position:relative;background:white;border-top:1px solid var(--line);box-shadow:0 -3px 14px #58301d0d;padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+#pickCount{font-size:1rem;font-weight:bold;margin-right:auto;color:var(--navy)}
+#vacancies #compareReset{border:0;background:none;color:var(--search-muted);font-size:.9rem;text-decoration:underline;padding-inline:6px}
 #comparePanel{overflow-y:auto;min-height:0;padding:0 20px 22px;overscroll-behavior:contain;line-height:1.65;overflow-wrap:anywhere}
-#vacancies .compare-tools{position:sticky;top:0;z-index:1;background:#f1f7fc;padding:12px 0}
+#vacancies .compare-tools{position:sticky;top:0;z-index:1;background:var(--pale);padding:12px 0}
 #compareCaption{font-size:1.2rem;text-align:left;margin:0}
-#vacancies #compareGuide{font-size:.95rem;color:#345b73}
-#vacancies table.cmp-grid{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;background:white;border:1px solid #cadde9;border-radius:14px;overflow:hidden;margin:12px 0;font-size:1rem}
-#vacancies .cmp-grid td,#vacancies .cmp-grid th{text-align:left;vertical-align:top;border:0;border-radius:0;line-height:1.65;white-space:normal;word-break:normal;overflow-wrap:anywhere;padding:12px;font-weight:500;color:#183952;background:white}
-#vacancies .cmp-grid td+td{border-left:1px solid #cbdce4}
-#vacancies .cmp-grid th{color:#094775;background:#e4f1fa;font-size:.94rem;font-weight:800;padding:7px 12px}
+#vacancies #compareGuide{font-size:.95rem;color:var(--search-muted)}
+#vacancies table.cmp-grid{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:12px 0;font-size:1rem}
+#vacancies .cmp-grid td,#vacancies .cmp-grid th{text-align:left;vertical-align:top;border:0;border-radius:0;line-height:1.65;white-space:normal;word-break:normal;overflow-wrap:anywhere;padding:12px;font-weight:500;color:var(--ink);background:white}
+#vacancies .cmp-grid td+td{border-left:1px solid var(--line)}
+#vacancies .cmp-grid th{color:var(--navy);background:var(--cream);font-size:.94rem;font-weight:800;padding:7px 12px}
 #vacancies .cmp-location,#vacancies .cmp-kind{display:block}
 #vacancies .cmp-grid .v-pay{font-size:1.14rem}
-#vacancies .cmp-kind{color:#476077;font-size:.94rem;margin:4px 0}
+#vacancies .cmp-kind{color:var(--search-muted);font-size:.94rem;margin:4px 0}
 #vacancies .cmp-grid .drop-job{min-height:40px;font-size:.9rem;padding:5px 14px}
-#threeTap .compare-intro{font-weight:700;color:#134f79;font-size:.97rem;text-align:center;margin:12px auto 2px;line-height:1.7}
+#threeTap .compare-intro{font-weight:500;color:var(--search-muted);text-align:center;margin:12px auto 0;line-height:1.7}
 @media(max-width:600px){
  #vacancies .v-actions{padding:0 12px 13px;gap:7px}
  #vacancies .v-actions button,#vacancies .v-actions .v-open{font-size:.9rem;padding:7px 11px}
@@ -2069,15 +2070,15 @@ body.fj-intl-visible{overflow:hidden}
 #freshJobs .fresh-all,#freshJobs .fresh-fallback,#freshJobs button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-size:.96rem;font-weight:750;gap:6px;color:var(--deep);background:transparent;padding:0;border:0}
 #freshJobs .fresh-all .rc-ico{width:19px;height:19px}
 #freshList{list-style:none;padding:0;margin:0}
-#freshList li{margin:0;padding:0;border-top:1px solid #ecdece}
+#freshList li{margin:0;padding:0;border-top:1px solid var(--line)}
 #freshList a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,.96fr) auto;align-items:center;gap:2px clamp(12px,2vw,24px);padding:16px 4px;line-height:1.55;min-height:76px;overflow-wrap:anywhere}
-#freshList .fresh-place{font-weight:800;font-size:1.08rem;color:#57301d}
+#freshList .fresh-place{font-weight:800;font-size:1.08rem;color:var(--navy)}
 #freshList .fresh-type{display:block;width:fit-content;color:#914008;font-size:.81rem;font-weight:700;background:#fff0de;border-radius:6px;padding:1px 8px;margin-top:4px}
 #freshList .fresh-role{font-weight:750;font-size:1.04rem}
 #freshList .fresh-shift{display:block;color:#6a5749;font-size:.91rem;font-weight:500;margin-top:3px}
 #freshList .v-pay{color:#a43d00;font-weight:800;font-size:1.09rem;letter-spacing:0;font-variant-numeric:tabular-nums}
 #freshList .money{display:inline-block;max-width:100%}
-#freshList .fresh-go{display:inline-flex;align-items:center;justify-self:end;color:#144e7c;font-weight:700;font-size:.91rem;gap:6px}
+#freshList .fresh-go{display:inline-flex;align-items:center;justify-self:end;color:var(--deep);font-weight:700;font-size:.91rem;gap:6px}
 #freshList .fresh-go .rc-ico{width:1.1em;height:1.1em}
 #freshJobs .fresh-meta{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px;border-top:1px solid #ecdece;padding-top:11px;font-size:.86rem;line-height:1.7;color:#705541}
 #freshJobs .fresh-fallback,#freshJobs button,#freshJobs a:hover .fresh-go,#freshJobs .fresh-all:hover{text-decoration:underline;text-underline-offset:4px}
@@ -2106,7 +2107,7 @@ body.fj-intl-visible{overflow:hidden}
 }
 @media(min-width:360px) and (max-width:419px){
  #threeTap .rc-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
- #threeTap .rc-fields label:first-child{grid-column:1/-1}
+ #threeTap .rc-finder>.rc-fields label:first-child{grid-column:1/-1}
  #threeTap .rc-fields select{padding-inline:4px;min-height:46px}
 }
 @media(max-width:365px){
@@ -2115,7 +2116,6 @@ body.fj-intl-visible{overflow:hidden}
  #freshJobs h3{font-size:1rem}
  #freshJobs .fresh-all{font-size:.84rem}
 }
-#threeTap .compare-intro span{display:inline-block}
 #threeTap .compare-intro{font-size:clamp(.88rem,1.4vw,.97rem);text-wrap:balance}
 #freshStatus{display:flex;gap:0 1em;flex-wrap:wrap}
 #freshJobs[aria-busy="true"] #freshList:empty{min-height:420px}
@@ -2128,12 +2128,12 @@ body.fj-intl-visible{overflow:hidden}
 #tokyoAreas .area-label{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px;color:var(--navy);font-size:1rem;line-height:1.65;font-weight:800}
 #tokyoAreas #areaScope{font-size:.91rem;color:#7a462a;font-weight:600;overflow-wrap:anywhere}
 #areaChoices,#areaLinks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin-top:7px}
-#areaChoices button{display:flex;align-items:center;justify-content:center;min-height:48px;flex-wrap:wrap;gap:2px 7px;padding:7px 4px;background:#fffbf6;color:#59311b;font-size:.96rem;line-height:1.4;font-weight:750;letter-spacing:0;border:1px solid #dfc2a5;border-radius:11px;cursor:pointer}
+#areaChoices button{display:flex;align-items:center;justify-content:center;min-height:48px;flex-wrap:wrap;gap:2px 7px;padding:7px 4px;background:var(--search-surface);color:var(--navy);font-size:.96rem;line-height:1.4;font-weight:750;letter-spacing:0;border:1px solid var(--search-border);border-radius:11px;cursor:pointer}
 #areaChoices button span{font-size:.84rem;font-weight:700;color:#a53b00;font-variant-numeric:tabular-nums}
 #areaChoices span:empty{display:none}
-#areaChoices button[aria-pressed=true]{background:#ae4004;color:#fff;border-color:#ae4004}
+#areaChoices button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
 #areaChoices button[aria-pressed=true] span{color:white}
-#areaChoices button:focus-visible,#areaLinks a:focus-visible{outline:3px solid #124e7d;outline-offset:2px}
+#areaChoices button:focus-visible,#areaLinks a:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
 @media(hover:hover){#areaChoices button:hover,#areaLinks a:hover{box-shadow:inset 0 0 0 1px #b34709}}
 #regions .area-name{color:var(--navy);margin:16px 0 6px;display:block}
 #regions #areaLinks{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px}
@@ -2168,17 +2168,17 @@ body.fj-intl-visible{overflow:hidden}
 </style>
 <style id="fj-vacancy-details">
 #freshList .job-updated,#vacancies .job-updated{display:block;font-size:.875rem;line-height:1.45;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
-#freshList .job-updated{color:#725443;margin-top:4px}
+#freshList .job-updated{color:var(--search-muted);margin-top:4px}
 #vacancies .vacancy-card .v-kind{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px}
-#vacancies .vacancy-card .v-access{color:#294f6e;font-size:.94rem;line-height:1.6}
-#vacancyOrder{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 10px;margin-top:12px;font-size:.94rem;font-weight:700;color:#164e71}
-#vacancySort{appearance:none;-webkit-appearance:none;font:inherit;font-size:1rem;min-height:44px;min-width:10em;max-width:100%;background:linear-gradient(45deg,transparent 50%,#075891 50%) right 20px center / 6px 6px no-repeat,linear-gradient(135deg,#075891 50%,transparent 50%) right 14px center / 6px 6px no-repeat,#fff;border:1px solid #8cacc5;border-radius:12px;padding:6px 36px 6px 14px;color:#074f8b;cursor:pointer}
+#vacancies .vacancy-card .v-access{color:var(--ink);font-size:.94rem;line-height:1.6}
+#vacancyOrder{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 10px;margin-top:12px;font-size:.94rem;font-weight:700;color:var(--navy)}
+#vacancySort{appearance:none;-webkit-appearance:none;font:inherit;font-size:1rem;min-height:44px;min-width:10em;max-width:100%;background:linear-gradient(45deg,transparent 50%,var(--deep) 50%) right 20px center / 6px 6px no-repeat,linear-gradient(135deg,var(--deep) 50%,transparent 50%) right 14px center / 6px 6px no-repeat,#fff;border:1px solid var(--search-border);border-radius:12px;padding:6px 36px 6px 14px;color:var(--navy);cursor:pointer}
 #vacancySort:focus-visible{outline:3px solid #cf5800;outline-offset:2px}
-#vacancySortHint{width:100%;font-size:.9rem;line-height:1.6;color:#36556e;font-weight:500;text-align:right}
+#vacancySortHint{width:100%;font-size:.9rem;line-height:1.6;color:var(--search-muted);font-weight:500;text-align:right}
 #vacancies .v-actions{display:grid;grid-template-columns:1fr 1fr 1.25fr}
 #vacancies .v-actions>*{height:100%;min-width:0}
-#vacancies .v-route{display:inline-flex;align-items:center;justify-content:center;gap:5px;font-weight:700;font-size:.95rem;line-height:1.5;color:#075891;border:1px solid #9bbad2;border-radius:24px;min-height:44px;text-decoration:none;background:#fff;padding:7px}
-#vacancies .v-route:hover{background:#edf6fc;border-color:#075891}
+#vacancies .v-route{display:inline-flex;align-items:center;justify-content:center;gap:5px;font-weight:700;font-size:.95rem;line-height:1.5;color:var(--deep);border:1px solid var(--search-border);border-radius:24px;min-height:44px;text-decoration:none;background:#fff;padding:7px}
+#vacancies .v-route:hover{background:var(--cream);border-color:var(--deep)}
 #vacancies .v-route .rc-ico{width:1.18em;height:1.18em}
 #vacancies .cmp-grid .v-route{border:none;padding:0;font-size:inherit;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:700px){#freshList .job-updated{margin:0 0 0 auto}}
@@ -2192,7 +2192,7 @@ body.fj-intl-visible{overflow:hidden}
 <style id="fj-location-multiple">
 #threeTap .place-multi,#rcCriteria .place-multi{margin:10px 0 0;padding:0;border:0;background:none;box-shadow:none;text-align:left}
 .place-multi[hidden],#vacancyOrder[hidden]{display:none!important}
-#threeTap .place-multi summary,#rcCriteria .place-multi summary{display:flex;justify-content:center;align-items:center;gap:10px;color:#0a5387;cursor:pointer;list-style:none;font-size:1rem;line-height:1.5;font-weight:700;min-height:44px;text-decoration:underline;text-underline-offset:4px;background:none;padding:5px}
+#threeTap .place-multi summary,#rcCriteria .place-multi summary{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--deep);cursor:pointer;list-style:none;font-size:1rem;line-height:1.5;font-weight:700;min-height:44px;text-decoration:underline;text-underline-offset:4px;background:none;padding:5px}
 .place-multi summary::-webkit-details-marker{display:none}
 #threeTap .place-multi summary:after,#rcCriteria .place-multi summary:after{content:'';height:8px;width:8px;transform:rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0;margin-top:-5px;background:none}
 #threeTap .place-multi[open] summary:after,#rcCriteria .place-multi[open] summary:after{transform:rotate(225deg);margin:4px 0 0}
@@ -2206,16 +2206,16 @@ body.fj-intl-visible{overflow:hidden}
 .place-groups input[type=checkbox]{width:16px;height:16px;min-height:0;padding:0;margin:0;flex:0 0 auto;accent-color:#ab4104}
 #threeTap .place-groups label:has(:checked),#rcCriteria .place-groups label:has(:checked){border-color:#ae4004;background:#fff0df;color:#893100}
 .place-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:16px}
-.place-actions button{min-height:44px;padding:4px 14px;border:0;cursor:pointer;font:inherit;font-size:.95rem;font-weight:700;border-radius:22px;color:#075891;background:none}
-.place-actions .place-done{background:#095487;color:#fff}
+.place-actions button{min-height:44px;padding:4px 14px;border:0;cursor:pointer;font:inherit;font-size:.95rem;font-weight:700;border-radius:22px;color:var(--deep);background:none}
+.place-actions .place-done{background:var(--blue);color:#fff}
 .place-actions button:disabled{opacity:.6}
-#threeTap .place-multi:has(+.compare-intro)+.compare-intro{margin-top:8px}
+#threeTap .place-multi summary:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
 #vacancies .v-condition{display:block;line-height:1.55;font-size:.925rem;color:#713913;font-weight:600}
 @media(max-width:860px){.place-groups{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:419px){.place-groups fieldset>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <style id="fj-workstyle">
-#threeTap .fj-part .fj-social-info{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;color:#075891;font-size:.95rem;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+#threeTap .fj-part .fj-social-info{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;color:var(--deep);font-size:.95rem;font-weight:750;text-decoration:underline;text-underline-offset:4px}
 #threeTap .fj-feature{margin:12px 0 24px;padding:0;border:1px solid #c2d8e8;border-radius:20px;background:#f2f8fc;color:#173d58;overflow:hidden;scroll-margin-top:calc(var(--head,90px) + 18px)}
 #threeTap .fj-feature>summary{display:grid;grid-template-columns:minmax(190px,37%) 1fr auto;align-items:center;gap:clamp(15px,3vw,34px);padding:0 clamp(16px,2.8vw,38px) 0 0;list-style:none;cursor:pointer;color:#0a456d;line-height:1.55}
 #threeTap .fj-feature summary::-webkit-details-marker{display:none}
@@ -2243,7 +2243,7 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap .fj-featurebody button{font:inherit;cursor:pointer;display:block;padding:9px 22px;border:1px solid #82b1d0;min-height:46px;font-weight:750;border-radius:28px;color:#075891;background:white;margin:16px auto 0}
 #threeTap .fj-featurebody button:hover{background:#eaf5ff}
 #threeTap #fj-press h4,#threeTap #partGuide h4{line-break:strict;word-break:normal;overflow-wrap:normal;text-wrap:balance}
-#vacancies .fj-ins-help{display:inline-block;color:#075891;font-weight:700;margin:0 4px;text-decoration:underline}
+#vacancies .fj-ins-help{display:inline-block;color:var(--deep);font-weight:700;margin:0 4px;text-decoration:underline}
 @media(max-width:650px){
  #threeTap .fj-feature>summary{grid-template-columns:minmax(0,1fr) auto;gap:0 6px;padding:0 0 3px}
  #threeTap .fj-feature .fj-cover{grid-column:1/-1}
@@ -2254,39 +2254,60 @@ body.fj-intl-visible{overflow:hidden}
  #threeTap .fj-report-images{grid-template-columns:minmax(0,1fr)}
 }
 
-#vacancies .fj-req{color:#183d56;line-height:1.65;overflow-wrap:anywhere;text-align:left;line-break:strict}
-#vacancies .v-entry>.fj-req{background:#f2f7fb;border-radius:10px;padding:10px 13px;margin:0 17px 13px;font-size:.95rem}
-#vacancies .fj-req b{display:block;color:#07578c;font-size:.9rem;font-weight:800;margin-bottom:3px}
+#vacancies .fj-req{color:var(--ink);line-height:1.65;overflow-wrap:anywhere;text-align:left;line-break:strict}
+#vacancies .v-entry>.fj-req{background:var(--search-surface);border-radius:10px;padding:10px 13px;margin:0 17px 13px;font-size:.95rem}
+#vacancies .fj-req b{display:block;color:var(--navy);font-size:.9rem;font-weight:800;margin-bottom:3px}
 #vacancies .fj-req .fj-req-more{border:0;margin:4px 0 0;padding:0;border-radius:0;background:none;box-shadow:none}
-#vacancies .fj-req .fj-req-more summary{padding:9px 0;min-height:44px;cursor:pointer;color:#084f80;font-size:.9rem;font-weight:750;list-style:disclosure-closed inside;line-height:1.6;display:list-item;text-decoration:underline;text-underline-offset:3px}
+#vacancies .fj-req .fj-req-more summary{padding:9px 0;min-height:44px;cursor:pointer;color:var(--deep);font-size:.9rem;font-weight:750;list-style:disclosure-closed inside;line-height:1.6;display:list-item;text-decoration:underline;text-underline-offset:3px}
 #vacancies .fj-req-more[open] summary{list-style-type:disclosure-open}
-#vacancies .fj-req .fj-req-more summary:focus-visible{outline:2px solid #07578c;outline-offset:1px}
+#vacancies .fj-req .fj-req-more summary:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
 #vacancies .fj-req .fj-req-notes{white-space:pre-line;line-height:1.75;font-size:.92rem}
 @media(max-width:600px){#vacancies .v-entry>.fj-req{margin-inline:12px;padding:9px 11px}#vacancies .cmp-grid .fj-req summary{padding-block:10px}}
 
-#threeTap .fj-extra{margin-top:16px}
+/* 求人検索・条件比較に機能を追加する際も、採用ページの共通色・入力欄・開閉ボタンを使用する。 */
+#threeTap .fj-extra{margin:18px 0;padding:0;min-width:0;border:0;background:transparent;text-align:left}
+#threeTap .fj-extra>summary{padding:9px 16px;min-height:52px;line-height:1.55;border:1px solid var(--line);border-radius:12px;background:var(--search-surface);font-size:1rem;gap:12px}
+#threeTap .fj-extra>summary small{color:var(--search-muted);font-size:.9rem;font-weight:500}
+#threeTap .fj-extra>summary .has-filters{font-weight:750;color:var(--deep)}
+#threeTap .fj-extra>summary:hover,#threeTap .fj-extra[open]>summary{border-color:var(--search-border);background:var(--cream)}
+#threeTap .fj-extra>summary:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+#threeTap .fj-extra[open]{border-bottom:1px solid var(--line);border-radius:0;padding-bottom:6px}
+#threeTap .fj-extra>.rc-fields,#threeTap #rcCriteria .fj-extra>.searchFields{grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0}
+#threeTap .fj-choices:has(.fj-part[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}
+#threeTap #threeSummary:empty{margin:0;min-height:0}
+#threeTap #simpleMore[hidden]+#threeSummary{margin-top:18px}
+@media(max-width:640px){
+ #threeTap .fj-extra{margin:15px 0}
+ #threeTap .fj-extra>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 6px;padding:8px 12px}
+ #threeTap .fj-extra>summary:after{grid-area:1/2/3/3}
+ #threeTap .fj-extra>summary small{font-size:.84rem;letter-spacing:0}
+ #threeTap .fj-extra>.rc-fields,#threeTap #rcCriteria .fj-extra>.searchFields{gap:10px}
+}
+@media(max-width:359px){
+ #threeTap .fj-extra>.rc-fields,#threeTap #rcCriteria .fj-extra>.searchFields{grid-template-columns:minmax(0,1fr)}
+}
 #threeTap .fj-extra[hidden],#threeTap .fj-part[hidden]{display:none}
 #threeTap .fj-choices,#threeTap .fj-part{display:grid;gap:10px;grid-template-columns:1.35fr .92fr 2fr;min-width:0}
 #threeTap .fj-part{grid-template-columns:1fr 1.1fr}
-#threeTap .fj-choices :is(.fj-near,.fj-shift,.fj-part label),#vacancies .fj-order{margin:0;display:flex;align-items:center;justify-content:center;gap:.45em;font:inherit;font-size:1rem;font-weight:750;color:#144766;border-radius:14px;background:#f5faff;border:1px solid #bfd6e6;line-height:1.45;padding:6px;min-width:0;min-height:48px;letter-spacing:normal;cursor:pointer;text-align:center}
-#threeTap .fj-choices :is(.fj-near,.fj-shift,.fj-part label):hover{border-color:#216fa1;background:#edf8ff}
+#threeTap .fj-choices :is(.fj-near,.fj-shift,.fj-part label),#vacancies .fj-order{margin:0;display:flex;align-items:center;justify-content:center;gap:.45em;font:inherit;font-size:1rem;font-weight:750;color:var(--ink);border-radius:11px;background:var(--search-surface);border:1px solid var(--search-border);line-height:1.45;padding:6px;min-width:0;min-height:48px;letter-spacing:normal;cursor:pointer;text-align:center}
+#threeTap .fj-choices :is(.fj-near,.fj-shift,.fj-part label):hover{border-color:var(--deep);background:var(--cream)}
 #threeTap .fj-choices label.fj-near{padding:0 0 0 10px;justify-content:space-between;flex-wrap:wrap}
 #threeTap .fj-choices .fj-near span{font-size:.94rem}
-#threeTap .fj-choices .fj-near select,#vacancies .fj-order select{width:auto;flex:1 1 auto;font:inherit;color:#10476b;appearance:auto;min-width:0;max-width:100%;min-height:46px;padding:0 6px;background:white;border:none;border-radius:12px;margin:0}
-#threeTap .fj-part label input[type=checkbox]{appearance:auto;accent-color:#075891;flex:none;min-width:0;width:18px;height:18px;min-height:0;margin:0;padding:0}
-#threeTap .fj-choices .fj-shift[aria-pressed=true],#threeTap .fj-part label:has(input:checked){background:#075891;color:#fff;border-color:#075891}
+#threeTap .fj-choices .fj-near select,#vacancies .fj-order select{width:auto;flex:1 1 auto;font:inherit;color:var(--ink);appearance:auto;min-width:0;max-width:100%;min-height:46px;padding:0 6px;background:white;border:none;border-radius:12px;margin:0}
+#threeTap .fj-part label input[type=checkbox]{appearance:auto;accent-color:var(--deep);flex:none;min-width:0;width:18px;height:18px;min-height:0;margin:0;padding:0}
+#threeTap .fj-choices .fj-shift[aria-pressed=true],#threeTap .fj-part label:has(input:checked){background:var(--deep);color:#fff;border-color:var(--deep)}
 #threeTap .fj-shift[aria-pressed=true]:before{content:'✓';font-family:Arial,sans-serif}
 #threeTap .fj-choices :is(button,input,select):focus-visible,.fj-current:focus-visible,.fj-path a:focus-visible,.fj-start a:focus-visible{outline:3px solid #dc5908;outline-offset:3px}
 #threeTap .fj-supportline{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin:13px auto 2px}
-#threeTap .fj-supportline a,#threeTap .fj-more a,#threeTap .fj-lanes a,#threeTap .fj-start a,#threeTap .fj-learning a,#threeTap .fj-social a{color:#095888;font-weight:750;text-decoration:underline;text-underline-offset:.22em;line-height:1.75;font-size:1rem}
-#threeTap .fj-supportline a{font-size:.94rem;padding:5px 0}
+#threeTap .fj-more a,#threeTap .fj-lanes a,#threeTap .fj-start a,#threeTap .fj-learning a,#threeTap .fj-social a{color:#095888;font-weight:750;text-decoration:underline;text-underline-offset:.22em;line-height:1.75;font-size:1rem}
+#threeTap .fj-supportline a{color:var(--deep);font-size:.94rem;font-weight:700;text-underline-offset:.22em;text-decoration:underline;line-height:1.75;padding:5px 0}
 #vacancies .fj-order{width:fit-content;max-width:100%;padding:2px 2px 2px 14px;font-size:.94rem;margin:10px 0 8px auto;flex-wrap:wrap}
 #vacancies .fj-order select{min-height:40px}
-#vacancies .v-entry .fj-rail{font-size:1rem;color:#075891;font-weight:750}
-#vacancies .v-entry .fj-rail-extra{font-size:.9rem;line-height:1.55;color:#405a6a}
+#vacancies .v-entry .fj-rail{font-size:1rem;color:var(--deep);font-weight:750}
+#vacancies .v-entry .fj-rail-extra{font-size:.9rem;line-height:1.55;color:var(--search-muted)}
 #vacancies .v-entry .fj-flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
-#vacancies .v-entry .fj-flags span{font-size:.89rem;line-height:1.5;background:#e7f4ee;color:#175744;font-weight:700;padding:4px 9px;border-radius:8px;margin:0}
-#vacancies .v-entry .fj-jobdate{font-size:.875rem;color:#4f6576}
+#vacancies .v-entry .fj-flags span{font-size:.89rem;line-height:1.5;background:var(--cream);color:var(--navy);font-weight:700;padding:4px 9px;border-radius:8px;margin:0}
+#vacancies .v-entry .fj-jobdate{font-size:.875rem;color:var(--search-muted)}
 .fj-start,.fj-path{margin:24px auto;background:white;border-radius:22px;padding:clamp(18px,2.5vw,36px);text-align:left;color:#173d58}
 #workSupport,#partGuide,#careerPath,#fj-license,#fj-press,#firstMonth{scroll-margin-top:calc(var(--head,90px) + 15px)}
 #threeTap :is(.fj-path,.fj-start) :is(h3,h4,p){margin:0;text-align:left;line-height:1.8;letter-spacing:.014em;font-size:1rem;color:#203f54}
@@ -2338,7 +2359,7 @@ body.fj-intl-visible{overflow:hidden}
 @media(max-width:570px){
  #threeTap .fj-choices{grid-template-columns:1fr 1fr}
  #threeTap .fj-choices label.fj-near{display:grid;grid-template-columns:1fr;gap:0;padding:4px;line-height:1.3}
- #threeTap .fj-choices .fj-near select{font-size:.93rem;min-height:39px;text-align:center}
+ #threeTap .fj-choices .fj-near select{font-size:1rem;min-height:44px;text-align:center}
  #threeTap .fj-choices .fj-near span{font-size:.86rem}
  #firstMonth .arrivalSteps{grid-template-columns:1fr}
 }
@@ -2594,43 +2615,46 @@ body.fj-intl-visible{overflow:hidden}
       <div class="rc-finder" role="search" aria-label="募集中の求人を探す">
         <div class="job-query">
           <label class="query-heading" for="simpleKeyword"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>フリーワード検索<small aria-hidden="true">スペースで複数指定</small></label>
-          <input id="simpleKeyword" type="search" maxlength="80" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="例：氷川台駅　パート　14時30分" aria-describedby="simpleKeywordHint">
-          <span style="display:block;color:#75513b;font-size:.9rem;line-height:1.6;margin:6px 0 0">「未経験」「扶養内」「土日祝休み」でも検索できます。</span><span class="symbols" id="simpleKeywordHint">地区名、市区、駅名、路線、職種、雇用形態、勤務時間、給与、待遇から検索できます。スペースで区切ると、すべての言葉を含む求人が表示されます。</span>
+          <input id="simpleKeyword" type="search" maxlength="80" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="例：氷川台駅　パート　扶養内" aria-describedby="simpleKeywordHint">
+          <span class="symbols" id="simpleKeywordHint">「未経験」「扶養内」「土日祝休み」でも検索できます。地区名、市区、駅名、路線、職種、雇用形態、勤務時間、給与、待遇から検索できます。スペースで区切ると、すべての言葉を含む求人が表示されます。</span>
         </div>
         <div class="rc-fields">
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>勤務地<select id="simpleRegion"><option value="">すべての地域</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label>
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg>雇用形態<select id="simpleType"><option value="">指定しない</option><option>パート・アルバイト</option><option value="正社員">正社員（中途）</option><option>契約社員</option><option>2027年卒</option><option value="新卒">新卒採用案内</option><option>障がい者雇用</option></select></label>
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>職種<select id="simpleWorkplace"><option value="">指定しない</option><option value="school">学校給食</option><option value="nursery">保育園・幼稚園</option><option value="welfare">福祉施設</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務スタッフ</option><option value="area">本社</option><option value="sdiet">学校栄養士</option><option value="nutrition">栄養士全般</option><option value="cook">調理・調理補助</option></select></label>
-          <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務日数<select id="simpleDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
-          <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務時間<select id="simpleHours"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
         </div>
-<div id="simpleMore" class="fj-extra">
-  <div class="fj-choices">
-    <label class="fj-near" for="simpleWalk"><span>駅から徒歩</span><select id="simpleWalk" aria-label="駅からの徒歩時間"><option value="">指定なし</option><option value="5">5分以内</option><option value="10">10分以内</option><option value="15">15分以内</option></select></label>
-    <button class="fj-shift" type="button" id="shortDay" aria-pressed="false"><span>9:00～14:30</span></button>
-    <div id="simplePart" class="fj-part" role="group" aria-label="パートの働き方の相談">
-      <label><input id="simpleFamily" type="checkbox"><span>扶養内勤務可</span></label>
-      <a class="fj-social-info" href="#fj-press">社会保険の対象</a>
-    </div>
-  </div>
-</div>
-        <div id="tokyoAreas" hidden>
-          <div class="area-label"><span id="areaHeading">都内の地区で絞り込む</span><span id="areaScope"></span></div>
-          <div id="areaChoices" role="group" aria-labelledby="areaHeading" aria-describedby="areaScope"></div>
-        </div>
-<details class="place-multi" id="simpleCities">
-  <summary>市区を複数選択</summary>
-  <div class="place-panel">
-    <p>選んだ市区のいずれかにある求人を表示します。</p>
-    <div class="place-groups"></div>
-    <div class="place-actions"><button type="button" class="place-clear">勤務地をクリア</button><button type="button" class="place-done">選択を終える</button></div>
-  </div>
- </details>
-        <p class="compare-intro"><span>検索結果で給与を確認し、</span><span>気になる求人を3件まで比較できます。</span></p>
+        <details class="rc-expand fj-extra" id="simpleMore">
+          <summary><span>さらに条件を選ぶ</span><small id="simpleFilterHint">勤務日数・時間、駅からの徒歩時間など</small></summary>
+          <div class="rc-fields">
+            <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>勤務日数<select id="simpleDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
+            <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務時間<select id="simpleHours"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
+          </div>
+          <div class="fj-choices">
+            <label class="fj-near" for="simpleWalk"><span>駅から徒歩</span><select id="simpleWalk" aria-label="駅からの徒歩時間"><option value="">指定なし</option><option value="5">5分以内</option><option value="10">10分以内</option><option value="15">15分以内</option></select></label>
+            <button class="fj-shift" type="button" id="shortDay" aria-pressed="false"><span>9:00～14:30</span></button>
+            <div id="simplePart" class="fj-part" role="group" aria-label="パートの働き方の相談">
+              <label><input id="simpleFamily" type="checkbox"><span>扶養内勤務可</span></label>
+              <a class="fj-social-info" href="#fj-press">社会保険の対象</a>
+            </div>
+          </div>
+          <div id="tokyoAreas" hidden>
+            <div class="area-label"><span id="areaHeading">都内の地区で絞り込む</span><span id="areaScope"></span></div>
+            <div id="areaChoices" role="group" aria-labelledby="areaHeading" aria-describedby="areaScope"></div>
+          </div>
+          <details class="place-multi" id="simpleCities">
+            <summary>市区を複数選択</summary>
+            <div class="place-panel">
+              <p>選んだ市区のいずれかにある求人を表示します。</p>
+              <div class="place-groups"></div>
+              <div class="place-actions"><button type="button" class="place-clear">勤務地をクリア</button><button type="button" class="place-done">選択を終える</button></div>
+            </div>
+          </details>
+        </details>
         <p aria-live="polite" id="threeSummary"></p>
         <p class="local-award" id="simpleAward" hidden>中野区中央1丁目の学校給食パートでは、短時間勤務を含む対象求人で入社お祝い金が一律1万円です（期間限定・当社規定あり）。終了日は未定です。</p>
         <div class="rc-go"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" id="simpleGo" rel="noopener noreferrer" target="_blank">公式求人サイトで探す</a>
         <button type="button" id="rcReset">条件をクリア</button></div>
+        <p class="compare-intro" id="simpleCompareHint">検索結果で求人を3件まで比較できます。</p>
         <a id="simple27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a>
         <div class="schedule-help"><a id="simpleExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
         <p class="rc-note" id="scheduleNote" aria-live="polite">勤務条件は各求人票でご確認ください。</p>
@@ -2648,7 +2672,7 @@ body.fj-intl-visible{overflow:hidden}
           <a id="freshFallback" class="fresh-fallback" rel="noopener noreferrer" target="_blank" href="https://job-gear.net/fujinoe2/all/MLJ_1_30_DUD,ID/MLwhatsnew.htm?from=whatsnew">Jobギアで新着一覧を見る ↗</a>
         </div>
       </section>
-      <div class="rc-tools"><a href="#careerTerms">中途正社員の給与・休日 <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#rcCriteria" id="rcAdvanced">詳しく探す・条件を比較 <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#searchJob">職種・地域から探す <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#routeCheck">通勤経路を調べる <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
+      <div class="rc-tools"><a href="#careerTerms">中途正社員の給与・休日 <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#rcCriteria" id="rcAdvanced">希望条件を保存・比較 <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#searchJob">職種・地域から探す <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a><a href="#routeCheck">通勤経路を調べる <svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
       <a id="internationalGuide" class="fj-intl-entry" href="international/" hreflang="en" data-international-guide>
         <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg>
         <span class="fj-intl-text"><strong lang="en">For international applicants</strong><span>外国出身の方へ</span></span>
@@ -2853,25 +2877,30 @@ body.fj-intl-visible{overflow:hidden}
           <label class="query-heading" for="wantedKeyword"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>フリーワード検索<small aria-hidden="true">スペースで複数指定</small></label>
           <input id="wantedKeyword" type="search" maxlength="80" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="例：氷川台駅　パート　14時30分" aria-describedby="wantedKeywordHint">
           <span class="symbols" id="wantedKeywordHint">地区名、市区、駅名、路線、職種、雇用形態、勤務時間、給与、待遇から検索できます。スペースで区切ると、すべての言葉を含む求人が表示されます。</span>
-        </div> <div class="searchFields"> <label>気になる仕事<select id="wantedJob"><option value="">すべての仕事</option><option value="school">学校給食（調理・洗浄）</option><option value="nursery">保育園・幼稚園</option><option value="welfare">福祉施設</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務</option><option value="area">本社（巡回・栄養士）</option><option value="sdiet">学校栄養士</option><option value="nutrition">栄養士全般</option><option value="cook">調理・調理補助</option></select></label> <label>希望するエリア<select id="wantedRegion"><option value="">選ばずに全求人を見る</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label> <label>希望する働き方<select id="wantedType"><option value="">まだ決めていない</option><option value="part">パート・アルバイト</option><option value="full">正社員・中途採用</option><option value="contract">契約社員</option><option value="grad27">2027年卒</option><option value="new">新卒採用案内</option><option value="inclusive">障がい者雇用</option></select></label> <label>勤務日数<select id="wantedWeeklyDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
-          <label>勤務時間<select id="wantedSchedule"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label> </div><details class="place-multi" id="wantedCities">
-  <summary>市区を複数選択</summary>
-  <div class="place-panel">
-    <p>選んだ市区のいずれかにある求人を表示します。</p>
-    <div class="place-groups"></div>
-    <div class="place-actions"><button type="button" class="place-clear">勤務地をクリア</button><button type="button" class="place-done">選択を終える</button></div>
-  </div>
- </details>
-<div id="deepMore" class="fj-extra">
-  <div class="fj-choices">
-    <label class="fj-near" for="deepWalk"><span>駅から徒歩</span><select id="deepWalk" aria-label="駅からの徒歩時間"><option value="">指定なし</option><option value="5">5分以内</option><option value="10">10分以内</option><option value="15">15分以内</option></select></label>
-    <button class="fj-shift" type="button" id="advancedShort" aria-pressed="false"><span>9:00～14:30</span></button>
-    <div id="deepPart" class="fj-part" role="group" aria-label="パートの働き方の相談">
-      <label><input id="deepFamily" type="checkbox"><span>扶養内勤務可</span></label>
-      <a class="fj-social-info" href="#fj-press">社会保険の対象</a>
-    </div>
-  </div>
-</div>
+        </div> <div class="searchFields"> <label>気になる仕事<select id="wantedJob"><option value="">すべての仕事</option><option value="school">学校給食（調理・洗浄）</option><option value="nursery">保育園・幼稚園</option><option value="welfare">福祉施設</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務</option><option value="area">本社（巡回・栄養士）</option><option value="sdiet">学校栄養士</option><option value="nutrition">栄養士全般</option><option value="cook">調理・調理補助</option></select></label> <label>希望するエリア<select id="wantedRegion"><option value="">選ばずに全求人を見る</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label> <label>希望する働き方<select id="wantedType"><option value="">まだ決めていない</option><option value="part">パート・アルバイト</option><option value="full">正社員・中途採用</option><option value="contract">契約社員</option><option value="grad27">2027年卒</option><option value="new">新卒採用案内</option><option value="inclusive">障がい者雇用</option></select></label></div>
+        <details class="rc-expand fj-extra" id="deepMore">
+          <summary><span>さらに条件を選ぶ</span><small id="deepFilterHint">勤務日数・時間、駅からの徒歩時間など</small></summary>
+          <div class="searchFields">
+            <label>勤務日数<select id="wantedWeeklyDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
+            <label>勤務時間<select id="wantedSchedule"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
+          </div>
+          <div class="fj-choices">
+            <label class="fj-near" for="deepWalk"><span>駅から徒歩</span><select id="deepWalk" aria-label="駅からの徒歩時間"><option value="">指定なし</option><option value="5">5分以内</option><option value="10">10分以内</option><option value="15">15分以内</option></select></label>
+            <button class="fj-shift" type="button" id="advancedShort" aria-pressed="false"><span>9:00～14:30</span></button>
+            <div id="deepPart" class="fj-part" role="group" aria-label="パートの働き方の相談">
+              <label><input id="deepFamily" type="checkbox"><span>扶養内勤務可</span></label>
+              <a class="fj-social-info" href="#fj-press">社会保険の対象</a>
+            </div>
+          </div>
+          <details class="place-multi" id="wantedCities">
+            <summary>市区を複数選択</summary>
+            <div class="place-panel">
+              <p>選んだ市区のいずれかにある求人を表示します。</p>
+              <div class="place-groups"></div>
+              <div class="place-actions"><button type="button" class="place-clear">勤務地をクリア</button><button type="button" class="place-done">選択を終える</button></div>
+            </div>
+          </details>
+        </details>
 <div class="searchSummary" id="searchSummary" role="status">条件を選ぶと、ここに希望が表示されます。</div> <p class="local-award" id="advancedAward" hidden></p><a class="btn btnPrimary searchLink" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" id="goJobSearch" rel="noopener noreferrer" target="_blank">公式採用HPで募集を確認する</a><a id="advanced27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a> <div class="schedule-help"><a id="advancedExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="advancedReset">条件をクリア</button><button type="button" id="advancedClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div><p class="small noticeLite">勤務日数や時間が記載されていない求人は、その条件を外してお探しください。</p><div class="noPrint" style="margin-top:12px;text-align:center"><a class="btn btnSoft" href="#threeTap">求人検索に戻る</a></div></div> <section id="savedConditions" aria-labelledby="savedTitle" class="savedConditions noPrint">
  <div class="miniHeading"><span class="roundedMark" aria-hidden="true">3</span><div><h3 id="savedTitle">希望条件を3つまで保存・比較</h3><p>学校給食と保育園給食など、候補を並べて見比べられます。</p></div></div>
  <div class="savedActions"><button id="saveCondition" type="button" class="btn btnMacaron">今の条件を追加する ＋</button><button id="clearConditions" type="button" class="btn btnSoft">比較をリセット</button></div>
@@ -4002,7 +4031,9 @@ function clearPick(prefix){
 function pickSync(prefix,employment,schedule){
  const partOnly=!!employment&&!['part','パート・アルバイト'].includes(employment);
  const muted=schedule.disabled;
- $(prefix+'More').hidden=muted;
+ const more=$(prefix+'More');
+ more.hidden=muted;
+ if(muted)more.open=false;
  $(prefix+'Walk').disabled=muted;
  $(prefix+'Part').hidden=partOnly;
  const input=$(prefix+'Family');
@@ -4011,6 +4042,14 @@ function pickSync(prefix,employment,schedule){
  const half=$(prefix==='simple'?'shortDay':'advancedShort');
  half.disabled=muted;
  half.setAttribute('aria-pressed',String(schedule.value==='9:00～14:30'));
+ // The location selector also displays the district or list of cities.
+ const days=$(prefix==='simple'?'simpleDays':'wantedWeeklyDays');
+ const area=$(prefix==='simple'?'simpleRegion':'wantedRegion').value;
+ const pickedArea=area.includes(',')||(prefix==='simple'&&TOKYO_AREAS[area]);
+ const count=muted?0:[days.value,schedule.value,$(prefix+'Walk').value,input.checked,pickedArea].filter(Boolean).length;
+ const hint=$(prefix+'FilterHint');
+ hint.textContent=count?count+'項目を選択中':'勤務日数・時間、駅からの徒歩時間など';
+ hint.classList.toggle('has-filters',count>0);
 }
 function bindPick(prefix,schedule,change){
  $(prefix+'Family').addEventListener('change',change);
@@ -4765,7 +4804,7 @@ bindPick('deep',$('wantedSchedule'),updateSearchSummary);
 bindKeyword('wantedKeyword','goJobSearch',updateSearchSummary);
 function resetAdvanced(){
  clearPick('deep');
- $('wantedKeyword').value='';selectCities($('wantedRegion'),'');$('wantedCities').open=false;
+ $('wantedKeyword').value='';selectCities($('wantedRegion'),'');$('wantedCities').open=false;$('deepMore').open=false;
  for(const id of ['wantedJob','wantedRegion','wantedType','wantedWeeklyDays','wantedSchedule'])$(id).selectedIndex=0;
  updateSearchSummary();
 }
@@ -4776,7 +4815,8 @@ function chooseDiagnosedJob(job){
 }
 $('advancedClearSchedule').addEventListener('click',()=>{
  $('wantedWeeklyDays').value=$('wantedSchedule').value='';
- updateSearchSummary();$('wantedWeeklyDays').focus();
+ updateSearchSummary();
+ ($('deepMore').open?$('wantedWeeklyDays'):$('deepMore').querySelector('summary')).focus();
 });
 for(const id of ['wantedJob','wantedRegion','wantedType','wantedWeeklyDays','wantedSchedule']) $(id).addEventListener('change',updateSearchSummary);
 updateSearchSummary();
@@ -5302,12 +5342,13 @@ function updateFilters(){
  go.href=special?'#inclusive':resolved.url;
  $('simple27').hidden=!graduate&&type.value!=='2027年卒';
  go.textContent=graduate?'2028年卒の募集要項・説明会':special?'障がい者採用を見る':resolved.applied.length?'この条件で求人を見る':'すべての求人を見る';
- $('threeSummary').textContent=special?'仕事内容と応募方法をご案内します。':graduate?'新卒採用ページで募集内容をご確認ください。':terms.length?'希望条件　'+terms.join(' ・ '):'気になる条件だけ選べます。';
+ $('threeSummary').textContent=special?'仕事内容と応募方法をご案内します。':graduate?'新卒採用ページで募集内容をご確認ください。':terms.length?'希望条件　'+terms.join(' ・ '):'';
  const nakano=isNakanoPart(region.value,work.value,typeCodes[type.value])&&!special;
  $('partBonus').hidden=nakano||!!type.value&&typeCodes[type.value]!=='part';
  $('simpleAward').hidden=!nakano;
  showScheduleOptions('simpleExact',resolved,special);
- $('scheduleNote').hidden=graduate||special;
+ $('scheduleNote').hidden=graduate||special||!terms.length;
+ $('simpleCompareHint').hidden=graduate||special;
  $('scheduleNote').textContent=special?'':resolved.notice;
  $('simpleGo').setAttribute('aria-describedby','threeSummary scheduleNote');
  if(resolved.exactUrl)go.textContent='日数を限定せずに求人を見る';
@@ -5317,8 +5358,11 @@ function updateFilters(){
 bindPick('simple',hours,updateFilters);
 bindKeyword('simpleKeyword','simpleGo',updateFilters);
 filters.forEach(el=>el.addEventListener('change',updateFilters));
-$('simpleClearSchedule').addEventListener('click',()=>{days.value=hours.value='';updateFilters();days.focus()});
-$('rcReset').addEventListener('click',()=>{$('simpleKeyword').value='';clearPick('simple');selectCities(region,'');$('simpleCities').open=false;filters.forEach(el=>el.selectedIndex=0);resetAdvanced();updateFilters();region.focus({preventScroll:true})});
+$('simpleClearSchedule').addEventListener('click',()=>{
+ days.value=hours.value='';updateFilters();
+ ($('simpleMore').open?days:$('simpleMore').querySelector('summary')).focus();
+});
+$('rcReset').addEventListener('click',()=>{$('simpleKeyword').value='';clearPick('simple');selectCities(region,'');$('simpleCities').open=false;$('simpleMore').open=false;filters.forEach(el=>el.selectedIndex=0);resetAdvanced();updateFilters();region.focus({preventScroll:true})});
 $('rcAdvanced').addEventListener('click',()=>{
  $('wantedKeyword').value=$('simpleKeyword').value;
  selectCities($('wantedRegion'),region.value);
@@ -5328,6 +5372,7 @@ $('rcAdvanced').addEventListener('click',()=>{
  $('wantedSchedule').value=hours.value;
  replicatePick('simple','deep');
  updateSearchSummary();
+ $('deepMore').open=!$('deepMore').hidden&&($('simpleMore').open||$('deepFilterHint').classList.contains('has-filters'));
 });
 updateFilters();
 const payType=$('payType'),payValue=$('payValue'),payHours=$('payHours'),payDays=$('payDays'),annual=$('payAnnualDays'),res=$('payResult');
