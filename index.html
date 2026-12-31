@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.4"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.4.1"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -459,10 +459,8 @@ body{padding-bottom:92px}
 #salaryCalc .salaryFields{margin-top:15px}
 #salaryCalc .payResult{font-variant-numeric:tabular-nums}
 #salaryCalc .salaryDetails{margin-top:14px;border:1px solid #efddc9;border-radius:15px;background:#fff;overflow:hidden}
-#salaryCalc .salaryDetails>summary{cursor:pointer;list-style:none;position:relative;padding:14px 42px 14px 15px;font-weight:800;color:#563421;line-height:1.5;min-height:48px}
+#salaryCalc .salaryDetails>summary{cursor:pointer;list-style:none;padding:12px;font-weight:800;color:#563421;line-height:1.5;min-height:48px}
 #salaryCalc .salaryDetails>summary::-webkit-details-marker{display:none}
-#salaryCalc .salaryDetails>summary:after{content:'＋';position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:19px;color:#bd4604}
-#salaryCalc .salaryDetails[open]>summary:after{content:'－'}
 #salaryCalc .salaryDetails[open]>summary{border-bottom:1px solid #efddc9}
 #salaryCalc .salaryDetailsBody{padding:8px 14px 14px}
 #salaryCalc .salaryDetailsBody .tinyNote{margin:8px 0 0}
@@ -2536,6 +2534,7 @@ body.fj-intl-visible{overflow:hidden}
  #recruit-main :is(.fj-fold,.miniFaq details,.fj-more,#insPlan,.salaryDetails,.wardChooser)>summary:focus-visible{outline:3px solid var(--row-focus);outline-offset:-3px}
  #recruit-main :is(#insPlan,.fj-more,.salaryDetails,.wardChooser)>summary{display:flex;gap:12px;align-items:center;list-style:none;color:var(--navy);padding:12px 0;min-height:50px}
  #recruit-main #salaryCalc .salaryAccordionBody{padding:0 var(--row-pad)}
+ #recruit-main #salaryCalc .salaryDetails>summary{padding:12px}
  #recruit-main .fj-group{margin:clamp(32px,4vw,58px) auto 20px}
  #recruit-main :is(#moreContents,#seniorVoices,#guide,#rcApply) .rc-heading{margin:0 auto 20px}
  #recruit-main :is(#moreContents,#seniorVoices,#rcApply){padding-block:clamp(36px,4.3vw,62px)}
@@ -3008,7 +3007,7 @@ body.fj-intl-visible{overflow:hidden}
 
 <button class="btn btnMacaron full" id="calculatePay" type="button">年収の目安を計算する</button>
 <div aria-live="polite" class="payResult" id="payResult" role="status">年収と月額平均の目安をここに表示します。</div>
-<details class="salaryDetails"><summary>休暇・計算方法について詳しく見る</summary><div class="salaryDetailsBody"><div class="payHolidayInfo" id="payHolidayInfo" aria-live="polite"></div><p class="tinyNote">時給制の学校給食パートは、春・夏・冬の長期休暇を考慮し、年収を11か月で割った勤務月ベースの月額平均を表示します。保育園給食パート・その他の時給制は12か月平均です。月給制は求人票に記載された月給を表示します。いずれも実際の毎月の支給額とは異なる場合があります。税金・社会保険料等を引く前の参考値です。実際の休日・給与・休憩は求人票と勤務先でご確認ください。</p></div></details>
+<details class="salaryDetails"><summary>休暇と年収の計算方法</summary><div class="salaryDetailsBody"><div class="payHolidayInfo" id="payHolidayInfo" aria-live="polite"></div><p class="tinyNote">時給制の学校給食パートは、春・夏・冬の長期休暇を考慮し、年収を11か月で割った勤務月ベースの月額平均を表示します。保育園給食パート・その他の時給制は12か月平均です。月給制は求人票に記載された月給を表示します。いずれも実際の毎月の支給額とは異なる場合があります。税金・社会保険料等を引く前の参考値です。実際の休日・給与・休憩は求人票と勤務先でご確認ください。</p></div></details>
 </div></details>
 </section>
 <div class="rc-heading fj-group"><p>SUPPORT</p><h2 id="fj-support-heading">入社前後のサポート</h2></div>
