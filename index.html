@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="18.1"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="19.0"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -1984,6 +1984,71 @@ body.fj-intl-visible{overflow:hidden}
 #interviews .jd-person>div{min-width:0}
 @media(max-width:660px){#interviews .jd-person{min-height:95px}#interviews #voice-new img{width:32%;max-width:120px}}
 </style>
+<style id="fj-compare-layout">
+#vacancies[open]{position:fixed;top:0;right:0;bottom:0;left:0;margin:auto}
+#vacancies [hidden],#vacancies.show-compare #compareTray{display:none!important}
+#vacancies.show-compare{width:min(65rem,96vw)}
+#vacancies button:disabled{cursor:default;background:#e9eff3;color:#536574;border-color:#cfdae1}
+#vacancies .v-entry{background:white;border:1px solid #c6dae9;border-radius:16px;min-width:0;overflow:hidden}
+#vacancies .v-entry.is-picked{border-color:#0763a4;box-shadow:inset 0 0 0 1px #0763a4}
+#vacancies .v-entry a.vacancy-card{border:0;border-radius:0;padding-bottom:10px;background:transparent}
+#vacancies .v-entry a.vacancy-card:hover strong{text-decoration:underline;text-underline-offset:4px}
+#vacancies .v-entry a.vacancy-card:focus-visible{outline-offset:-4px}
+#vacancies .v-pay{font-size:1.34rem;line-height:1.45;display:block;font-weight:800;color:#a13c00;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#vacancies .v-pay-note{font-size:.9rem;line-height:1.65;color:#43586c;margin-top:3px}
+#vacancies .v-location{font-weight:700;line-height:1.65}
+#vacancies .v-actions,#compareTray,#vacancies .compare-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+#vacancies .v-actions{padding:0 17px 15px}
+#vacancies .v-actions .v-open,#vacancies .cmp-go,#vacancies #compareOpen:not(:disabled){display:inline-flex;align-items:center;justify-content:center;background:#075891;color:white;border-radius:26px;font-weight:700;text-decoration:none;border:1px solid transparent;min-height:44px;padding:8px 16px;line-height:1.5;font-size:1rem;text-align:center}
+#vacancies .v-actions .v-open:hover,#vacancies .cmp-go:hover,#vacancies #compareOpen:not(:disabled):hover{background:#003b70}
+#vacancies .pick-job[aria-pressed=true]{background:#e5f3fd;border-color:#17689b}
+#compareTray{flex:none;position:relative;background:white;border-top:1px solid #c0d6e5;box-shadow:0 -3px 14px #1838550d;padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+#pickCount{font-size:1rem;font-weight:bold;margin-right:auto;color:#164e71}
+#vacancies #compareReset{border:0;background:none;color:#485866;font-size:.9rem;text-decoration:underline;padding-inline:6px}
+#comparePanel{overflow-y:auto;min-height:0;padding:0 20px 22px;overscroll-behavior:contain;line-height:1.65;overflow-wrap:anywhere}
+#vacancies .compare-tools{position:sticky;top:0;z-index:1;background:#f1f7fc;padding:12px 0}
+#compareCaption{font-size:1.2rem;text-align:left;margin:0}
+#vacancies #compareGuide{font-size:.95rem;color:#345b73}
+#vacancies table.cmp-grid{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;background:white;border:1px solid #cadde9;border-radius:14px;overflow:hidden;margin:12px 0;font-size:1rem}
+#vacancies .cmp-grid td,#vacancies .cmp-grid th{text-align:left;vertical-align:top;border:0;border-radius:0;line-height:1.65;white-space:normal;word-break:normal;overflow-wrap:anywhere;padding:12px;font-weight:500;color:#183952;background:white}
+#vacancies .cmp-grid td+td{border-left:1px solid #cbdce4}
+#vacancies .cmp-grid th{color:#094775;background:#e4f1fa;font-size:.94rem;font-weight:800;padding:7px 12px}
+#vacancies .cmp-location,#vacancies .cmp-kind{display:block}
+#vacancies .cmp-grid .v-pay{font-size:1.14rem}
+#vacancies .cmp-kind{color:#476077;font-size:.94rem;margin:4px 0}
+#vacancies .cmp-grid .drop-job{min-height:40px;font-size:.9rem;padding:5px 14px}
+#threeTap .compare-intro{font-weight:700;color:#134f79;font-size:.97rem;text-align:center;margin:12px auto 2px;line-height:1.7}
+@media(max-width:600px){
+ #vacancies .v-actions{padding:0 12px 13px;gap:7px}
+ #vacancies .v-actions button,#vacancies .v-actions .v-open{font-size:.9rem;padding:7px 11px}
+ #vacancies .v-actions .v-open{flex:1}
+ #compareTray{padding:9px 11px calc(9px + env(safe-area-inset-bottom));gap:6px}
+ #pickCount{font-size:.9rem}
+ #vacancies #compareOpen,#vacancies #compareOpen:not(:disabled),#vacancies #compareReturn{font-size:.91rem;padding:7px 12px}
+ #comparePanel{padding:0 9px 18px}
+ #vacancies .cmp-grid td,#vacancies .cmp-grid th{font-size:.9rem;padding:9px 7px}
+ #vacancies .cmp-grid th{padding:6px 9px}
+ #vacancies .cmp-grid .cmp-kind{font-size:.85rem}
+ #vacancies .cmp-grid .v-pay{font-size:1rem}
+ #vacancies .cmp-grid .cmp-go{width:100%;border-radius:10px;padding:6px 2px;font-size:.9rem}
+ #compareCaption{font-size:1.02rem}
+ #vacancies .compare-tools{padding:8px 1px}
+ #vacancies .vacancy-head h2{font-size:1.15rem}
+}
+@media(max-width:370px){
+ #vacancies .v-actions button,#vacancies .v-actions .v-open{padding-inline:7px;font-size:.875rem}
+ #vacancies .cmp-grid td{font-size:.875rem;padding:7px 4px}
+ #vacancies #compareReset{font-size:.85rem;padding-inline:0}
+ #pickCount{font-size:.84rem}
+ #vacancies #compareOpen:not(:disabled){padding:7px 9px}
+}
+@media(max-height:505px){#vacancies .vacancy-head p{display:none}#vacancies .vacancy-head,#compareTray,#vacancies .compare-tools{padding-block:4px}}
+#vacancies .cmp-grid .money{display:inline-block;max-width:100%;vertical-align:top}
+@media(max-width:600px){
+ #vacancies .cmp-grid .unit{display:block;font-size:.88rem}
+ #vacancies .cmp-grid .v-pay{font-size:clamp(.9rem,4vw,1.08rem)}
+}
+</style>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -2105,6 +2170,7 @@ body.fj-intl-visible{overflow:hidden}
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務日数<select id="simpleDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務時間<select id="simpleHours"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
         </div>
+        <p class="compare-intro">検索結果で給与を確認し、気になる求人を3件まで比較できます。</p>
         <p aria-live="polite" id="threeSummary"></p>
         <p class="local-award" id="simpleAward" hidden>中野区中央1丁目の学校給食パートは、短時間勤務を含め、入社お祝い金は一律1万円です（期間限定・当社規定あり）。</p>
         <div class="rc-go"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" id="simpleGo" rel="noopener noreferrer" target="_blank">公式求人サイトで探す</a>
@@ -2164,10 +2230,10 @@ body.fj-intl-visible{overflow:hidden}
 <p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。パートのお祝い金は対象求人に限り一律1万円です。期間限定で、まもなく終了します。対象・支給条件は各求人票でご確認ください。</p>
 </div><div class="searchPanel" id="rcCriteria"><div class="searchIntro"><span class="roundIcon"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg></span><div><strong>希望条件で探す</strong><small>条件は一つから選べます。検索結果から各求人票に進めます。</small></div></div> <div class="searchFields"> <label>気になる仕事<select id="wantedJob"><option value="">すべての仕事</option><option value="school">学校給食（調理・洗浄）</option><option value="nursery">保育園・幼稚園</option><option value="welfare">福祉施設</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務</option><option value="area">本社（巡回・栄養士）</option><option value="sdiet">学校栄養士</option><option value="nutrition">栄養士全般</option><option value="cook">調理・調理補助</option></select></label> <label>希望するエリア<select id="wantedRegion"><option value="">選ばずに全求人を見る</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label> <label>希望する働き方<select id="wantedType"><option value="">まだ決めていない</option><option value="part">パート・アルバイト</option><option value="full">正社員・中途採用</option><option value="contract">契約社員</option><option value="grad27">2027年卒</option><option value="new">新卒採用案内</option><option value="inclusive">障がい者雇用</option></select></label> <label>勤務日数<select id="wantedWeeklyDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
           <label>勤務時間<select id="wantedSchedule"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label> </div><div class="searchSummary" id="searchSummary" role="status">条件を選ぶと、ここに希望が表示されます。</div> <p class="local-award" id="advancedAward" hidden></p><a class="btn btnPrimary searchLink" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" id="goJobSearch" rel="noopener noreferrer" target="_blank">公式採用HPで募集を確認する</a><a id="advanced27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a> <div class="schedule-help"><a id="advancedExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="advancedReset">条件をクリア</button><button type="button" id="advancedClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div><p class="small noticeLite">勤務日数や時間が記載されていない求人は、その条件を外してお探しください。</p><div class="noPrint" style="margin-top:12px;text-align:center"><a class="btn btnSoft" href="#threeTap">求人検索に戻る</a></div></div> <section id="savedConditions" aria-labelledby="savedTitle" class="savedConditions noPrint">
- <div class="miniHeading"><span class="roundedMark" aria-hidden="true">3</span><div><h3 id="savedTitle">気になる条件を、3つまで比較</h3><p>学校給食と保育園給食など、候補を並べて見比べられます。</p></div></div>
+ <div class="miniHeading"><span class="roundedMark" aria-hidden="true">3</span><div><h3 id="savedTitle">希望条件を3つまで保存・比較</h3><p>学校給食と保育園給食など、候補を並べて見比べられます。</p></div></div>
  <div class="savedActions"><button id="saveCondition" type="button" class="btn btnMacaron">今の条件を追加する ＋</button><button id="clearConditions" type="button" class="btn btnSoft">比較をリセット</button></div>
  <div id="savedConditionList" class="savedGrid" aria-live="polite"><p class="small">比較したい条件を選んで「今の条件を追加する」を押してください。</p></div>
- <p class="tinyNote">比較するのは希望条件です。実際の求人3件を自動取得するものではありません。求人の募集状況と給与・勤務条件は必ず公式求人票でご確認ください。</p>
+ <p class="tinyNote">ここでは検索条件を保存できます。募集中の求人を比べるには、検索結果の「比較に追加」を選んでください。</p>
 </section><div class="routeSection noPrint" id="routeCheck">
  <h3>自宅や駅からの通勤時間を調べる</h3><p>求人票に書かれた勤務先の住所や最寄り駅がわかったら、地図で経路を確認できます。</p>
  <div class="routeFields"><label>出発地（駅名など・任意）<input id="routeOrigin" type="text" autocomplete="off" maxlength="80" placeholder="例：両国駅"></label><label>勤務先の住所・最寄り駅 <input id="routeDestination" type="text" autocomplete="off" maxlength="120" placeholder="求人票の所在地を入力"></label></div>
@@ -2762,6 +2828,17 @@ body.fj-intl-visible{overflow:hidden}
     <p class="vacancy-footnote">最新の募集状況・給与・お祝い金の対象条件は、各求人票でご確認ください。</p>
     <a class="vacancy-all" target="_blank" rel="noopener noreferrer" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm">Jobギアで全求人を確認する</a>
   </div>
+  <section id="comparePanel" aria-labelledby="compareCaption" hidden>
+    <div class="compare-tools"><h3 id="compareCaption">求人を比較</h3><button type="button" id="compareReturn">一覧に戻る</button></div>
+    <p id="compareGuide"></p>
+    <table class="cmp-grid" aria-labelledby="compareCaption"><tbody id="jobCompareRows"></tbody></table>
+    <p class="vacancy-footnote">給与や勤務条件の詳細は、応募前に各求人票でご確認ください。</p>
+  </section>
+  <div id="compareTray" hidden>
+    <span id="pickCount" role="status" aria-live="polite"></span>
+    <button type="button" id="compareReset" hidden>全解除</button>
+    <button type="button" id="compareOpen" aria-controls="comparePanel" disabled>比較する</button>
+  </div>
 </dialog>
 <script id="artData" type="application/json">{"art2":"assets/art2-791bfc96.webp","art6":"assets/art6-115830f4.webp","art7":"assets/art7-151da28e.webp","art13":"assets/art13-224e009b.webp","art14":"assets/art14-5aa0fbc3.webp","art15":"assets/art15-f177b5c1.webp","art16":"newgrad/assets/suit.webp","art17":"assets/art17-21982bd0.webp","art18":"assets/art18-7ec09480.webp","art19":"assets/art19-10d04963.webp","art21":"assets/art21-3e4caefc.webp","art22":"assets/art22-a52f27fe.webp","art23":"assets/art23-53881ac6.webp","art24":"assets/art24-74990aac.webp"}</script><script>
 'use strict';
@@ -3093,23 +3170,153 @@ window.FujinoeSearchResolve=function(raw={}){
     link.textContent=n?'該当する求人を見る（'+n+'件）':'該当なし・条件を見直す';
    }catch{} // The search button still works and offers retry and the full list.
  };
+ const tray=$('compareTray'),panel=$('comparePanel'),compare=$('compareOpen'),reset=$('compareReset'),compareBack=$('compareReturn');
+ const selected=new Map(), checks=new Map();
+ const storageKey='fj.search.picks.1';
+ let savedIds=[],listTop=0;
+ try{
+  const ids=JSON.parse(sessionStorage.getItem(storageKey)||'[]');
+  if(Array.isArray(ids))savedIds=[...new Set(ids.filter(x=>typeof x==='string'&&/^[A-Z0-9]{8,24}$/.test(x)))].slice(0,3);
+ }catch{}
+ function savePicks(){
+   savedIds=[...selected.keys()];
+   try{if(savedIds.length)sessionStorage.setItem(storageKey,JSON.stringify(savedIds));else sessionStorage.removeItem(storageKey)}catch{}
+ }
+ function syncPicks(rows){
+   const byId=new Map(rows.map(r=>[r.id,r]));
+   selected.clear();
+   for(const key of savedIds)if(byId.has(key))selected.set(key,byId.get(key));
+   const expired=savedIds.length-selected.size;
+   savePicks();
+   if(expired)status.textContent+='。公開一覧にない求人を比較から外しました（'+expired+'件）。';
+ }
+ function updateBar(){
+  const n=selected.size;
+  tray.hidden=!n&&!checks.size;
+  $('pickCount').textContent=n?'選択中　'+n+' / 3件':'求人を3件まで比較';
+  compare.disabled=n===0;
+  compare.textContent=n===1?'選択を確認':(n?n+'件を比較':'比較する');
+  reset.hidden=!n;
+  for(const [key,b] of checks){
+    const picked=selected.has(key);
+    b.setAttribute('aria-pressed',String(picked));
+    b.disabled=!picked&&n===3;
+    b.textContent=picked?'✓ 比較から外す':b.disabled?'3件選択済み':'＋ 比較に追加';
+    b.closest('.v-entry').classList.toggle('is-picked',picked);
+  }
+ }
+ function toggle(row){
+   if(selected.has(row.id))selected.delete(row.id);
+   else if(selected.size<3)selected.set(row.id,row);
+   savePicks();updateBar();
+ }
+ function leaveCompare(focus=true){
+   const wasActive=!panel.hidden;
+   panel.hidden=true;
+   content.hidden=false;
+   dialog.classList.remove('show-compare');
+   if(wasActive)content.scrollTop=listTop;
+   if(focus)(compare.disabled?closeBtn:compare).focus({preventScroll:true});
+ }
+ function pay(row){
+   const amount=typeof row.salary==='string'?row.salary.trim():'';
+   return amount||'給与は求人票でご確認ください';
+ }
+ function payBlock(parent,row,withNotes=true){
+   const original=pay(row);
+   const pieces=original.match(/^((?:時給|月給|日給|年俸|年収)\s*[0-9０-９,，.．万]+\s*円(?:\s*(?:〜|～|~|から|以上)(?:\s*[0-9０-９,，.．万]+\s*円)?)?)(.*)$/);
+   const major=pieces?pieces[1]:original;
+   const detail=pieces?pieces[2].trim():'';
+   const value=append(parent,'span','','v-pay');
+   if(!withNotes&&pieces){
+     const chunks=major.split(/([0-9０-９,，.．万]+\s*円)/);
+     chunks.forEach((v,i)=>{
+       if(!v)return;
+       if(i%2===1)append(value,'span',v,'money');
+       else if(!i)append(value,'span',v,'unit');
+       else value.append(v);
+     });
+   }else value.textContent=major;
+   if(!detail||!withNotes)return;
+   const note=append(parent,'span',detail,'v-pay-note');
+   if(/(?:\.{3}|…)$/.test(detail))note.textContent='給与の内訳・適用条件は求人票でご確認ください。';
+ }
+ function linkJob(link,row){
+   link.href='https://job-gear.net/fujinoe2/'+row.id+'/MDkyujin_d.htm';
+   link.target='_blank';link.rel='noopener noreferrer';
+ }
+ function openCompare(){
+   const rows=[...selected.values()];
+   if(!rows.length){leaveCompare();return}
+   if(panel.hidden)listTop=content.scrollTop;
+   content.hidden=true;
+   dialog.classList.add('show-compare');
+   panel.hidden=false;
+   $('compareCaption').textContent=rows.length===1?'選択した求人':'求人'+rows.length+'件を比較';
+   $('compareGuide').textContent=rows.length===1?'一覧に戻って、あと2件まで選べます。':'給与・勤務地・勤務時間を同じ行で見比べられます。';
+   const grid=$('jobCompareRows');
+   grid.replaceChildren();
+   const band=(name,render,cls='')=>{
+     const label=append(grid,'tr','','cmp-label');
+     const head=append(label,'th',name);
+     head.colSpan=rows.length;
+     const line=append(grid,'tr','',cls);
+     rows.forEach((row,i)=>render(append(line,'td',''),row,i));
+   };
+   band('勤務先',(cell,row,i)=>{
+     append(cell,'b',row.location,'cmp-location');
+     append(cell,'span',row.employment.join('・'),'cmp-kind');
+     const b=append(cell,'button','外す','drop-job');
+     b.type='button';b.setAttribute('aria-label',row.location+'を比較から外す');
+     b.onclick=()=>{toggle(row);openCompare()};
+   });
+   band('給与',(cell,row)=>payBlock(cell,row,false),'cmp-amount');
+   band('勤務時間・日数',(cell,row)=>{cell.textContent=row.hours});
+   band('職種',(cell,row)=>{cell.textContent=row.role});
+   band('募集内容',(cell,row)=>{cell.textContent=row.title});
+   if(rows.some(row=>row.salary&&!/^(?:時給|月給|日給|年俸|年収)\s*[0-9０-９,，.．万]+\s*円(?:\s*(?:〜|～|~|から|以上)(?:\s*[0-9０-９,，.．万]+\s*円)?)?$/.test(row.salary))){
+    band('給与の内訳・条件',(cell,row)=>{
+     const text=pay(row);
+     cell.textContent=/(?:\.{3}|…)$/.test(text)?'詳しい内訳は求人票をご確認ください。':text;
+    });
+   }
+   band('応募先',(cell,row)=>{
+     const a=append(cell,'a','求人詳細・応募','cmp-go');linkJob(a,row);
+     a.setAttribute('aria-label',row.location+'の求人詳細・応募（別タブ）');
+   });
+   panel.scrollTop=0;
+   compareBack.focus({preventScroll:true});
+ }
+ compare.onclick=openCompare;
+ compareBack.onclick=()=>leaveCompare();
+ reset.onclick=()=>{
+   selected.clear();savePicks();updateBar();
+   if(!panel.hidden)leaveCompare();
+   else closeBtn.focus({preventScroll:true});
+ };
  function draw(row){
-  const link=document.createElement('a');
-  link.className='vacancy-card';
-  link.href='https://job-gear.net/fujinoe2/'+row.id+'/MDkyujin_d.htm';
-  link.target='_blank';link.rel='noopener noreferrer';
-  append(link,'span',row.employment.join('・')+'　'+row.role,'v-kind');
-  append(link,'strong',row.title);
-  append(link,'span','勤務地　'+row.location);
-  append(link,'span',row.hours,'v-hours');
-  append(link,'span','求人詳細・応募へ（別タブ）','v-open');
-  list.append(link);
+   const article=append(list,'article','','v-entry');
+   const link=append(article,'a','','vacancy-card');
+   linkJob(link,row);
+   append(link,'span',row.employment.join('・')+'　'+row.role,'v-kind');
+   append(link,'strong',row.title);
+   payBlock(link,row);
+   append(link,'span','勤務地　'+row.location,'v-location');
+   append(link,'span',row.hours,'v-hours');
+   const actions=append(article,'div','','v-actions');
+   const b=append(actions,'button','＋ 比較に追加','pick-job');
+   b.type='button';b.setAttribute('aria-label',row.location+'の求人を比較対象にする');
+   b.onclick=()=>toggle(row);
+   checks.set(row.id,b);
+   const go=append(actions,'a','求人詳細・応募','v-open');
+   linkJob(go,row);go.setAttribute('aria-label',row.location+'の求人詳細・応募（別タブ）');
  }
  function dismiss(){
   ++generation;clearTimeout(refreshId);
   if(dialog.open && typeof dialog.close==='function')dialog.close();
   dialog.removeAttribute('open');
   document.body.classList.remove('vacancy-open');
+  leaveCompare(false);checks.clear();tray.hidden=true;
   list.replaceChildren();
   if(opener?.isConnected)opener.focus({preventScroll:true});
   opener=null;
@@ -3136,6 +3343,7 @@ window.FujinoeSearchResolve=function(raw={}){
     else{dialog.setAttribute('open','');dialog.classList.add('vacancy-legacy')}
     document.body.classList.add('vacancy-open');
   }
+  leaveCompare(false);checks.clear();tray.hidden=true;
   closeBtn.focus({preventScroll:true});content.scrollTop=0;
   list.replaceChildren();alternatives.replaceChildren();status.textContent='';
   $('vacancyTerms').textContent=c?(vacancyLabels(c).join(' ・ ')||'すべての条件'):'';
@@ -3149,6 +3357,7 @@ window.FujinoeSearchResolve=function(raw={}){
     title.textContent='検索結果　'+matches.length+'件';
     const time=new Date(data.checkedAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
     status.textContent='Jobギア公開一覧　'+time+' 確認';
+    syncPicks(data.jobs);
     if(!matches.length){
       status.textContent+='。条件に合う求人が見つかりませんでした。';
       const trials=[['hours','時間を外す'],['days','日数を外す'],['hours,days','日数・時間を外す'],['region','地域を広げる'],['job','職種を外す'],['employment','雇用形態を外す']];
@@ -3163,6 +3372,7 @@ window.FujinoeSearchResolve=function(raw={}){
       }
       if(data.total)addChoice('条件をすべて外す（'+data.total+'件）',()=>go({},true));
     }else matches.forEach(draw);
+    updateBar();
     // Avoid leaving old results open for long periods without an explicit refresh.
     refreshId=setTimeout(()=>{if(token===generation){status.textContent+='。再検索で最新の一覧を確認できます。';addChoice('再検索',show)}},180000);
   }catch{
@@ -3180,8 +3390,8 @@ window.FujinoeSearchResolve=function(raw={}){
   if(c)go(c);else location.hash=a.hash;
  });
  closeBtn.addEventListener('click',back);
- dialog.addEventListener('cancel',e=>{e.preventDefault();back()});
- dialog.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.showModal){e.preventDefault();back()}});
+ dialog.addEventListener('cancel',e=>{e.preventDefault();if(!panel.hidden)leaveCompare();else back()});
+ dialog.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.showModal){e.preventDefault();if(!panel.hidden)leaveCompare();else back()}});
  window.addEventListener('hashchange',show);
  window.addEventListener('pageshow',e=>{if(e.persisted&&isSearch()){cache=null;show()}});
  if(isSearch())show();
