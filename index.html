@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="19.1"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="19.2"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2123,6 +2123,49 @@ body.fj-intl-visible{overflow:hidden}
 #freshJobs[aria-busy="true"]{display:flex;flex-direction:column}
 #freshJobs[aria-busy="true"] #freshList:empty{order:1;background:repeating-linear-gradient(transparent 0 calc(20% - 1px),#f2e9df calc(20% - 1px) 20%)}
 </style>
+<style id="fj-location-areas">
+#tokyoAreas{text-align:left;margin-top:17px}
+#tokyoAreas .area-label{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px;color:var(--navy);font-size:1rem;line-height:1.65;font-weight:800}
+#tokyoAreas #areaScope{font-size:.91rem;color:#7a462a;font-weight:600;overflow-wrap:anywhere}
+#areaChoices,#areaLinks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin-top:7px}
+#areaChoices button{display:flex;align-items:center;justify-content:center;min-height:48px;flex-wrap:wrap;gap:2px 7px;padding:7px 4px;background:#fffbf6;color:#59311b;font-size:.96rem;line-height:1.4;font-weight:750;letter-spacing:0;border:1px solid #dfc2a5;border-radius:11px;cursor:pointer}
+#areaChoices button span{font-size:.84rem;font-weight:700;color:#a53b00;font-variant-numeric:tabular-nums}
+#areaChoices span:empty{display:none}
+#areaChoices button[aria-pressed=true]{background:#ae4004;color:#fff;border-color:#ae4004}
+#areaChoices button[aria-pressed=true] span{color:white}
+#areaChoices button:focus-visible,#areaLinks a:focus-visible{outline:3px solid #124e7d;outline-offset:2px}
+@media(hover:hover){#areaChoices button:hover,#areaLinks a:hover{box-shadow:inset 0 0 0 1px #b34709}}
+#regions .area-name{color:var(--navy);margin:16px 0 6px;display:block}
+#regions #areaLinks{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px}
+#regions #areaLinks a{display:flex;align-items:flex-start;flex-direction:column;justify-content:flex-start;text-align:left;line-height:1.6;padding:13px;gap:4px;text-decoration:none;border-bottom-width:2px}
+#regions #areaLinks strong{font-size:1.02rem;color:#a43d00}
+#regions #areaLinks span{font-size:.89rem;text-wrap:pretty;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:1060px){#areaChoices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:770px){#regions #areaLinks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ #tokyoAreas .area-label{font-size:15px}
+ #areaChoices{gap:7px}
+ #areaChoices button{flex-direction:column;flex-wrap:nowrap;min-height:54px;padding:6px 1px;font-size:clamp(.82rem,3.65vw,.93rem);gap:1px}
+ #areaChoices button span{font-size:.8rem}
+ #regions #areaLinks a{padding:10px 8px}
+ #regions #areaLinks span{font-size:.83rem}
+}
+@media(max-width:359px){#areaChoices{grid-template-columns:repeat(2,minmax(0,1fr))}#regions #areaLinks{grid-template-columns:1fr}}
+#areaChoices button{word-break:keep-all;line-break:strict}
+@media(min-width:1061px) and (max-width:1320px){
+ #areaChoices button{flex-direction:column;padding:6px 1px;font-size:.92rem}
+}
+@media(min-width:360px) and (max-width:599px){
+ #areaChoices button{font-size:clamp(.8rem,3.45vw,.93rem);letter-spacing:-.02em}
+}
+@media(min-width:360px) and (max-width:381px){
+ #areaChoices{gap:5px}
+ #areaChoices button{font-size:.77rem}
+}
+@media(max-width:600px){
+ #regions #areaLinks strong{font-size:.94rem}
+}
+</style>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -2249,6 +2292,10 @@ body.fj-intl-visible{overflow:hidden}
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務日数<select id="simpleDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務時間<select id="simpleHours"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
         </div>
+        <div id="tokyoAreas" hidden>
+          <div class="area-label"><span id="areaHeading">都内の地区で絞り込む</span><span id="areaScope"></span></div>
+          <div id="areaChoices" role="group" aria-labelledby="areaHeading" aria-describedby="areaScope"></div>
+        </div>
         <p class="compare-intro"><span>検索結果で給与を確認し、</span><span>気になる求人を3件まで比較できます。</span></p>
         <p aria-live="polite" id="threeSummary"></p>
         <p class="local-award" id="simpleAward" hidden>中野区中央1丁目の学校給食パートは、短時間勤務を含め、入社お祝い金は一律1万円です（期間限定・当社規定あり）。</p>
@@ -2314,7 +2361,11 @@ body.fj-intl-visible{overflow:hidden}
 <a href="newgrad/">2028年卒の新卒採用</a>
 <a href="newgrad/#highschool">高校生採用</a>
 <a href="#inclusive">障がい者採用</a></div></div>
-<div class="officialTab hidden" id="regions" role="tabpanel"><details class="wardChooser"><summary>東京都23区｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=tokyoWard_13101">千代田区</a><a href="#vacancies?region=tokyoWard_13104">新宿区</a><a href="#vacancies?region=tokyoWard_13105">文京区</a><a href="#vacancies?region=tokyoWard_13107">墨田区</a><a href="#vacancies?region=tokyoWard_13108">江東区</a><a href="#vacancies?region=tokyoWard_13110">目黒区</a><a href="#vacancies?region=tokyoWard_13111">大田区</a><a href="#vacancies?region=tokyoWard_13112">世田谷区</a><a href="#vacancies?region=tokyoWard_13113">渋谷区</a><a href="#vacancies?region=tokyoWard_13114">中野区</a><a href="#vacancies?region=tokyoWard_13115">杉並区</a><a href="#vacancies?region=tokyoWard_13118">荒川区</a><a href="#vacancies?region=tokyoWard_13119">板橋区</a><a href="#vacancies?region=tokyoWard_13120">練馬区</a><a href="#vacancies?region=tokyoWard_13121">足立区</a><a href="#vacancies?region=tokyoWard_13122">葛飾区</a><a href="#vacancies?region=tokyoWard_13123">江戸川区</a></div></details><details class="wardChooser"><summary>東京都下｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=tokyoCity_kiyose">清瀬市</a><a href="#vacancies?region=tokyoCity_mitaka">三鷹市</a><a href="#vacancies?region=tokyoCity_hino">日野市</a><a href="#vacancies?region=tokyoCity_kokubunji">国分寺市</a></div></details><details class="wardChooser"><summary>神奈川県｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=kanagawaCity_yokohama">横浜市</a><a href="#vacancies?region=kanagawaCity_sagamihara">相模原市</a></div></details><details class="wardChooser"><summary>千葉県｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=chibaCity_ichikawa">市川市</a></div></details><details class="wardChooser"><summary>埼玉県｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=saitamaCity_saitama">さいたま市</a></div></details><p class="small">自治体を選んで、公式採用サイトの求人検索結果を別ページで開きます。募集を終了している場合があります。</p></div>
+<div class="officialTab hidden" id="regions" role="tabpanel">
+<strong class="area-name">東京都の地区から探す</strong>
+<div class="officialLinkGrid" id="areaLinks"></div>
+<strong class="area-name">市区町村から探す</strong>
+<details class="wardChooser"><summary>東京都23区｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=tokyoWard_13101">千代田区</a><a href="#vacancies?region=tokyoWard_13104">新宿区</a><a href="#vacancies?region=tokyoWard_13105">文京区</a><a href="#vacancies?region=tokyoWard_13107">墨田区</a><a href="#vacancies?region=tokyoWard_13108">江東区</a><a href="#vacancies?region=tokyoWard_13110">目黒区</a><a href="#vacancies?region=tokyoWard_13111">大田区</a><a href="#vacancies?region=tokyoWard_13112">世田谷区</a><a href="#vacancies?region=tokyoWard_13113">渋谷区</a><a href="#vacancies?region=tokyoWard_13114">中野区</a><a href="#vacancies?region=tokyoWard_13115">杉並区</a><a href="#vacancies?region=tokyoWard_13118">荒川区</a><a href="#vacancies?region=tokyoWard_13119">板橋区</a><a href="#vacancies?region=tokyoWard_13120">練馬区</a><a href="#vacancies?region=tokyoWard_13121">足立区</a><a href="#vacancies?region=tokyoWard_13122">葛飾区</a><a href="#vacancies?region=tokyoWard_13123">江戸川区</a></div></details><details class="wardChooser"><summary>東京都下｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=tokyoCity_kiyose">清瀬市</a><a href="#vacancies?region=tokyoCity_mitaka">三鷹市</a><a href="#vacancies?region=tokyoCity_hino">日野市</a><a href="#vacancies?region=tokyoCity_kokubunji">国分寺市</a></div></details><details class="wardChooser"><summary>神奈川県｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=kanagawaCity_yokohama">横浜市</a><a href="#vacancies?region=kanagawaCity_sagamihara">相模原市</a></div></details><details class="wardChooser"><summary>千葉県｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=chibaCity_ichikawa">市川市</a></div></details><details class="wardChooser"><summary>埼玉県｜市区町村を選ぶ</summary><div class="officialLinkGrid wardLinkGrid"><a href="#vacancies?region=saitamaCity_saitama">さいたま市</a></div></details><p class="small">地区または市区町村を選ぶと、募集中の求人を確認できます。</p></div>
 <div class="officialTab hidden" id="workplaces" role="tabpanel"><div class="officialLinkGrid">
 <a href="#vacancies?job=school">学校給食</a><a href="#vacancies?job=nursery">保育園・幼稚園</a><a href="#vacancies?job=welfare">福祉施設</a><a href="#vacancies?job=area">本社の仕事</a>
 </div></div>
@@ -3111,6 +3162,80 @@ $('heroQuick').addEventListener('click',e=>{if($('diagnosis').classList.contains
 $('heroFull').addEventListener('click',e=>{if($('diagnosis').classList.contains('hidden'))switchTab('quiz')});
 
 const REGION_TERMS={'tokyoWard_13101': '千代田区', 'tokyoWard_13104': '新宿区', 'tokyoWard_13105': '文京区', 'tokyoWard_13107': '墨田区', 'tokyoWard_13108': '江東区', 'tokyoWard_13110': '目黒区', 'tokyoWard_13111': '大田区', 'tokyoWard_13112': '世田谷区', 'tokyoWard_13113': '渋谷区', 'tokyoWard_13114': '中野区', 'tokyoWard_13115': '杉並区', 'tokyoWard_13118': '荒川区', 'tokyoWard_13119': '板橋区', 'tokyoWard_13120': '練馬区', 'tokyoWard_13121': '足立区', 'tokyoWard_13122': '葛飾区', 'tokyoWard_13123': '江戸川区', 'tokyoCity_kiyose': '清瀬市', 'tokyoCity_mitaka': '三鷹市', 'tokyoCity_hino': '日野市', 'tokyoCity_kokubunji': '国分寺市', 'kanagawaCity_yokohama': '横浜市', 'kanagawaCity_sagamihara': '相模原市', 'chibaCity_ichikawa': '市川市', 'saitamaCity_saitama': 'さいたま市'};
+// 藤江の受託先を近隣の市区でまとめる。判定に使うのは公開求人の勤務地だけ。
+const TOKYO_AREAS={
+ tokyo_south:{label:'東京南部',other:['城南','城南地区','城南エリア'],places:['世田谷区','目黒区','大田区']},
+ tokyo_east:{label:'東京東部',other:['城東','城東地区','城東エリア'],places:['墨田区','江東区','江戸川区']},
+ tokyo_ne:{label:'東京北東部',other:['北東部','東京北東','城北東'],places:['荒川区','足立区','葛飾区']},
+ tokyo_nw:{label:'東京北西部',other:['城北','北西部','城北地区','城北エリア'],places:['板橋区','練馬区']},
+ tokyo_cw:{label:'東京都心・西部',other:['都心・城西','都心','城西','東京都心','東京西部','城西地区','城西エリア'],places:['千代田区','文京区','新宿区','渋谷区','中野区','杉並区']},
+ tokyo_tama:{label:'多摩地区',other:['多摩','多摩地域','多摩エリア','東京都下'],places:['三鷹市','国分寺市','清瀬市','日野市']}
+};
+const tokyoEntries=Object.entries(TOKYO_AREAS);
+const districtWords=new Map();
+const districtForPlace=new Map();
+const locationKey=row=>row.location.normalize('NFKC').replace(/\s+/g,'');
+const inArea=(row,area)=>{
+ const location=locationKey(row);
+ return area.places.some(place=>location.includes(place));
+};
+const districtButtons=new Map();
+const areaOptions=document.createElement('optgroup');
+areaOptions.label='東京都｜地区別';
+for(const [key,area] of tokyoEntries){
+ const names=area.places.join('・');
+ for(const alias of [area.label,...area.other])districtWords.set(alias,key);
+ for(const place of area.places)districtForPlace.set(place,key);
+ REGION_TERMS[key]=area.label;
+ areaOptions.append(new Option(area.label,key));
+ const button=document.createElement('button'),count=document.createElement('span');
+ button.type='button';button.textContent=area.label;button.title=names;
+ button.setAttribute('aria-pressed','false');
+ button.append(count);
+ button.addEventListener('click',()=>{
+    const field=$('simpleRegion');
+    field.value=field.value===key?'':key;
+    field.dispatchEvent(new Event('change',{bubbles:true}));
+ });
+ $('areaChoices').append(button);
+ districtButtons.set(key,{button,count});
+ const link=document.createElement('a'),label=document.createElement('strong'),detail=document.createElement('span');
+ link.href='#vacancies?region='+key;
+ label.textContent=area.label;detail.textContent=names;
+ link.append(label,detail);$('areaLinks').append(link);
+}
+for(const id of ['simpleRegion','wantedRegion']){
+ const field=$(id);
+ field.insertBefore(areaOptions.cloneNode(true),field.querySelector('optgroup'));
+}
+function districtName(key){
+ const area=TOKYO_AREAS[key];
+ return area?area.label+'（'+area.places.join('・')+'）':REGION_TERMS[key];
+}
+function districtHint(c){
+ const keys=new Set([c.region,...(c.q||'').split(' ').map(word=>districtWords.get(word))]);
+ return [...keys].filter(key=>TOKYO_AREAS[key]).map(districtName).join('、');
+}
+function updateAreaChoices(data){
+ const field=$('simpleRegion');
+ $('tokyoAreas').hidden=field.disabled;
+ const raw=Object.fromEntries(new URLSearchParams($('simpleGo').hash.split('?')[1]||''));
+ const conditions=vacancyCriteria(raw);
+ const active=field.disabled?'':field.value;
+ const totals=new Map();
+ if(data&&conditions&&!field.disabled){
+   const noRegion={...conditions,region:''};
+   for(const row of data.jobs){
+     if(!matchesJob(row,noRegion))continue;
+     for(const [key,area] of tokyoEntries)if(inArea(row,area))totals.set(key,(totals.get(key)||0)+1);
+   }
+ }
+ for(const [key,{button,count}] of districtButtons){
+   button.setAttribute('aria-pressed',String(key===active));
+   count.textContent=data&&conditions?(totals.get(key)||0)+'件':'';
+ }
+ $('areaScope').textContent=TOKYO_AREAS[active]?.places.join('・')||'';
+}
 function cleanQuery(value){
   return String(value??'').replace(/[\s\u0000-\u001f\u007f]+/g,' ').trim().slice(0,80);
 }
@@ -3126,7 +3251,10 @@ function keywordMatch(row,q){
     indexedText.set(row,fields.map(v=>searchText(v).replace(/\s+/g,'')).join(' '));
   }
   const words=searchText(q).trim().split(/\s+/);
-  return words.every(word=>indexedText.get(row).includes(word));
+  return words.every(word=>{
+    const area=districtWords.get(word);
+    return area?inArea(row,TOKYO_AREAS[area]):indexedText.get(row).includes(word);
+  });
 }
 function bindKeyword(id,go,update){
   const field=$(id);
@@ -3142,7 +3270,8 @@ function matchesJob(row, {job='', region='', employment='', days='', hours='', q
   const norm = value => String(value || '').normalize('NFKC').replace(/\s+/g, '').replace(/[〜∼～−–—‐-]/g, '~');
   if (region) {
     const name = REGION_TERMS[region];
-    if (!name || !norm(row.location).includes(norm(name))) return false;
+    const area=TOKYO_AREAS[region];
+    if (area ? !inArea(row,area) : !name || !norm(row.location).includes(norm(name))) return false;
   }
 
   const label = norm(row.role) + ' ' + norm(row.title);
@@ -3238,7 +3367,9 @@ function vacancyLabels(c){
 }
 function jobNotice(c){
  const hints=[];
- if(c.q)hints.push('求人名・勤務地・職種・雇用形態・勤務時間・給与から検索しています。');
+ const areas=districtHint(c);
+ if(areas)hints.push('対象地区　'+areas);
+ if(c.q&&!areas)hints.push('求人名・勤務地・職種・雇用形態・勤務時間・給与から検索しています。');
  if(['週4日','週5日'].includes(c.days))hints.push('「週3日から」などの求人も候補に含みます。希望日数は応募時にご相談ください。');
  const definitions={'短時間':'開始から終了まで6時間以内','早番':'朝8時より前に開始','遅番':'15時以降に開始','フルタイム':'正社員、実働7時間以上の記載、または開始から終了まで8時間以上'};
  if(definitions[c.hours])hints.push('「'+c.hours+'」は'+definitions[c.hours]+'の求人を表示します。');
@@ -3328,6 +3459,7 @@ window.FujinoeSearchResolve=function(raw={}){
      append(stamp,'span',checkedTime(data)+' 確認');
    }else stamp.textContent=data?'現在、募集中の求人はありません。':'新着求人を読み込めませんでした。';
    fresh.removeAttribute('aria-busy');
+   updateAreaChoices(data);
  }
  function refreshFresh(){
    if(document.hidden||document.documentElement.classList.contains('opening-graduate-guide'))return;
@@ -3354,6 +3486,7 @@ window.FujinoeSearchResolve=function(raw={}){
  const revisions=new WeakMap();
  window.previewVacancyCount=async link=>{
    const ticket=(revisions.get(link)||0)+1;revisions.set(link,ticket);
+   if(link.id==='simpleGo')updateAreaChoices(cache?.data);
    if(!link.hash.startsWith('#vacancies?')){link.removeAttribute('aria-haspopup');return}
    link.setAttribute('aria-haspopup','dialog');
    const raw=Object.fromEntries(new URLSearchParams(link.hash.split('?')[1]));
@@ -3556,7 +3689,14 @@ window.FujinoeSearchResolve=function(raw={}){
     syncPicks(data.jobs);
     if(!matches.length){
       status.textContent+='。条件に合う求人が見つかりませんでした。';
-      const trials=[['hours','時間を外す'],['days','日数を外す'],['hours,days','日数・時間を外す'],['region','地域を広げる'],['job','職種を外す'],['employment','雇用形態を外す'],['q','キーワードを外す']];
+      // If a single municipality has no results, retain the other filters and offer its district first.
+      const nearby=districtForPlace.get(REGION_TERMS[c.region]);
+      if(nearby){
+        const expanded={...c,region:nearby};
+        const total=data.jobs.filter(row=>matchesJob(row,expanded)).length;
+        if(total)addChoice(REGION_TERMS[nearby]+'に広げる（'+total+'件）',()=>go(expanded,true));
+      }
+      const trials=[['hours','時間を外す'],['days','日数を外す'],['hours,days','日数・時間を外す'],['region','勤務地を外す'],['job','職種を外す'],['employment','雇用形態を外す'],['q','キーワードを外す']];
       let simpleChoice=false;
       for(const [keys,label] of trials){
         if(!keys.split(',').every(k=>c[k]))continue;
