@@ -204,6 +204,34 @@
 @container fj (max-width:420px){
 #fj7 .flangs .fmylong{display:none}
 }
+
+#fj7 .fjoin>div{min-width:0}
+#fj7 .faccess{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"place trains" "map trains";gap:15px 26px;align-items:center;margin:14px 0 20px;padding:20px 24px;background:#fff;border:1px solid #eddcbf;border-radius:16px;font-size:1rem;line-height:1.65;scroll-margin-top:20px}
+#fj7 .fplace{grid-area:place}
+#fj7 .fplace h4{margin:0 0 5px;color:var(--navy);font-size:1.125rem;line-height:1.6;font-weight:800}
+#fj7 .faddress span{display:inline-block;max-width:100%}
+#fj7 .fpostal{margin-bottom:5px}
+#fj7[lang="ja"] .fpostal{display:none}
+#fj7:not([lang="ja"]) .faddress{color:#486071;font-size:.93rem}
+#fj7 .ftrains{grid-area:trains;list-style:none;padding:0;margin:0;border-left:1px solid #d4e3eb;padding-left:25px;text-wrap:pretty;line-break:strict}
+#fj7 .ftrains li{margin:0;padding:0}
+#fj7 .ftrains li+li{border-top:1px solid #d4e3eb;margin-top:12px;padding-top:12px}
+#fj7 .ftrains strong{display:block;color:#96400e;font-weight:800}
+#fj7 .faccess .fmap{grid-area:map;justify-self:start;display:inline-flex;align-items:center;justify-content:center;max-width:100%;gap:8px;min-height:46px;padding:10px 18px;border-radius:24px;background:#135687;color:#fff;text-decoration:none;text-align:center;line-height:1.5}
+#fj7 .faccess .fmap:hover{background:var(--navy)}
+#fj7 .faccess .fmap svg{width:20px;height:20px;float:none;margin:0}
+#fj7[lang="my"] .faccess,#fj7[lang="my"] .fmap{line-height:2}
+@container fj (max-width:900px){
+ #fj7 .faccess{grid-template-columns:minmax(0,1fr);grid-template-areas:"place" "trains" "map";padding:17px;gap:14px}
+ #fj7 .ftrains{border-left:0;padding-left:0;padding-top:13px;border-top:1px solid #d4e3eb}
+ #fj7 .ftrains li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 12px}
+ #fj7 .faccess .fmap{justify-self:stretch;padding-inline:12px}
+}
+@container fj (max-width:450px){
+ #fj7 .faccess{margin-inline:-6px;padding:15px}
+ #fj7 .ftrains li{display:block}
+ #fj7 .faccess .fmap{font-size:.96rem;padding-inline:8px;gap:6px}
+}
 </style>
 <div class="fwrap ftop">
   <a target="_blank" rel="noopener noreferrer" href="https://www.fujinoe.com/"><img src="../assets/brand/fujinoe-20261229.webp" alt="株式会社藤江 Fujinoe" width="188" height="61"></a>
@@ -271,7 +299,23 @@
   </details>
   <div class="fjoin">
     <svg width="52" height="52" viewBox="0 0 56 56" fill="none" stroke="#123d61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="37" height="44" rx="5" fill="white"/><rect x="18" y="3" width="17" height="9" rx="3" fill="#ffdb91"/><path d="m14 21 2 2 5-6m-7 14 2 2 5-6m4-6h12m-12 10h5M14 41h10"/><circle cx="41" cy="40" r="12" fill="#b8e2f1"/><path d="m35 40 4 4 8-9"/></svg>
-    <div><h3 data-f="40">Before you can join</h3><p data-f="44">Interviews take place in person at Fujinoe’s head office.</p><p data-f="41">Everyone, including full-time and part-time staff, must attend the pre-employment seminar. Only those who pass the handwashing test can join Fujinoe.</p><p data-f="42">We apply the same hiring standards and procedures to international and Japanese applicants.</p></div>
+    <div><h3 data-f="40">Before you can join</h3><p data-f="44">Interviews take place in person at Fujinoe’s head office.</p>
+      <section class="faccess" id="interview-location" aria-labelledby="fj-office">
+        <div class="fplace">
+          <h4 id="fj-office" data-f="45">Fujinoe Head Office</h4>
+          <div class="fpostal" lang="en">Fujinoe Bldg., 8F, 1-10-7 Ryogoku, Sumida-ku, Tokyo 130-0026</div>
+          <div class="faddress" lang="ja"><span>〒130-0026</span> <span>東京都墨田区両国1-10-7</span> <span>ふじのえビル8階</span></div>
+        </div>
+        <ul class="ftrains">
+          <li><span data-f="46">JR Sōbu Line · Ryōgoku Station (West Exit)</span><strong data-f="47">5 min on foot</strong></li>
+          <li><span data-f="48">Toei Ōedo Line · Ryōgoku Station</span><strong data-f="49">10 min on foot</strong></li>
+        </ul>
+        <a class="fmap" href="https://maps.app.goo.gl/s7L7WXi83Ba78wZV8" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          <span data-f="50">Open in Google Maps</span><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg>
+        </a>
+      </section>
+      <p data-f="41">Everyone, including full-time and part-time staff, must attend the pre-employment seminar. Only those who pass the handwashing test can join Fujinoe.</p><p data-f="42">We apply the same hiring standards and procedures to international and Japanese applicants.</p></div>
   </div>
 </div>
 <div class="fsafe">
@@ -352,7 +396,13 @@
     "Everyone, including full-time and part-time staff, must attend the pre-employment seminar. Only those who pass the handwashing test can join Fujinoe.",
     "We apply the same hiring standards and procedures to international and Japanese applicants.",
     "Welcoming our Specified Skilled Workers",
-    "Interviews take place in person at Fujinoe’s head office."
+    "Interviews take place in person at Fujinoe’s head office.",
+    "Fujinoe Head Office",
+    "JR Sōbu Line · Ryōgoku Station (West Exit)",
+    "5 min on foot",
+    "Toei Ōedo Line · Ryōgoku Station",
+    "10 min on foot",
+    "Open in Google Maps"
   ],
   "th": [
     "สำหรับผู้สมัครจากต่างประเทศ",
@@ -399,7 +449,13 @@
     "ทั้งพนักงานประจำและพนักงานพาร์ตไทม์ต้องเข้าร่วมสัมมนาก่อนเริ่มงานทุกคน เฉพาะผู้ที่สอบผ่านการทดสอบการล้างมือเท่านั้นจึงจะเข้าทำงานกับฟูจิโนเอะได้",
     "เกณฑ์การคัดเลือกและขั้นตอนทั้งหมดก่อนเข้าทำงานเหมือนกับผู้สมัครชาวญี่ปุ่นทุกประการ",
     "รายงานการต้อนรับแรงงานทักษะเฉพาะทาง",
-    "การสัมภาษณ์งานจะจัดขึ้นแบบพบหน้ากันที่สำนักงานใหญ่ของฟูจิโนเอะ"
+    "การสัมภาษณ์งานจะจัดขึ้นแบบพบหน้ากันที่สำนักงานใหญ่ของฟูจิโนเอะ",
+    "สำนักงานใหญ่ของฟูจิโนเอะ",
+    "สาย JR โซบุ สถานีเรียวโกกุ (Ryōgoku) ทางออกฝั่งตะวันตก",
+    "เดินประมาณ 5 นาที",
+    "รถไฟใต้ดินโทเอ สายโอเอโดะ สถานีเรียวโกกุ (Ryōgoku)",
+    "เดินประมาณ 10 นาที",
+    "เปิดใน Google Maps"
   ],
   "my": [
     "နိုင်ငံခြားမှ လာရောက်အလုပ်လျှောက်သူများအတွက်",
@@ -446,7 +502,13 @@
     "အချိန်ပြည့်ဝန်ထမ်းရော အချိန်ပိုင်းဝန်ထမ်းပါ အလုပ်မဝင်ခင် ကြိုတင်ဆွေးနွေးသင်တန်းကို မဖြစ်မနေ တက်ရပါမယ်။ လက်ဆေးစစ်ဆေးမှုကို အောင်မြင်သူတွေသာ ဖူဂျီနိုအဲမှာ အလုပ်ဝင်နိုင်ပါတယ်။",
     "အလုပ်ခန့်အပ်ရေး စံသတ်မှတ်ချက်တွေနဲ့ အလုပ်ဝင်တဲ့အထိ လုပ်ဆောင်ရတဲ့ အဆင့်အားလုံးဟာ ဂျပန်လူမျိုး လျှောက်ထားသူတွေနဲ့ အတူတူပါပဲ။",
     "သတ်မှတ်ကျွမ်းကျင်လုပ်သားများကို ကြိုဆိုလက်ခံခဲ့ပုံ",
-    "အလုပ်အင်တာဗျူးကို ဖူဂျီနိုအဲ ရုံးချုပ်မှာ လူချင်းတွေ့ပြီး ပြုလုပ်ပါမယ်။"
+    "အလုပ်အင်တာဗျူးကို ဖူဂျီနိုအဲ ရုံးချုပ်မှာ လူချင်းတွေ့ပြီး ပြုလုပ်ပါမယ်။",
+    "ဖူဂျီနိုအဲ ရုံးချုပ်",
+    "JR ဆိုဘုလိုင်း ရိုးဂိုကုဘူတာ (Ryōgoku) အနောက်ဘက်အပေါက်",
+    "လမ်းလျှောက်လျှင် ၅ မိနစ်ခန့်",
+    "တိုအဲအိ အိုးအဲဒိုလိုင်း ရိုးဂိုကုဘူတာ (Ryōgoku)",
+    "လမ်းလျှောက်လျှင် ၁၀ မိနစ်ခန့်",
+    "Google Maps တွင် ဖွင့်ရန်"
   ],
   "id": [
     "Untuk pelamar dari luar Jepang",
@@ -493,7 +555,13 @@
     "Semua calon karyawan, baik penuh waktu maupun paruh waktu, wajib mengikuti seminar sebelum mulai bekerja. Hanya peserta yang lulus tes cuci tangan yang dapat bergabung dengan Fujinoe.",
     "Seluruh kriteria seleksi dan prosedur penerimaan sama dengan yang berlaku bagi pelamar Jepang.",
     "Kisah penyambutan pekerja berketerampilan spesifik",
-    "Wawancara kerja dilakukan secara tatap muka di kantor pusat Fujinoe."
+    "Wawancara kerja dilakukan secara tatap muka di kantor pusat Fujinoe.",
+    "Kantor pusat Fujinoe",
+    "Jalur JR Sōbu · Stasiun Ryōgoku (Pintu Barat)",
+    "Sekitar 5 menit berjalan kaki",
+    "Jalur Toei Ōedo · Stasiun Ryōgoku",
+    "Sekitar 10 menit berjalan kaki",
+    "Buka di Google Maps"
   ],
   "zh-Hans": [
     "面向来自海外的求职者",
@@ -540,7 +608,13 @@
     "无论是全职还是兼职，都必须参加入职前的培训会。只有通过洗手测试，才能入职藤江。",
     "所有录用标准和入职流程均与日本应聘者相同。",
     "特定技能人才接收报告",
-    "面试在藤江总部以面对面的方式进行。"
+    "面试在藤江总部以面对面的方式进行。",
+    "藤江总部",
+    "JR总武线「两国站」西口",
+    "步行约5分钟",
+    "都营大江户线「两国站」",
+    "步行约10分钟",
+    "在 Google 地图中打开"
   ],
   "ko": [
     "외국 출신 지원자분께",
@@ -587,7 +661,13 @@
     "정규직과 파트타임 모두 입사 전 사전 세미나에 반드시 참석해야 합니다. 손 씻기 테스트에 합격한 분만 입사할 수 있습니다.",
     "채용 기준과 입사까지의 모든 절차는 일본인 지원자와 동일합니다.",
     "특정기능 인재를 맞이한 이야기",
-    "면접은 후지노에 본사에서 대면으로 진행합니다."
+    "면접은 후지노에 본사에서 대면으로 진행합니다.",
+    "후지노에 본사",
+    "JR 소부선 료고쿠역 서쪽 출구",
+    "도보 약 5분",
+    "도에이 오에도선 료고쿠역",
+    "도보 약 10분",
+    "Google 지도에서 열기"
   ],
   "zh-Hant-TW": [
     "給來自海外的求職者",
@@ -634,7 +714,13 @@
     "不論是正職或兼職人員，都必須參加到職前說明會。只有通過洗手測驗，才能正式到職。",
     "所有甄選標準和到職手續都與日本籍應徵者相同。",
     "特定技能人才接待紀實",
-    "面試採面對面方式，地點在藤江總公司。"
+    "面試採面對面方式，地點在藤江總公司。",
+    "藤江總公司",
+    "JR總武線「兩國站」西口",
+    "步行約5分鐘",
+    "都營大江戶線「兩國站」",
+    "步行約10分鐘",
+    "在 Google 地圖中開啟"
   ],
   "ja": [
     "外国出身の方へ",
@@ -681,7 +767,13 @@
     "正社員も|パートも、|入社前に|必ず|事前セミナーに|参加します。|手洗いテストに|合格した方だけが|入社できます。",
     "採用基準も|入社までの|手続きも、|日本人と|すべて同じです。",
     "特定技能人材 |受け入れレポート",
-    "面接は|藤江本社で|対面で行います。"
+    "面接は|藤江本社で|対面で行います。",
+    "株式会社藤江 本社",
+    "JR総武線|「両国駅」西口",
+    "徒歩約5分",
+    "都営大江戸線|「両国駅」",
+    "徒歩約10分",
+    "Google マップで開く"
   ]
 };
   const buttons=box.querySelectorAll('.flangs button');
