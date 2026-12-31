@@ -1921,6 +1921,41 @@ body.vacancy-open { overflow:hidden }
  #vacancies #vacancyClose{padding:8px 12px}
 }
 </style>
+<style id="international-applicant-style">
+#threeTap .fj-intl-entry{display:flex;align-items:center;justify-content:center;gap:12px;width:fit-content;max-width:100%;min-height:48px;margin:-6px auto 18px;padding:10px 21px;color:#104e80;background:#fff;border:1px solid #b4ccdf;border-radius:30px;font-size:1rem;line-height:1.45;text-decoration:none;letter-spacing:normal;box-shadow:0 2px 6px #15496908}
+#threeTap .fj-intl-entry:hover,#threeTap .fj-intl-entry:focus-visible{background:#edf7ff;border-color:#135887}
+#threeTap .fj-intl-entry svg{flex:none}
+#threeTap .fj-intl-text{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+#threeTap .fj-intl-text strong{font-size:1.035rem;color:#114972;font-weight:750}
+#threeTap .fj-intl-text span{font-size:.92rem;font-weight:650}
+#threeTap .fj-intl-count{display:inline-block;font-size:.875rem;font-weight:bold;color:#99410e;background:#fff0d8;border-radius:1rem;padding:3px 10px;white-space:nowrap}
+@media(max-width:640px){
+ #threeTap .fj-intl-entry{width:100%;gap:8px;padding:9px 10px;margin:-6px auto 14px;border-radius:17px;flex-wrap:wrap}
+ #threeTap .fj-intl-text{display:contents}
+ #threeTap .fj-intl-text strong{font-size:1rem}
+ #threeTap .fj-intl-text span{font-size:.875rem}
+ #threeTap .fj-intl-entry svg{width:20px;height:20px}
+}
+@media(max-width:500px){
+ #threeTap .fj-intl-entry{display:grid;grid-template-columns:auto auto auto;gap:4px 8px}
+ #threeTap .fj-intl-entry svg{grid-row:1;grid-column:1}
+ #threeTap .fj-intl-text strong{grid-row:1;grid-column:2/4;justify-self:center}
+ #threeTap .fj-intl-text span{grid-row:2;grid-column:1/3;justify-self:end}
+ #threeTap .fj-intl-count{grid-row:2;grid-column:3;justify-self:start;font-size:.875rem;padding:1px 7px}
+}
+body.fj-intl-visible{overflow:hidden}
+#fjIntlDialog{padding:0;border:0;border-radius:22px;box-shadow:0 20px 78px #142c4859;margin:auto;width:min(1280px,96vw);height:93vh;height:93dvh;max-width:100%;max-height:100%;background:white;overflow:hidden;overscroll-behavior:contain}
+#fjIntlDialog:not([open]){display:none}
+#fjIntlDialog[open]{display:flex;flex-direction:column}
+#fjIntlDialog::backdrop{background:#0d2b48a6}
+#fjIntlDialog .fj-intl-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;padding:5px 18px;background:#123d61;color:white;line-height:1.4}
+#fjIntlDialog .fj-intl-bar a,#fjIntlDialog .fj-intl-bar button{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:700 .94rem/1.4 system-ui,sans-serif;background:none;border:0;border-radius:6px;text-decoration:none;color:white;padding:6px}
+#fjIntlDialog .fj-intl-bar :is(a,button):hover{text-decoration:underline;text-underline-offset:4px}
+#fjIntlDialog .fj-intl-bar span{font-size:1.45rem;font-weight:400;line-height:1}
+#fjIntlDialog .fj-intl-bar small{color:inherit;font-size:.875rem}
+#fjIntlDialog iframe{width:100%;height:100%;flex:1;min-height:0;border:none;display:block}
+@media(max-width:760px){#fjIntlDialog{width:100%;height:100vh;height:100dvh;max-height:100dvh;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}#fjIntlDialog .fj-intl-bar{padding:calc(3px + env(safe-area-inset-top)) 8px 3px}}
+</style>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -1996,6 +2031,7 @@ body.vacancy-open { overflow:hidden }
 <a href="#training"><span>研修制度</span></a>
 <a href="#benefits"><span>福利厚生</span></a>
 <a href="#inclusive"><span>障がい者採用</span></a>
+<a href="international/" hreflang="en" data-international-guide><span><b lang="en">International</b> ／ 外国出身の方へ</span></a>
 <a href="#applyFlow"><span>応募の流れ</span></a>
 <a href="#threeTap"><span>求人検索</span></a>
 </div></div>
@@ -2033,6 +2069,11 @@ body.vacancy-open { overflow:hidden }
   <div class="rc-tint noPrint">
     <section id="threeTap" aria-labelledby="threeHeading" class="rc-shell rc-block">
       <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">募集中の求人を探す</h2><p class="part-bonus" id="partBonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong>。</span><span>期間限定で、まもなく終了します。</span></p></div>
+      <a id="internationalGuide" class="fj-intl-entry" href="international/" hreflang="en" data-international-guide>
+        <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg>
+        <span class="fj-intl-text"><strong lang="en">For international applicants</strong><span>外国出身の方へ</span></span>
+        <span class="fj-intl-count" lang="en">8 languages</span>
+      </a>
       <div class="rc-finder">
         <div class="rc-fields">
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>勤務地<select id="simpleRegion"><option value="">すべての地域</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label>
@@ -4344,6 +4385,53 @@ if(Date.now()>=Date.parse('2027-02-01T00:00:00+09:00')){
  for(let el=film?.parentElement;el;el=el.parentElement){
   if(el.tagName==='DETAILS')el.addEventListener('toggle',()=>{if(!el.open)film.pause()});
  }
+})();
+</script>
+<dialog id="fjIntlDialog" lang="en" aria-label="For international applicants" closedby="any">
+  <div class="fj-intl-bar">
+    <a href="international/" target="_blank" rel="noopener" hreflang="en">Open full page</a>
+    <button type="button" autofocus><span aria-hidden="true">×</span> Close <small lang="ja">閉じる</small></button>
+  </div>
+</dialog>
+<script id="international-applicant-view">
+(()=>{
+  const dialog=document.getElementById('fjIntlDialog');
+  if (typeof dialog.showModal!=='function') return;
+  const close=()=>dialog.close();
+  const entry=document.getElementById('internationalGuide');
+  const control=dialog.querySelector('button');
+  let frame;
+  control.addEventListener('click',close);
+  dialog.addEventListener('close',()=>{
+    document.body.classList.remove('fj-intl-visible');
+    if(frame){frame.remove(); frame=null;}
+  });
+  document.querySelectorAll('a[data-international-guide]').forEach(link=>{
+    link.setAttribute('aria-haspopup','dialog');
+    link.addEventListener('click',event=>{
+      if(event.defaultPrevented || event.button!==0 || event.altKey || event.shiftKey || event.ctrlKey || event.metaKey || dialog.open) return;
+      event.preventDefault();
+      frame=document.createElement('iframe');
+      frame.title='Fujinoe school lunch jobs and application requirements';
+      frame.src=link.href;
+      frame.addEventListener('load',()=>{
+        const doc=frame?.contentDocument;
+        if(!doc) return;
+        doc.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close()}});
+        doc.querySelectorAll('a.fjobs').forEach(a=>a.addEventListener('click',e=>{
+          if(e.ctrlKey || e.altKey || e.shiftKey || e.metaKey) return;
+          e.preventDefault();
+          close();
+          entry.closest('section').scrollIntoView({block:'start',behavior:'instant'});
+          document.getElementById('simpleRegion')?.focus({preventScroll:true});
+        }));
+      });
+      dialog.appendChild(frame);
+      dialog.showModal();
+      document.body.classList.add('fj-intl-visible');
+      control.focus({preventScroll:true});
+    });
+  });
 })();
 </script>
 </body>
