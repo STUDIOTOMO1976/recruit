@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.4.2"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.4.3"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2487,6 +2487,14 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap .fj-search-board h2,#threeTap .fj-search-board .part-bonus{color:var(--chalk)}
 #threeTap .fj-search-board .part-bonus{margin-top:7px}
 #threeTap .fj-search-board .part-bonus strong{color:var(--chalk-yellow)}
+#threeTap .fj-search-board .part-bonus,#recruit-main .fj-entry-gift{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:.48em;row-gap:2px;line-height:1.65}
+#recruit-main .fj-entry-gift{font-size:clamp(.88rem,1.4vw,1rem);margin:7px auto 0;color:var(--chalk,var(--ink))}
+#recruit-main .fj-entry-gift strong{color:var(--chalk-yellow,var(--deep));font-weight:800}
+#recruit-main .fj-offer-until{display:inline-block;color:var(--chalk-yellow,var(--deep));font-size:.87em;line-height:1.55;font-weight:750;padding:.08em .68em;border:1px solid currentColor;border-radius:99px;white-space:nowrap}
+#threeTap .fj-both-offers{margin:8px auto 0;line-height:1.5}
+#applyNow .fj-entry-gift{justify-content:flex-start;margin:12px 0 4px}
+#applyNow .fj-entry-gift+p{font-size:.9rem;color:#604636;margin:5px 0 0;line-height:1.7}
+@media(max-width:720px){#applyNow .fj-entry-gift{justify-content:center;margin:10px auto 6px}#applyNow .fj-entry-gift+p{margin:4px auto}#threeTap .fj-search-board .fj-entry-gift{font-size:.88rem}}
 #threeTap .fj-search-board .rc-finder{background:none;box-shadow:none;padding:0 clamp(20px,2.6vw,35px) 27px}
 #threeTap .rc-finder .query-heading,#threeTap .rc-finder .rc-fields label,
 #threeTap .rc-finder #threeSummary,#threeTap .rc-finder #rcReset,
@@ -2770,7 +2778,8 @@ body.fj-intl-visible{overflow:hidden}
   <div class="rc-tint noPrint">
     <section id="threeTap" aria-labelledby="threeHeading" class="rc-shell rc-block">
       <div class="fj-search-board">
-      <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">募集中の求人を探す</h2><p class="part-bonus" id="partBonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong>。</span><span>期間限定・終了日は未定です。</span></p></div>
+      <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">募集中の求人を探す</h2><div class="fj-both-offers"><span class="fj-offer-until">期間限定・終了間近</span></div><p class="part-bonus" id="partBonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong></span></p>
+        <p class="fj-entry-gift"><span><span aria-hidden="true">🎁</span> ホームページからのエントリーで</span><strong>キーホルダーをプレゼント</strong></p></div>
       <div class="rc-finder" role="search" aria-label="募集中の求人を探す">
         <div class="job-query">
           <label class="query-heading" for="simpleKeyword"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>フリーワード検索<small aria-hidden="true">スペースで複数指定</small></label>
@@ -2810,7 +2819,7 @@ body.fj-intl-visible{overflow:hidden}
           </details>
         </details>
         <p aria-live="polite" id="threeSummary"></p>
-        <p class="local-award" id="simpleAward" hidden>中野区中央1丁目の学校給食パートでは、短時間勤務を含む対象求人で入社お祝い金が一律1万円です（期間限定・当社規定あり）。終了日は未定です。</p>
+        <p class="local-award" id="simpleAward" hidden>【期間限定・終了間近】中野区中央1丁目の学校給食パートは、短時間勤務を含む対象求人で入社お祝い金が一律1万円です（当社規定あり）。</p>
         <div class="rc-go"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" id="simpleGo" rel="noopener noreferrer" target="_blank">公式求人サイトで探す</a>
         <button type="button" id="rcReset">条件をクリア</button></div>
         <p class="compare-intro" id="simpleCompareHint">検索結果で求人を3件まで比較できます。</p>
@@ -2873,7 +2882,7 @@ body.fj-intl-visible{overflow:hidden}
 <div class="officialTab hidden" id="workplaces" role="tabpanel"><div class="officialLinkGrid">
 <a href="#vacancies?job=school">学校給食</a><a href="#vacancies?job=nursery">保育園・幼稚園</a><a href="#vacancies?job=welfare">福祉施設</a><a href="#vacancies?job=area">本社の仕事</a>
 </div></div>
-<p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。パートのお祝い金は対象求人に限り一律1万円です。期間限定で、終了日は未定です。支給条件は各求人票でご確認ください。</p>
+<p class="small">求人は募集枠・募集期間が限定されており、予告なく終了する場合があります。パートのお祝い金は、対象求人に限り一律1万円です（期間限定・終了間近）。支給条件は各求人票でご確認ください。</p>
 </div><div class="searchPanel" id="rcCriteria"><div class="searchIntro"><span class="roundIcon"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg></span><div><strong>希望条件で探す</strong><small>条件は一つから選べます。検索結果から各求人票に進めます。</small></div></div><div class="job-query">
           <label class="query-heading" for="wantedKeyword"><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>フリーワード検索<small aria-hidden="true">スペースで複数指定</small></label>
           <input id="wantedKeyword" type="search" maxlength="80" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="例：氷川台駅　パート　14時30分" aria-describedby="wantedKeywordHint">
@@ -3573,7 +3582,7 @@ body.fj-intl-visible{overflow:hidden}
 <details><summary>履歴書はいつ必要ですか？</summary><p>応募時の必要書類は求人ごとに異なります。面接には写真付きの履歴書をお持ちください。手書き・パソコン・スマートフォンで作れます。<a href="#resume" data-resume-link="1">かんたん履歴書を作る</a></p></details>
 <details><summary>パートの面接はオンラインで受けられますか？</summary><p>全営業所でWeb面接に対応しています。二次面接は本社でお願いする場合があります。</p></details>
 <details><summary>応募後、いつ連絡が来ますか？</summary><p>原則、翌営業日までに最初のご連絡をします。<a href="#selectionTiming">合否の連絡時期を見る</a></p></details>
-<details><summary>パートのお祝い金の金額と期間は？</summary><p>対象のパート求人は一律1万円です。期間限定で、終了日は未定です。対象と支給条件は応募前に求人票でご確認ください。<a href="tel:0356255811">人事部に問い合わせる</a></p></details>
+<details><summary>パートのお祝い金の金額と期間は？</summary><p>対象のパート求人は一律1万円です。期間限定で、まもなく終了します。対象と支給条件は応募前に求人票でご確認ください。<a href="tel:0356255811">人事部に問い合わせる</a></p></details>
 </div>
 <a class="btn btnSoft full" href="tel:0356255811">採用担当に電話で相談　03-5625-5811</a>
 <p class="tinyNote">電話受付：平日9:00〜17:00</p>
@@ -3583,6 +3592,7 @@ body.fj-intl-visible{overflow:hidden}
     <div id="applyNow" class="rc-shell">
       <img src="assets/art7-151da28e.webp" alt="しろっぷ" width="510" height="499" loading="lazy">
       <div><h2 id="applyTitle">一緒に、給食をつくりませんか。</h2>
+      <p class="fj-entry-gift"><span class="fj-offer-until">期間限定・終了間近</span><span><span aria-hidden="true">🎁</span> ホームページからのエントリーで</span><strong>キーホルダーをプレゼント</strong></p>
       <p>公式求人サイトで応募できます。<wbr>履歴書の作成だけでは応募は完了しません。</p>
       <div class="rc-cta"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank"><svg class="rc-ico" aria-hidden="true"><use href="#fj-external"/></svg>求人を見て応募する</a>
       <button class="rc-pill rc-alt" id="applyResume" type="button"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pen"/></svg>履歴書を作る</button></div></div>
