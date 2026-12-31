@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="20.0"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="20.2"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2215,6 +2215,55 @@ body.fj-intl-visible{overflow:hidden}
 @media(max-width:419px){.place-groups fieldset>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <style id="fj-workstyle">
+#threeTap .fj-part .fj-social-info{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;color:#075891;font-size:.95rem;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+#threeTap .fj-feature{margin:12px 0 24px;padding:0;border:1px solid #c2d8e8;border-radius:20px;background:#f2f8fc;color:#173d58;overflow:hidden;scroll-margin-top:calc(var(--head,90px) + 18px)}
+#threeTap .fj-feature>summary{display:grid;grid-template-columns:minmax(190px,37%) 1fr auto;align-items:center;gap:clamp(15px,3vw,34px);padding:0 clamp(16px,2.8vw,38px) 0 0;list-style:none;cursor:pointer;color:#0a456d;line-height:1.55}
+#threeTap .fj-feature summary::-webkit-details-marker{display:none}
+#threeTap .fj-feature>summary:focus-visible{outline:3px solid #bc4c0a;outline-offset:-4px}
+#threeTap .fj-feature>summary:hover{background:#e6f3fb}
+#threeTap .fj-feature img{display:block;max-width:100%;width:100%;height:auto;object-fit:contain;padding:0;margin:0;border:0;border-radius:0}
+#threeTap .fj-feature .fj-newslabel{display:grid;gap:7px;padding:15px 0;text-align:left}
+#threeTap .fj-newslabel small{font-size:.94rem;color:#9d430c;font-weight:800}
+#threeTap .fj-newslabel strong{font-size:clamp(1.22rem,2.25vw,1.86rem);font-weight:850;color:#0b406b;line-height:1.45;letter-spacing:.01em}
+#threeTap .fj-feature .fj-read{font-size:1rem;color:#075891;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+#threeTap .fj-feature:not([open]) .fj-read span:last-child,#threeTap .fj-feature[open] .fj-read span:first-child{display:none}
+#threeTap .fj-plus{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#075891;color:white;position:relative}
+#threeTap .fj-plus:before,#threeTap .fj-plus:after{content:'';width:20px;height:3px;border-radius:2px;background:currentColor;position:absolute}
+#threeTap .fj-plus:after{transform:rotate(90deg)}
+#threeTap .fj-feature[open] .fj-plus:after{display:none}
+#threeTap .fj-featurebody{padding:clamp(16px,3.2vw,38px);background:#fff;border-top:1px solid #c2d8e8;line-height:1.8;text-align:left;overflow-wrap:anywhere;line-break:strict}
+#threeTap .fj-featurebody :is(p,li){font-size:1rem;white-space:pre-line;line-height:1.95;color:#193c55;margin:0 0 12px}
+#threeTap .fj-featurebody h4{font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.55;text-wrap:balance;color:#083e6a}
+#threeTap .fj-featurebody h5{margin:22px 0 10px;font-size:1.15rem;color:#075891}
+#threeTap .fj-featurebody ul{margin:0 0 12px;padding-left:1.4em;list-style:disc}
+#threeTap .fj-featurebody li{list-style:disc}
+#threeTap .fj-featurebody .fj-newsdate,#threeTap .fj-featurebody .fj-citation{color:#496074;font-size:.9rem}
+#threeTap .fj-report-images{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px;margin:18px auto}
+#threeTap .fj-report-images img{border-radius:10px}
+#threeTap .fj-featurebody button{font:inherit;cursor:pointer;display:block;padding:9px 22px;border:1px solid #82b1d0;min-height:46px;font-weight:750;border-radius:28px;color:#075891;background:white;margin:16px auto 0}
+#threeTap .fj-featurebody button:hover{background:#eaf5ff}
+#threeTap #fj-press h4,#threeTap #partGuide h4{line-break:strict;word-break:normal;overflow-wrap:normal;text-wrap:balance}
+#vacancies .fj-ins-help{display:inline-block;color:#075891;font-weight:700;margin:0 4px;text-decoration:underline}
+@media(max-width:650px){
+ #threeTap .fj-feature>summary{grid-template-columns:minmax(0,1fr) auto;gap:0 6px;padding:0 0 3px}
+ #threeTap .fj-feature .fj-cover{grid-column:1/-1}
+ #threeTap .fj-feature .fj-newslabel{padding:14px 0 14px 15px;gap:5px}
+ #threeTap .fj-feature .fj-newslabel small{font-size:.875rem}
+ #threeTap .fj-feature .fj-newslabel strong{font-size:clamp(1.05rem,4.55vw,1.3rem);letter-spacing:0;line-height:1.5}
+ #threeTap .fj-feature .fj-plus{width:38px;height:38px;margin-right:12px}
+ #threeTap .fj-report-images{grid-template-columns:minmax(0,1fr)}
+}
+
+#vacancies .fj-req{color:#183d56;line-height:1.65;overflow-wrap:anywhere;text-align:left;line-break:strict}
+#vacancies .v-entry>.fj-req{background:#f2f7fb;border-radius:10px;padding:10px 13px;margin:0 17px 13px;font-size:.95rem}
+#vacancies .fj-req b{display:block;color:#07578c;font-size:.9rem;font-weight:800;margin-bottom:3px}
+#vacancies .fj-req .fj-req-more{border:0;margin:4px 0 0;padding:0;border-radius:0;background:none;box-shadow:none}
+#vacancies .fj-req .fj-req-more summary{padding:9px 0;min-height:44px;cursor:pointer;color:#084f80;font-size:.9rem;font-weight:750;list-style:disclosure-closed inside;line-height:1.6;display:list-item;text-decoration:underline;text-underline-offset:3px}
+#vacancies .fj-req-more[open] summary{list-style-type:disclosure-open}
+#vacancies .fj-req .fj-req-more summary:focus-visible{outline:2px solid #07578c;outline-offset:1px}
+#vacancies .fj-req .fj-req-notes{white-space:pre-line;line-height:1.75;font-size:.92rem}
+@media(max-width:600px){#vacancies .v-entry>.fj-req{margin-inline:12px;padding:9px 11px}#vacancies .cmp-grid .fj-req summary{padding-block:10px}}
+
 #threeTap .fj-extra{margin-top:16px}
 #threeTap .fj-extra[hidden],#threeTap .fj-part[hidden]{display:none}
 #threeTap .fj-choices,#threeTap .fj-part{display:grid;gap:10px;grid-template-columns:1.35fr .92fr 2fr;min-width:0}
@@ -2458,8 +2507,8 @@ body.fj-intl-visible{overflow:hidden}
     <label class="fj-near" for="simpleWalk"><span>駅から徒歩</span><select id="simpleWalk" aria-label="駅からの徒歩時間"><option value="">指定なし</option><option value="5">5分以内</option><option value="10">10分以内</option><option value="15">15分以内</option></select></label>
     <button class="fj-shift" type="button" id="shortDay" aria-pressed="false"><span>9:00～14:30</span></button>
     <div id="simplePart" class="fj-part" role="group" aria-label="パートの働き方の相談">
-      <label><input id="simpleFamily" type="checkbox"><span>扶養内で相談</span></label>
-      <label><input id="simpleInsurance" type="checkbox"><span>社会保険の相談</span></label>
+      <label><input id="simpleFamily" type="checkbox"><span>扶養内勤務可</span></label>
+      <a class="fj-social-info" href="#fj-press">社会保険の対象</a>
     </div>
   </div>
 </div>
@@ -2483,7 +2532,7 @@ body.fj-intl-visible{overflow:hidden}
         <a id="simple27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a>
         <div class="schedule-help"><a id="simpleExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
         <p class="rc-note" id="scheduleNote" aria-live="polite">勤務条件は各求人票でご確認ください。</p>
-        <div class="fj-supportline"><a href="#workSupport">全職種でブランク歓迎・初日までの支援</a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険と「あさイチ」の取材</a><a href="#careerPath">昇格・休日と経験別の給与</a></div>
+        <div class="fj-supportline"><a href="#workSupport">全職種でブランク歓迎・初日までの支援</a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険の対象</a><a href="#fj-asaichi">「あさイチ」の取材記事</a><a href="#careerPath">昇格・休日と経験別の給与</a></div>
       </div>
       <section id="freshJobs" aria-labelledby="freshHeading">
         <div class="fresh-top">
@@ -2513,18 +2562,17 @@ body.fj-intl-visible{overflow:hidden}
     <div><h4><b>02</b>本社で事前説明</h4><p>全職種でブランクのある方を歓迎します。初出勤前に、両国本社で持ち物と仕事の流れを一緒に確認します。給食室で働く方は、手洗いも実際に練習します。</p></div>
     <div><h4><b>03</b>現場で先輩と確認</h4><p>給食室では手洗いからスタート。食材や器具の置き場所、次の作業を誰に聞くかも、先輩と一つずつ確かめます。</p></div>
   </div>
-  <div class="fj-partcall" id="partGuide"><div><h4>扶養内で働きたい方へ</h4>
-   <p>9:00～14:30のパートで、扶養の範囲内で働ける職場があります。週に何日働くか、希望の収入とあわせてご相談ください。加入要件に該当する場合は社会保険に加入します。</p></div>
-   <div><a href="#vacancies?employment=part&amp;family=1&amp;hours=9%3A00%EF%BD%9E14%3A30">14時30分までのパートを探す</a><a href="#salaryCalc">時給から年収を試算する</a></div>
+  <div class="fj-partcall" id="partGuide"><div><h4>すべての現場で、<wbr><span style="display:inline-block">扶養内勤務が可能です。</span></h4>
+   <p>パートの方は、希望の収入に合わせて勤務日数や時間を相談できます。<span class="fj-nobr">9:00～14:30</span>の募集は、勤務時間を指定して探せます。</p></div>
+   <div><a href="#vacancies?employment=part&amp;family=1">扶養内で働けるパートを探す</a><a href="#vacancies?employment=part&amp;family=1&amp;hours=9%3A00%EF%BD%9E14%3A30">9:00～14:30に絞って探す</a><a href="#salaryCalc">時給から年収を試算する</a></div>
   </div>
 <div class="fj-stories">
  <section id="fj-press" aria-labelledby="fj-press-title" class="fj-social">
-   <p class="fj-intag">パートの社会保険加入サポート</p>
-   <h4 id="fj-press-title">勤務時間のご相談も、<wbr>本社で受け付けます。</h4>
-   <p>健康保険・厚生年金に加入して働きたい方には、希望の曜日や勤務時間を伺い、契約に応じた加入条件を一緒に確認します。健康保険の扶養と税金の扶養は、判定の基準が異なります。</p>
-   <div class="fj-press-note"><b>NHK「あさイチ」で紹介されました</b><p>2025年2月の「年収の壁」特集で、藤江がパートスタッフの働き方を支える取り組みが紹介されました。</p>
-   <a href="https://www.fujinoe.com/media/news/a17" target="_blank" rel="noopener noreferrer">取材時の写真と記事を見る</a></div>
-   <a href="#vacancies?employment=part&amp;insurance=1">社会保険の加入を相談できる求人</a>
+   <p class="fj-intag">パートの社会保険</p>
+   <h4 id="fj-press-title">加入できる勤務枠は、<wbr><span style="display:inline-block">一部の現場に限られます。</span></h4>
+   <p>健康保険・厚生年金に加入して働きたい方は、ご希望の勤務地や曜日、勤務時間を本社人事部にお伝えください。条件に合う募集を一緒に確認します。</p>
+   <p>契約上の勤務条件などが加入要件に該当する場合は、社会保険に加入します。</p>
+   <a href="tel:0356255811">本社人事部に相談する　03-5625-5811</a>
  </section>
  <section id="fj-license" class="fj-learning" aria-labelledby="fj-lic-title">
    <p class="fj-intag">調理師資格取得支援制度</p>
@@ -2535,6 +2583,26 @@ body.fj-intl-visible{overflow:hidden}
    <a href="#benefits-study">資格取得までの流れを見る</a>
  </section>
 </div>
+<details id="fj-asaichi" class="fj-feature">
+  <summary>
+    <img class="fj-cover" width="500" height="300" loading="lazy" decoding="async" src="https://www.fujinoe.com/dcms_media/image/copy_copy_497197839223357477-768x432.jpg" alt="藤江の人事担当・横山が取材に答える様子">
+    <span class="fj-newslabel"><small>2025年2月放送　年収の壁</small><strong>NHK「あさイチ」に<br>取材協力しました</strong><span class="fj-read"><span>写真と記事を読む</span><span>記事を閉じる</span></span></span>
+    <span class="fj-plus" aria-hidden="true"></span>
+  </summary>
+  <article class="fj-featurebody" aria-label="藤江公式ブログの取材記事">
+   <div id="fj-load" role="status">藤江公式ブログから記事を読み込んでいます。</div>
+   <div id="fj-lead"></div>
+   <div class="fj-report-images">
+    <img loading="lazy" decoding="async" width="768" height="437" src="https://www.fujinoe.com/dcms_media/image/497197838586085466-768x437.jpg" alt="取材を受けた藤江の両国本社が入るビル">
+    <img loading="lazy" decoding="async" width="768" height="428" src="https://www.fujinoe.com/dcms_media/image/497197838502723764-768x428.jpg" alt="学校の給食室で揚げパンを作るスタッフ">
+    <img loading="lazy" decoding="async" width="768" height="440" src="https://www.fujinoe.com/dcms_media/image/497197837260685815-768x440.jpg" alt="本社で勤務時間と支援制度について話し合う様子">
+    <img loading="lazy" decoding="async" width="768" height="422" src="https://www.fujinoe.com/dcms_media/image/497197838887813687-768x422.jpg" alt="取材映像を見たNHK「あさイチ」スタジオの様子">
+   </div>
+   <div id="fj-report-text"></div>
+   <p class="fj-citation"><a href="https://www.fujinoe.com/media/news/a17" target="_blank" rel="noopener noreferrer">藤江公式ブログで元の記事を見る</a></p>
+   <button type="button" id="fj-fold">記事を閉じる</button>
+  </article>
+</details>
 <nav class="fj-related" aria-label="Instagramの関連投稿">
  <b>Instagramで見る</b>
  <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/C3y2sSrhshw/">関連投稿</a>
@@ -2630,8 +2698,8 @@ body.fj-intl-visible{overflow:hidden}
     <label class="fj-near" for="deepWalk"><span>駅から徒歩</span><select id="deepWalk" aria-label="駅からの徒歩時間"><option value="">指定なし</option><option value="5">5分以内</option><option value="10">10分以内</option><option value="15">15分以内</option></select></label>
     <button class="fj-shift" type="button" id="advancedShort" aria-pressed="false"><span>9:00～14:30</span></button>
     <div id="deepPart" class="fj-part" role="group" aria-label="パートの働き方の相談">
-      <label><input id="deepFamily" type="checkbox"><span>扶養内で相談</span></label>
-      <label><input id="deepInsurance" type="checkbox"><span>社会保険の相談</span></label>
+      <label><input id="deepFamily" type="checkbox"><span>扶養内勤務可</span></label>
+      <a class="fj-social-info" href="#fj-press">社会保険の対象</a>
     </div>
   </div>
 </div>
@@ -2971,7 +3039,7 @@ body.fj-intl-visible{overflow:hidden}
           <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>交通費・休暇・表彰制度</h3>
           <dl class="fg-items">
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-pin"/></svg>通勤交通費</dt><dd>正社員は全額支給です。パートの支給条件は求人票でご確認ください。</dd></div>
-            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg>保険・健康管理</dt><dd>健康保険、厚生年金、雇用保険、労災保険があります。パートの方も、契約上の勤務条件に応じて加入します。<a href="#fj-press">社会保険の加入について相談したい方へ</a>健康診断も実施しています。</dd></div>
+            <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg>保険・健康管理</dt><dd>健康保険、厚生年金、雇用保険、労災保険があります。パートで健康保険・厚生年金の加入要件を満たす勤務枠は一部の現場に限られます。要件に該当する方は加入します。<a href="#fj-press">社会保険の加入について相談したい方へ</a>健康診断も実施しています。</dd></div>
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>休暇・休業</dt><dd>年次有給休暇、産前産後休業、育児休業の制度があります。</dd></div>
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg>仕事に使う備品</dt><dd>社員にはIDカード、オリジナルのネックホルダー、名刺・名刺入れなどを支給。サブチーフ以上の役職者にはスーツ購入費の補助もあります。</dd></div>
             <div><dt><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg>表彰・退職金</dt><dd>勤続5年ごとの節目に表彰しています。正社員は勤続3年以上で退職金制度の対象になります。</dd></div>
@@ -3078,7 +3146,7 @@ body.fj-intl-visible{overflow:hidden}
 <div class="rc-heading"><p>FAQ</p><h2 id="askTitle">よくある質問</h2></div>
 <div class="miniFaq">
 <details><summary>しばらく仕事を離れていても応募できますか？</summary><p>はい。すべての職種でブランクのある方を歓迎しています。必要な資格や経験は求人ごとに異なります。<a href="#workSupport">本社での事前サポートを見る</a></p></details>
-<details><summary>扶養内で14時30分まで働けますか？</summary><p>9:00～14:30で勤務できるパート求人があります。扶養内を希望する場合は勤務日数をあわせてご相談ください。社会保険の加入は勤務条件に応じて決まります。<a href="#partGuide">勤務時間と社会保険の相談について</a></p></details>
+<details><summary>扶養内で14時30分まで働けますか？</summary><p>パートはすべての現場で扶養内勤務が可能です。9:00～14:30の募集があるかは、求人ごとにご確認ください。社会保険の加入要件を満たす勤務枠は一部の現場に限られます。<a href="#partGuide">勤務時間と社会保険の相談について</a></p></details>
 <details><summary>未経験でも応募できますか？</summary><p>はい。調理補助のお仕事は、未経験から始められる求人も多くあります。未経験からスタートした先輩もたくさん活躍中です。募集条件は求人ごとに異なりますので、詳しくは求人票をご確認ください。</p></details>
 <details><summary id="scheduleHelp">勤務日数・時間は相談できますか？</summary><p>はい。勤務日数や時間は、面接時にご相談いただけます。基本は週3日からの勤務が中心ですが、ご事情がある場合は、はじめの1か月のみ週2日からご相談いただける場合もあります。まずはお気軽にご相談ください。</p></details>
 <details><summary>パートのWEB面接はできますか？</summary><p>はい。パート採用では、全営業所でWEB面接に対応しています。なお、2次選考が必要な場合は、本社での面接をお願いすることがあります。</p></details>
@@ -3665,7 +3733,7 @@ function railLabel(row){
  return n?(row.station||'駅')+'から徒歩'+n+'分'+(/約/.test(row.access||'')?'程度':''):'';
 }
 function familyShift(row){
- return partPosting(row)&&(row.support===true||matchesJob(row,{hours:'9:00～14:30'}));
+ return partPosting(row);
 }
 function entryCondition(row){
  return /社会人経験(?:が)?1年未満/.test(String(row.salary||'').normalize('NFKC').replace(/\s/g,''));
@@ -3673,36 +3741,23 @@ function entryCondition(row){
 function leadCondition(row){
  return /サブチーフ(?:の)?経験者/.test(String(row.salary||'').normalize('NFKC').replace(/\s/g,''));
 }
-function jobExperience(row){
- const v=String(row.requirement||'').normalize('NFKC');
- const out=[];
- if(/学校給食の経験があり|学校給食.{0,5}経験.{0,4}必須/.test(v))out.push('学校給食の経験が必要');
- else if(/経験(?:は|を)?(?:不問|問いません)|未経験(?:者)?(?:の方も|の方|から|大)?(?:可|歓迎)/.test(v))
-  out.push(/(?:学校|保育園|幼稚園)給食の経験/.test(v)?'給食の経験不問':'未経験歓迎');
- if(/調理師・栄養士・管理栄養士のいずれか/.test(v))out.push('調理師・栄養士・管理栄養士のいずれか'+(/見込み/.test(v)?'（取得見込み可）':''));
- else if(/栄養士免許/.test(v))out.push('栄養士免許');
- if(/運転できる免許|運転免許/.test(v))out.push('運転免許の条件あり');
- return out.join('／');
-}
-const PICK_LABELS={family:'扶養内で相談',insurance:'社会保険加入の相談',starter:'社会人経験1年未満の給与基準あり',leader:'サブチーフ経験者の給与記載あり'};
+const PICK_LABELS={family:'扶養内勤務可（パート）',starter:'社会人経験1年未満の給与基準あり',leader:'サブチーフ経験者の給与記載あり'};
 function featureText(c){
- return [c.walk&&'駅徒歩'+c.walk+'分以内',c.family&&PICK_LABELS.family,c.insurance&&PICK_LABELS.insurance,c.experience&&PICK_LABELS[c.experience]].filter(Boolean);
+ return [c.walk&&'駅徒歩'+c.walk+'分以内',c.family&&PICK_LABELS.family,c.experience&&PICK_LABELS[c.experience]].filter(Boolean);
 }
 function extraPick(prefix){
  const el=k=>$(prefix+k);
  return {walk:el('Walk').disabled?'':el('Walk').value,
-   family:!el('Family').disabled&&el('Family').checked?'1':'',
-   insurance:!el('Insurance').disabled&&el('Insurance').checked?'1':''};
+   family:!el('Family').disabled&&el('Family').checked?'1':''};
 }
 function replicatePick(from,to){
  const a=extraPick(from);
  $(to+'Walk').value=a.walk;
  $(to+'Family').checked=!!a.family;
- $(to+'Insurance').checked=!!a.insurance;
 }
 function clearPick(prefix){
  $(prefix+'Walk').value='';
- $(prefix+'Family').checked=$(prefix+'Insurance').checked=false;
+ $(prefix+'Family').checked=false;
 }
 function pickSync(prefix,employment,schedule){
  const partOnly=!!employment&&!['part','パート・アルバイト'].includes(employment);
@@ -3710,19 +3765,15 @@ function pickSync(prefix,employment,schedule){
  $(prefix+'More').hidden=muted;
  $(prefix+'Walk').disabled=muted;
  $(prefix+'Part').hidden=partOnly;
- for(const name of ['Family','Insurance']){
-  const input=$(prefix+name);
-  input.disabled=muted||partOnly;
-  if(input.disabled)input.checked=false;
- }
+ const input=$(prefix+'Family');
+ input.disabled=muted||partOnly;
+ if(input.disabled)input.checked=false;
  const half=$(prefix==='simple'?'shortDay':'advancedShort');
  half.disabled=muted;
  half.setAttribute('aria-pressed',String(schedule.value==='9:00～14:30'));
 }
 function bindPick(prefix,schedule,change){
- const family=$(prefix+'Family'),insurance=$(prefix+'Insurance');
- family.addEventListener('change',()=>{if(family.checked)insurance.checked=false;change()});
- insurance.addEventListener('change',()=>{if(insurance.checked)family.checked=false;change()});
+ $(prefix+'Family').addEventListener('change',change);
  $(prefix+'Walk').addEventListener('change',change);
  $(prefix==='simple'?'shortDay':'advancedShort').addEventListener('click',()=>{
    schedule.value=schedule.value==='9:00～14:30'?'':'9:00～14:30';
@@ -3737,7 +3788,7 @@ function keywordMatch(row,q){
     const primary=[row.title,row.role,row.location,...(row.employment||[]),row.hours,row.salary].map(compact).join(' ');
     const all=[primary,...[row.access,row.station,row.requirement,row.description,row.benefits].map(compact)].join(' ');
     let claims=all.replace(/(?:未経験|自転車|社会保険|健康保険|厚生年金|扶養内|土[・、]?日[・、]?祝|長期休暇)(?:者|の方|通勤|加入|勤務|休み|年金|保険|制度|[でのにはがも:]){0,6}(?:不可|禁止|対象外|できません|出来ません|できない|ありません|ではない|なし|無し|認めていません|お断り|募集していません)/g,' ');
-    if(row.support===true)claims+=' 扶養内勤務可';
+    if(familyShift(row))claims+=' 扶養内勤務可';
     if(claims.includes('健康保険')&&claims.includes('厚生年金'))claims+=' 社会保険加入';
     indexedText.set(row,{primary,all,claims,stations:jobStations(row)});
   }
@@ -3748,8 +3799,8 @@ function keywordMatch(row,q){
     const word=searchText(raw);
     if(/^(?:ぶらんく(?:歓迎|ok|あり)?|復職|仕事復帰)$/.test(word))return true;
     if(/^(?:駅近|駅ちか|駅ちか5分以内)$/.test(word))return !!railTime(row)&&railTime(row)<=5;
-    if(/^扶養内(?:勤務)?(?:可|ok|相談)?$/.test(word)&&familyShift(row))return true;
-    if(/^(?:社会保険(?:加入)?の?相談)$/.test(word))return partPosting(row);
+    if(/^扶養内(?:勤務)?(?:可|ok|相談)?$/.test(word))return familyShift(row);
+    if(partPosting(row)&&/社会保険|厚生年金|健康保険/.test(word))return false;
     if(word.length>1&&word.endsWith('駅')&&(row.access||row.station))return index.stations.has(word);
     const benefit=jobBenefitTerms.find(([query])=>query.test(word));
     if(benefit)return benefit[1].test(index.claims);
@@ -3768,10 +3819,9 @@ function bindKeyword(id,go,update){
     e.preventDefault();update();$(go).click();
   });
 }
-function matchesJob(row, {job='', region='', employment='', days='', hours='', q='',walk='',family='',insurance='',experience=''} = {}) {
+function matchesJob(row, {job='', region='', employment='', days='', hours='', q='',walk='',family='',experience=''} = {}) {
   if(walk&&(!railTime(row)||railTime(row)>Number(walk)))return false;
   if(family&&!familyShift(row))return false;
-  if(insurance&&!partPosting(row))return false;
   if(experience==='starter'&&!entryCondition(row))return false;
   if(experience==='leader'&&!leadCondition(row))return false;
   if(q&&!keywordMatch(row,q))return false;
@@ -3855,9 +3905,9 @@ function matchesJob(row, {job='', region='', employment='', days='', hours='', q
 
 const JOB_TYPES = {school:'学校給食',nursery:'保育園・幼稚園',welfare:'福祉施設',driver:'配送ドライバー',janitor:'用務スタッフ',area:'本社',sdiet:'学校栄養士',nutrition:'栄養士',cook:'調理・調理補助'};
 const JOB_EMPLOYMENT = {part:'パート・アルバイト',full:'正社員（中途）',contract:'契約社員',grad27:'2027年卒'};
-const JOB_FIELDS = ['region','employment','job','days','hours','walk','family','insurance','experience'];
+const JOB_FIELDS = ['region','employment','job','days','hours','walk','family','experience'];
 function vacancyCriteria(raw){
- const valid={walk:['5','10','15'],family:['1'],insurance:['1'],experience:['leader','starter'],region:Object.keys(REGION_TERMS),employment:Object.keys(JOB_EMPLOYMENT),job:Object.keys(JOB_TYPES),
+ const valid={walk:['5','10','15'],family:['1'],experience:['leader','starter'],region:Object.keys(REGION_TERMS),employment:Object.keys(JOB_EMPLOYMENT),job:Object.keys(JOB_TYPES),
  days:Array.from($('simpleDays').options,o=>o.value),hours:Array.from($('simpleHours').options,o=>o.value)};
  const out={};
  for(const key of JOB_FIELDS)if(raw[key]){
@@ -3886,8 +3936,8 @@ function jobNotice(c){
  if(c.q)hints.push('求人票の記載から検索しています。待遇・休日は条件付きや応相談の場合があります。');
 
  if(c.walk)hints.push('駅からの徒歩時間が確認できた求人が対象です。バス停からの徒歩時間は含みません。');
- if(c.family)hints.push('扶養内の相談ができるパート求人です。希望の勤務日数と収入をお知らせください。');
- if(c.insurance||c.family)hints.push('社会保険の加入は勤務条件によって決まります。');
+ if(c.family||c.employment==='part')hints.push('パートは全現場で扶養内勤務が可能です。社会保険の加入条件を満たす働き方ができるのは一部の現場です。');
+ if(c.q&&/社会保険|健康保険|厚生年金/.test(searchText(c.q)))hints.push('パートの社会保険加入は対象の現場が限られるため、検索結果に含めていません。本社人事部へご相談ください。');
  if(c.experience)hints.push('該当の給与基準が記載された求人です。支給条件は各求人票でご確認ください。');
  if(['週4日','週5日'].includes(c.days))hints.push('「週3日から」などの求人も候補に含みます。希望日数は応募時にご相談ください。');
  const definitions={'短時間':'開始から終了まで6時間以内','早番':'朝8時より前に開始','遅番':'15時以降に開始','フルタイム':'正社員、実働7時間以上の記載、または開始から終了まで8時間以上'};
@@ -3949,6 +3999,27 @@ const searchSignal=(()=>{
  const append=(parent,tag,str,cls)=>{
   const el=document.createElement(tag);el.textContent=str;if(cls)el.className=cls;parent.append(el);return el;
  };
+ // Keep Job Gear's wording intact, including licence combinations and expected graduation.
+ function showRequirements(parent,row,compareMode=false){
+   const raw=typeof row.requirement==='string'?row.requirement.trim():'';
+   const box=append(parent,'div','','fj-req');
+   if(!compareMode)append(box,'b','資格・経験');
+   if(!raw){
+     append(box,'div','求人詳細でご確認ください。');
+     return;
+   }
+   // Only fold trailing notes marked by the source. Keep all qualifications visible.
+   const split=raw.search(/\s+[★※]/u);
+   const hasNotes=split>0&&raw.length>52;
+   const main=hasNotes?raw.slice(0,split):raw;
+   append(box,'div',main,'fj-req-main');
+   if(hasNotes){
+     const more=append(box,'details','','fj-req-more');
+     const summary=append(more,'summary','応募時の注意点');
+     summary.setAttribute('aria-label',row.location+'の応募時の注意点');
+     append(more,'div',raw.slice(split).trim().replace(/\s+(?=[★※])/gu,'\n'),'fj-req-notes');
+   }
+ }
  const addChoice=(label,fn)=>{
   const b=append(alternatives,'button',label);b.type='button';b.onclick=fn;
  };
@@ -4233,8 +4304,8 @@ const searchSignal=(()=>{
      routeLink(cell,row,true);
    });
    band('職種',(cell,row)=>{cell.textContent=row.role});
-   band('資格・経験の目安',(cell,row)=>{cell.textContent=jobExperience(row)||'求人票で確認'});
-   if(rows.some(partPosting))band('パートの働き方',(cell,row)=>{cell.textContent=partPosting(row)?(familyShift(row)?'扶養内の相談可。':'')+'社会保険は勤務条件に応じて相談':'対象外'});
+   band('資格・経験',(cell,row)=>showRequirements(cell,row,true));
+   if(rows.some(partPosting))band('パートの働き方',(cell,row)=>{cell.textContent=partPosting(row)?'扶養内勤務可。社会保険の対象となる勤務枠は一部の現場に限られます。':'対象外'});
    band('募集内容',(cell,row)=>{cell.textContent=row.title});
    if(rows.some(row=>row.salary&&!/^(?:時給|月給|日給|年俸|年収)\s*[0-9０-９,，.．万]+\s*円(?:\s*(?:〜|～|~|から|以上)(?:\s*[0-9０-９,，.．万]+\s*円)?)?$/.test(row.salary))){
     band('給与の内訳・条件',(cell,row)=>{
@@ -4270,15 +4341,16 @@ const searchSignal=(()=>{
    if(access&&(!railLabel(row)||searchText(access).replace(/\s+/g,'')!==searchText(railLabel(row)).replace(/\s+/g,'')))append(link,'span','交通　'+access,'v-access');
    append(link,'span',row.hours,'v-hours');
    const badges=append(link,'span','','fj-flags');
-   for(const txt of ['ブランク歓迎',familyShift(row)?'扶養内相談可':'',partPosting(row)?'社会保険応相談':'',jobExperience(row)].filter(Boolean))append(badges,'span',txt);
+   for(const txt of ['ブランク歓迎',familyShift(row)?'扶養内勤務可':''].filter(Boolean))append(badges,'span',txt);
    const notes=[],terms=row.benefits||'';
-   if(/社会保険|雇用保険|健康保険/.test(terms)){
+   if(!partPosting(row)&&/社会保険|雇用保険|健康保険/.test(terms)){
      const detail=terms.match(/勤務(?:時間|日数)による/);
      if(detail)notes.push('社会保険は'+detail[0].replace('による','により適用'));
    }
    if(/長期休暇はご相談|長期休暇は応相談/.test(terms))notes.push('長期休暇は応相談');
    if(/土曜研修/.test(terms))notes.push('土曜研修あり');
    if(notes.length)append(link,'span',notes.join(' ／ '),'v-condition');
+   showRequirements(article,row);
    const actions=append(article,'div','','v-actions');
    const b=append(actions,'button','＋ 比較に追加','pick-job');
    b.type='button';b.setAttribute('aria-label',row.location+'の求人を比較対象にする');
@@ -4312,6 +4384,11 @@ const searchSignal=(()=>{
  }
  async function show(){
   if(!isSearch()){if(dialog.hasAttribute('open'))dismiss();return}
+  if(new URLSearchParams(location.hash.split('?')[1]).get('insurance')==='1'){
+    if(dialog.hasAttribute('open'))dismiss();
+    history.replaceState(null,'',location.pathname+location.search+'#fj-press');
+    $('fj-press').scrollIntoView({block:'start'});return;
+  }
   const token=++generation;
   clearTimeout(refreshId);
   const c=vacancyCriteria(Object.fromEntries(new URLSearchParams(location.hash.split('?')[1])));
@@ -4326,6 +4403,10 @@ const searchSignal=(()=>{
   list.replaceChildren();alternatives.replaceChildren();status.textContent='';
   $('vacancyTerms').textContent=c?(vacancyLabels(c).join(' ・ ')||'すべての条件'):'';
   $('vacancyHelp').textContent=c?jobNotice(c):'';
+  if(c?.q&&/社会保険|健康保険|厚生年金/.test(searchText(c.q))){
+    const help=append($('vacancyHelp'),'a','本社人事部 03-5625-5811','fj-ins-help');
+    help.href='tel:0356255811';
+  }
   if(!c){title.textContent='条件を選び直してください';addChoice('条件をクリア',()=>go({},true));return}
   title.textContent='求人を検索中…';
   try{
@@ -4347,7 +4428,7 @@ const searchSignal=(()=>{
         const total=data.jobs.filter(row=>matchesJob(row,expanded)).length;
         if(total)addChoice(cityText(nearby)+'に広げる（'+total+'件）',()=>go(expanded,true));
       }
-      const trials=[['walk','駅からの時間を外す'],['family','扶養内の条件を外す'],['insurance','社会保険の相談を外す'],['experience','給与基準の条件を外す'],['hours','時間を外す'],['days','日数を外す'],['hours,days','日数・時間を外す'],['region','勤務地を外す'],['job','職種を外す'],['employment','雇用形態を外す'],['q','キーワードを外す']];
+      const trials=[['walk','駅からの時間を外す'],['family','扶養内の条件を外す'],['experience','給与基準の条件を外す'],['hours','時間を外す'],['days','日数を外す'],['hours,days','日数・時間を外す'],['region','勤務地を外す'],['job','職種を外す'],['employment','雇用形態を外す'],['q','キーワードを外す']];
       let simpleChoice=false;
       for(const [keys,label] of trials){
         if(!keys.split(',').every(k=>c[k]))continue;
@@ -5686,6 +5767,61 @@ if(Date.now()>=Date.parse('2027-02-01T00:00:00+09:00')){
       control.focus({preventScroll:true});
     });
   });
+})();
+</script>
+<script>
+(()=>{
+ const feature=document.getElementById('fj-asaichi');
+ const summary=feature.querySelector('summary');
+ const status=document.getElementById('fj-load');
+ const lead=document.getElementById('fj-lead'),body=document.getElementById('fj-report-text');
+ const text=(parent,tag,value)=>{
+   const el=document.createElement(tag);
+   el.textContent=value.replace(/&zwj;/g,'\u200d').replace(/&rarr;/g,'→').replace(/&hellip;/g,'…');
+   parent.append(el);return el;
+ };
+ const dest=(node,name,url)=>{
+   const a=text(node,'a',name);
+   a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+ };
+ let loaded=false,busy=false;
+ async function display(){
+   if(loaded||busy||!feature.open)return;
+   if(status.querySelector('a'))feature.querySelector('.fj-citation').append(status.querySelector('a'));
+   busy=true;status.hidden=false;status.textContent='藤江公式ブログから記事を読み込んでいます。';
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10500);
+   try{
+     const result=await fetch('https://fujinoe-recruit-count.toom00.chatgpt.site/features/asaichi',{signal:controller.signal,referrerPolicy:'no-referrer',credentials:'omit'});
+     if(!result.ok)throw Error();
+     const {blocks,dates}=await result.json();
+     if(!Array.isArray(blocks)||blocks.length<8||blocks[0].kind!=='h2')throw Error();
+     const intro=document.createDocumentFragment(),copy=document.createDocumentFragment();
+     let part=intro,ul;
+     for(const {kind,value} of blocks){
+       if(kind==='h3')part=copy;
+       if(kind!=='li')ul=null;
+       if(kind==='h2'){
+         text(part,'h4',value);
+         if(dates?.length===2)text(part,'p','記事公開日 '+dates[0]+'　最終更新日 '+dates[1]).className='fj-newsdate';
+       }else if(kind==='h3')text(part,'h5',value);
+       else if(kind==='li'){if(!ul)ul=text(part,'ul','');text(ul,'li',value)}
+       else if(kind==='pension')dest(text(part,'p',''),value,'https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202610/100104.html');
+       else text(part,'p',value);
+     }
+     dest(text(copy,'p',''),'採用情報はこちら','https://www.fujinoe.com/recruit.html');
+     lead.replaceChildren(intro);body.replaceChildren(copy);loaded=true;status.hidden=true;
+   }catch{
+     status.textContent='記事を読み込めませんでした。';
+     status.append(feature.querySelector('.fj-citation a'));
+     const retry=text(status,'button','もう一度読み込む');retry.type='button';retry.onclick=display;
+   }finally{clearTimeout(timer);busy=false}
+ }
+ feature.addEventListener('toggle',display);
+ document.getElementById('fj-fold').addEventListener('click',()=>{
+   feature.open=false;summary.focus({preventScroll:true});feature.scrollIntoView({block:'start'});
+ });
+ const linkToReport=()=>{if(location.hash==='#fj-asaichi'){feature.open=true;display()}};
+ window.addEventListener('hashchange',linkToReport);linkToReport();
 })();
 </script>
 </body>
