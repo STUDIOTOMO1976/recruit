@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.2"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.2.1"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2298,9 +2298,11 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap .fj-choices .fj-shift[aria-pressed=true],#threeTap .fj-part label:has(input:checked){background:var(--deep);color:#fff;border-color:var(--deep)}
 #threeTap .fj-shift[aria-pressed=true]:before{content:'✓';font-family:Arial,sans-serif}
 #threeTap .fj-choices :is(button,input,select):focus-visible,.fj-current:focus-visible,.fj-path a:focus-visible,.fj-start a:focus-visible{outline:3px solid #dc5908;outline-offset:3px}
-#threeTap .fj-supportline{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin:13px auto 2px}
+#threeTap .fj-supportline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px;margin:16px auto 0;border-top:1px solid var(--line);padding-top:9px}
+@media(max-width:1020px){#threeTap .fj-supportline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:374px){#threeTap .fj-supportline{grid-template-columns:minmax(0,1fr)}}
 #threeTap .fj-more a,#threeTap .fj-lanes a,#threeTap .fj-start a,#threeTap .fj-learning a,#threeTap .fj-social a{color:#095888;font-weight:750;text-decoration:underline;text-underline-offset:.22em;line-height:1.75;font-size:1rem}
-#threeTap .fj-supportline a{color:var(--deep);font-size:.94rem;font-weight:700;text-underline-offset:.22em;text-decoration:underline;line-height:1.75;padding:5px 0}
+#threeTap .fj-supportline a{display:grid;place-items:center;min-height:44px;color:var(--deep);font-size:.94rem;font-weight:700;text-decoration:underline;text-underline-offset:.22em;line-height:1.6;padding:6px 0;text-wrap:balance;line-break:strict;overflow-wrap:anywhere}
 #vacancies .fj-order{width:fit-content;max-width:100%;padding:2px 2px 2px 14px;font-size:.94rem;margin:10px 0 8px auto;flex-wrap:wrap}
 #vacancies .fj-order select{min-height:40px}
 #vacancies .v-entry .fj-rail{font-size:1rem;color:var(--deep);font-weight:750}
@@ -2349,8 +2351,8 @@ body.fj-intl-visible{overflow:hidden}
  .fj-start .fj-steps,#threeTap .fj-path :is(.fj-milestones,.fj-lanes){grid-template-columns:1fr;gap:16px}
  #threeTap .fj-start-head{gap:6px}
  #threeTap :is(.fj-start,.fj-path) h3{font-size:1.32rem}
- #threeTap .fj-supportline{gap:0}
- #threeTap .fj-supportline a{font-size:.89rem}
+ #threeTap .fj-supportline{gap:0 8px}
+ #threeTap .fj-supportline a{font-size:.89rem;letter-spacing:0}
  #threeTap .fj-path h3{word-break:keep-all;overflow-wrap:anywhere}
  #threeTap .fj-milestones h4{max-width:22em}
  #threeTap .fj-choices,#threeTap .fj-part{gap:8px}
@@ -2384,14 +2386,12 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap .fj-related b{margin-right:6px}
 #threeTap .fj-related a{display:inline-flex;align-items:center;justify-content:center;background:#f5faff;border:1px solid #b4cfdf;color:#0d547f;line-height:1.5;min-height:44px;text-decoration:none;padding:0 17px;border-radius:28px;font-weight:700}
 #threeTap .fj-related a:hover{background:#e7f2fc;text-decoration:underline}
-#threeTap .fj-supportline{margin-top:16px;border-top:1px solid #f0dbce;padding-top:9px}
 #benefits-study{scroll-margin-top:calc(var(--head,90px) + 22px)}
 @media(max-width:850px){#threeTap .fj-stories{grid-template-columns:1fr}#threeTap .fj-related b{width:100%}}
 @media(max-width:620px){
  #threeTap .fj-related{gap:8px}
  #threeTap .fj-related a{padding:0 10px;font-size:.91rem;flex:1 1 115px}
  #threeTap .fj-related a:first-of-type{flex-basis:100%}
- #threeTap .fj-supportline{display:grid;justify-items:center;gap:0}
  #threeTap .fj-stories h4,#threeTap .fj-start-head h3{word-break:keep-all;overflow-wrap:anywhere}
  #threeTap .fj-stories .fj-press-note{padding:14px}
 }
@@ -2624,7 +2624,7 @@ body.fj-intl-visible{overflow:hidden}
           <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>職種<select id="simpleWorkplace"><option value="">指定しない</option><option value="school">学校給食</option><option value="nursery">保育園・幼稚園</option><option value="welfare">福祉施設</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務スタッフ</option><option value="area">本社</option><option value="sdiet">学校栄養士</option><option value="nutrition">栄養士全般</option><option value="cook">調理・調理補助</option></select></label>
         </div>
         <details class="rc-expand fj-extra" id="simpleMore">
-          <summary><span>さらに条件を選ぶ</span><small id="simpleFilterHint">勤務日数・時間、駅からの徒歩時間など</small></summary>
+          <summary><span>さらに条件を選ぶ</span><small id="simpleFilterHint">勤務日数・時間、徒歩時間など</small></summary>
           <div class="rc-fields">
             <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg>勤務日数<select id="simpleDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
             <label><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg>勤務時間<select id="simpleHours"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
@@ -2658,7 +2658,7 @@ body.fj-intl-visible{overflow:hidden}
         <a id="simple27" class="graduate27" hidden href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a>
         <div class="schedule-help"><a id="simpleExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
         <p class="rc-note" id="scheduleNote" aria-live="polite">勤務条件は各求人票でご確認ください。</p>
-        <div class="fj-supportline"><a href="#workSupport">全職種でブランク歓迎・初日までの支援</a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険の対象</a><a href="#fj-asaichi">「あさイチ」の取材記事</a><a href="#careerPath">昇格・休日と経験別の給与</a><a href="#applyFlow">応募から結果連絡まで</a></div>
+        <div class="fj-supportline"><a href="#workSupport"><span>全職種でブランク歓迎<wbr>・初日までの支援</span></a><a href="#fj-license">調理師資格の取得支援</a><a href="#fj-press">社会保険の対象</a><a href="#fj-asaichi"><span>「あさイチ」の<wbr>取材記事</span></a><a href="#careerPath"><span>昇格・休日と<wbr>経験別の給与</span></a><a href="#applyFlow">応募から結果連絡まで</a></div>
       </div>
       <section id="freshJobs" aria-labelledby="freshHeading">
         <div class="fresh-top">
@@ -2879,7 +2879,7 @@ body.fj-intl-visible{overflow:hidden}
           <span class="symbols" id="wantedKeywordHint">地区名、市区、駅名、路線、職種、雇用形態、勤務時間、給与、待遇から検索できます。スペースで区切ると、すべての言葉を含む求人が表示されます。</span>
         </div> <div class="searchFields"> <label>気になる仕事<select id="wantedJob"><option value="">すべての仕事</option><option value="school">学校給食（調理・洗浄）</option><option value="nursery">保育園・幼稚園</option><option value="welfare">福祉施設</option><option value="driver">給食配送ドライバー</option><option value="janitor">保育園用務</option><option value="area">本社（巡回・栄養士）</option><option value="sdiet">学校栄養士</option><option value="nutrition">栄養士全般</option><option value="cook">調理・調理補助</option></select></label> <label>希望するエリア<select id="wantedRegion"><option value="">選ばずに全求人を見る</option><optgroup label="東京都23区"><option value="tokyoWard_13101">千代田区</option><option value="tokyoWard_13104">新宿区</option><option value="tokyoWard_13105">文京区</option><option value="tokyoWard_13107">墨田区</option><option value="tokyoWard_13108">江東区</option><option value="tokyoWard_13110">目黒区</option><option value="tokyoWard_13111">大田区</option><option value="tokyoWard_13112">世田谷区</option><option value="tokyoWard_13113">渋谷区</option><option value="tokyoWard_13114">中野区</option><option value="tokyoWard_13115">杉並区</option><option value="tokyoWard_13118">荒川区</option><option value="tokyoWard_13119">板橋区</option><option value="tokyoWard_13120">練馬区</option><option value="tokyoWard_13121">足立区</option><option value="tokyoWard_13122">葛飾区</option><option value="tokyoWard_13123">江戸川区</option></optgroup><optgroup label="東京都下"><option value="tokyoCity_kiyose">清瀬市</option><option value="tokyoCity_mitaka">三鷹市</option><option value="tokyoCity_hino">日野市</option><option value="tokyoCity_kokubunji">国分寺市</option></optgroup><optgroup label="神奈川県"><option value="kanagawaCity_yokohama">横浜市</option><option value="kanagawaCity_sagamihara">相模原市</option></optgroup><optgroup label="千葉県"><option value="chibaCity_ichikawa">市川市</option></optgroup><optgroup label="埼玉県"><option value="saitamaCity_saitama">さいたま市</option></optgroup></select></label> <label>希望する働き方<select id="wantedType"><option value="">まだ決めていない</option><option value="part">パート・アルバイト</option><option value="full">正社員・中途採用</option><option value="contract">契約社員</option><option value="grad27">2027年卒</option><option value="new">新卒採用案内</option><option value="inclusive">障がい者雇用</option></select></label></div>
         <details class="rc-expand fj-extra" id="deepMore">
-          <summary><span>さらに条件を選ぶ</span><small id="deepFilterHint">勤務日数・時間、駅からの徒歩時間など</small></summary>
+          <summary><span>さらに条件を選ぶ</span><small id="deepFilterHint">勤務日数・時間、徒歩時間など</small></summary>
           <div class="searchFields">
             <label>勤務日数<select id="wantedWeeklyDays"><option value="">指定しない</option><option>週3日</option><option>週4日</option><option>週5日</option></select></label>
             <label>勤務時間<select id="wantedSchedule"><option value="">指定しない</option><option>9:00～14:30</option><option>9:00～15:00</option><option>8:30～15:00</option><option>10:00～15:00</option><option>15:30～19:00</option><option>16:00～19:00</option><option>7:30～16:30</option><option>8:00～17:00</option><option>9:00～17:30</option><option>短時間</option><option>早番</option><option>遅番</option><option>フルタイム</option></select></label>
@@ -4048,7 +4048,7 @@ function pickSync(prefix,employment,schedule){
  const pickedArea=area.includes(',')||(prefix==='simple'&&TOKYO_AREAS[area]);
  const count=muted?0:[days.value,schedule.value,$(prefix+'Walk').value,input.checked,pickedArea].filter(Boolean).length;
  const hint=$(prefix+'FilterHint');
- hint.textContent=count?count+'項目を選択中':'勤務日数・時間、駅からの徒歩時間など';
+ hint.textContent=count?count+'項目を選択中':'勤務日数・時間、徒歩時間など';
  hint.classList.toggle('has-filters',count>0);
 }
 function bindPick(prefix,schedule,change){
