@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.3"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.4"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -1747,7 +1747,6 @@ footer{background:#fffdf9}
 <style id="career-comparison">
 #threeTap [hidden]{display:none!important}
 #threeTap .local-award{max-width:46em;margin:0 auto 16px;padding:10px 14px;border-radius:12px;background:#fff2de;color:#833304;font-weight:700;font-size:.94rem;line-height:1.75;text-align:left}
-#careerTerms{background:white;border-radius:22px;padding:clamp(18px,2.5vw,36px);margin:18px auto 24px;scroll-margin-top:calc(var(--head,90px) + 24px);text-align:left}
 #careerTerms h3{margin:0 0 18px;font-size:clamp(19px,2vw,27px);line-height:1.5;color:var(--navy);text-align:center;font-weight:850;letter-spacing:.025em}
 #careerTerms .term-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
 #careerTerms .term-item{--accent:#a03c06;min-width:0;background:#fff6e9;border-radius:16px;padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;align-items:flex-start}
@@ -2216,41 +2215,21 @@ body.fj-intl-visible{overflow:hidden}
 </style>
 <style id="fj-workstyle">
 #threeTap .fj-part .fj-social-info{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;color:var(--deep);font-size:.95rem;font-weight:750;text-decoration:underline;text-underline-offset:4px}
-#threeTap .fj-feature{margin:12px 0 24px;padding:0;border:1px solid #c2d8e8;border-radius:20px;background:#f2f8fc;color:#173d58;overflow:hidden;scroll-margin-top:calc(var(--head,90px) + 18px)}
-#threeTap .fj-feature>summary{display:grid;grid-template-columns:minmax(190px,37%) 1fr auto;align-items:center;gap:clamp(15px,3vw,34px);padding:0 clamp(16px,2.8vw,38px) 0 0;list-style:none;cursor:pointer;color:#0a456d;line-height:1.55}
-#threeTap .fj-feature summary::-webkit-details-marker{display:none}
-#threeTap .fj-feature>summary:focus-visible{outline:3px solid #bc4c0a;outline-offset:-4px}
-#threeTap .fj-feature>summary:hover{background:#e6f3fb}
 #threeTap .fj-feature img{display:block;max-width:100%;width:100%;height:auto;object-fit:contain;padding:0;margin:0;border:0;border-radius:0}
-#threeTap .fj-feature .fj-newslabel{display:grid;gap:7px;padding:15px 0;text-align:left}
-#threeTap .fj-newslabel small{font-size:.94rem;color:#9d430c;font-weight:800}
-#threeTap .fj-newslabel strong{font-size:clamp(1.22rem,2.25vw,1.86rem);font-weight:850;color:#0b406b;line-height:1.45;letter-spacing:.01em}
-#threeTap .fj-feature .fj-read{font-size:1rem;color:#075891;font-weight:750;text-decoration:underline;text-underline-offset:4px}
-#threeTap .fj-feature:not([open]) .fj-read span:last-child,#threeTap .fj-feature[open] .fj-read span:first-child{display:none}
-#threeTap .fj-plus{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#075891;color:white;position:relative}
-#threeTap .fj-plus:before,#threeTap .fj-plus:after{content:'';width:20px;height:3px;border-radius:2px;background:currentColor;position:absolute}
-#threeTap .fj-plus:after{transform:rotate(90deg)}
-#threeTap .fj-feature[open] .fj-plus:after{display:none}
-#threeTap .fj-featurebody{padding:clamp(16px,3.2vw,38px);background:#fff;border-top:1px solid #c2d8e8;line-height:1.8;text-align:left;overflow-wrap:anywhere;line-break:strict}
-#threeTap .fj-featurebody :is(p,li){font-size:1rem;white-space:pre-line;line-height:1.95;color:#193c55;margin:0 0 12px}
-#threeTap .fj-featurebody h4{font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.55;text-wrap:balance;color:#083e6a}
-#threeTap .fj-featurebody h5{margin:22px 0 10px;font-size:1.15rem;color:#075891}
+#threeTap .fj-featurebody{padding:clamp(16px,3.2vw,38px);background:#fff;border-top:1px solid var(--line);line-height:1.8;text-align:left;overflow-wrap:anywhere;line-break:strict}
+#threeTap .fj-featurebody :is(p,li){font-size:1rem;white-space:pre-line;line-height:1.95;color:var(--ink);margin:0 0 12px}
+#threeTap .fj-featurebody h4{font-size:clamp(1.1rem,2.2vw,1.55rem);line-height:1.55;text-wrap:balance;color:var(--navy)}
+#threeTap .fj-featurebody h5{margin:22px 0 10px;font-size:1.15rem;color:var(--deep)}
 #threeTap .fj-featurebody ul{margin:0 0 12px;padding-left:1.4em;list-style:disc}
 #threeTap .fj-featurebody li{list-style:disc}
-#threeTap .fj-featurebody .fj-newsdate,#threeTap .fj-featurebody .fj-citation{color:#496074;font-size:.9rem}
+#threeTap .fj-featurebody .fj-newsdate,#threeTap .fj-featurebody .fj-citation{color:var(--row-muted,#725642);font-size:.9rem}
 #threeTap .fj-report-images{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px;margin:18px auto}
 #threeTap .fj-report-images img{border-radius:10px}
-#threeTap .fj-featurebody button{font:inherit;cursor:pointer;display:block;padding:9px 22px;border:1px solid #82b1d0;min-height:46px;font-weight:750;border-radius:28px;color:#075891;background:white;margin:16px auto 0}
-#threeTap .fj-featurebody button:hover{background:#eaf5ff}
+#threeTap .fj-featurebody button{font:inherit;cursor:pointer;display:block;padding:9px 22px;border:1px solid var(--line);min-height:46px;font-weight:750;border-radius:28px;color:var(--deep);background:white;margin:16px auto 0}
+#threeTap .fj-featurebody button:hover{background:var(--pale)}
 #threeTap #fj-press h4,#threeTap #partGuide h4{line-break:strict;word-break:normal;overflow-wrap:normal;text-wrap:balance}
 #vacancies .fj-ins-help{display:inline-block;color:var(--deep);font-weight:700;margin:0 4px;text-decoration:underline}
 @media(max-width:650px){
- #threeTap .fj-feature>summary{grid-template-columns:minmax(0,1fr) auto;gap:0 6px;padding:0 0 3px}
- #threeTap .fj-feature .fj-cover{grid-column:1/-1}
- #threeTap .fj-feature .fj-newslabel{padding:14px 0 14px 15px;gap:5px}
- #threeTap .fj-feature .fj-newslabel small{font-size:.875rem}
- #threeTap .fj-feature .fj-newslabel strong{font-size:clamp(1.05rem,4.55vw,1.3rem);letter-spacing:0;line-height:1.5}
- #threeTap .fj-feature .fj-plus{width:38px;height:38px;margin-right:12px}
  #threeTap .fj-report-images{grid-template-columns:minmax(0,1fr)}
 }
 
@@ -2309,7 +2288,7 @@ body.fj-intl-visible{overflow:hidden}
 @media(max-width:1020px){#threeTap .fj-supportline{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){#threeTap .fj-supportline{grid-template-columns:minmax(0,1fr);gap:10px;padding-top:15px}
  #threeTap .fj-supportline a{min-height:52px;padding:9px 12px;gap:8px;font-size:.92rem;border-radius:14px}}
-#threeTap .fj-more a,#threeTap .fj-lanes a,#threeTap .fj-start a,#threeTap .fj-learning a,#threeTap .fj-social a{color:#095888;font-weight:750;text-decoration:underline;text-underline-offset:.22em;line-height:1.75;font-size:1rem}
+#threeTap .fj-more a,#threeTap .fj-lanes a,#threeTap .fj-start a,#threeTap .fj-learning a,#threeTap .fj-social a{color:var(--deep);font-weight:750;text-decoration:underline;text-underline-offset:.22em;line-height:1.75;font-size:1rem}
 #vacancies .fj-order{width:fit-content;max-width:100%;padding:2px 2px 2px 14px;font-size:.94rem;margin:10px 0 8px auto;flex-wrap:wrap}
 #vacancies .fj-order select{min-height:40px}
 #vacancies .v-entry .fj-rail{font-size:1rem;color:var(--deep);font-weight:750}
@@ -2317,11 +2296,11 @@ body.fj-intl-visible{overflow:hidden}
 #vacancies .v-entry .fj-flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
 #vacancies .v-entry .fj-flags span{font-size:.89rem;line-height:1.5;background:var(--cream);color:var(--navy);font-weight:700;padding:4px 9px;border-radius:8px;margin:0}
 #vacancies .v-entry .fj-jobdate{font-size:.875rem;color:var(--search-muted)}
-.fj-start,.fj-path{margin:24px auto;background:white;border-radius:22px;padding:clamp(18px,2.5vw,36px);text-align:left;color:#173d58}
+.fj-start,.fj-path{margin:24px auto;background:white;border-radius:22px;padding:clamp(18px,2.5vw,36px);text-align:left;color:var(--ink)}
 #workSupport,#partGuide,#careerPath,#fj-license,#fj-press,#firstMonth{scroll-margin-top:calc(var(--head,90px) + 15px)}
-#threeTap :is(.fj-path,.fj-start) :is(h3,h4,p){margin:0;text-align:left;line-height:1.8;letter-spacing:.014em;font-size:1rem;color:#203f54}
-#threeTap :is(.fj-path,.fj-start) h3{line-height:1.45;color:#143f61;font-size:clamp(1.35rem,2.1vw,1.8rem)}
-#threeTap :is(.fj-path,.fj-start) h4{font-size:1.1rem;margin-bottom:6px;line-height:1.6;color:#075891}
+#threeTap :is(.fj-path,.fj-start) :is(h3,h4,p){margin:0;text-align:left;line-height:1.8;letter-spacing:.014em;font-size:1rem;color:var(--ink)}
+#threeTap :is(.fj-path,.fj-start) h3{line-height:1.45;color:var(--navy);font-size:clamp(1.35rem,2.1vw,1.8rem)}
+#threeTap :is(.fj-path,.fj-start) h4{font-size:1.1rem;margin-bottom:6px;line-height:1.6;color:var(--deep)}
 #threeTap .fj-start-head>div>p,#threeTap .fj-path .fj-eyebrow{color:#a33e00;font-weight:800;margin-bottom:5px;font-size:.94rem}
 .fj-start-head,.fj-pathlinks,.fj-partcall{display:flex;align-items:center;justify-content:space-between;gap:12px 25px;flex-wrap:wrap}
 .fj-start .fj-steps,.fj-path .fj-lanes,.fj-path .fj-milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 25px;margin:22px 0 0}
@@ -2330,21 +2309,21 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap .fj-partcall h4{color:#14634c}
 .fj-partcall>div:first-child{flex:2 1 440px}
 .fj-partcall>div+div{flex:1 1 240px;display:grid;gap:8px;justify-items:center}
-#threeTap .fj-partcall>div+div a:first-child,.compareCard .fj-current{display:flex;align-items:center;justify-content:center;border-radius:24px;font-weight:750;line-height:1.5;color:white;background:#075891;padding:12px 16px;text-decoration:none;text-align:center;font-size:1rem}
+#threeTap .fj-partcall>div+div a:first-child,.compareCard .fj-current{display:flex;align-items:center;justify-content:center;border-radius:24px;font-weight:750;line-height:1.5;color:white;background:var(--deep);padding:12px 16px;text-decoration:none;text-align:center;font-size:1rem}
 #threeTap .fj-partcall>div+div a:first-child{background:#11634f}
 .compareCard .fj-current{width:100%;margin:13px 0 4px}
 #threeTap .fj-path :is(.fj-lanes,.fj-milestones){grid-template-columns:repeat(2,minmax(0,1fr))}
-#threeTap .fj-milestones>div{padding:clamp(15px,1.8vw,24px);background:#edf6fc;border-radius:16px}
+#threeTap .fj-milestones>div{padding:clamp(15px,1.8vw,24px);background:var(--pale);border-radius:16px}
 #threeTap .fj-milestones>div+div{background:#fff5e6}
 #threeTap .fj-milestones>div+div h4{color:#953804}
-#threeTap .fj-milestones strong,.fj-record strong{font-family:Arial,sans-serif;color:#075891;display:block;font-size:clamp(2.5rem,4vw,3.5rem);line-height:1.2;letter-spacing:-.035em;margin:2px 0 9px}
+#threeTap .fj-milestones strong,.fj-record strong{font-family:Arial,sans-serif;color:var(--deep);display:block;font-size:clamp(2.5rem,4vw,3.5rem);line-height:1.2;letter-spacing:-.035em;margin:2px 0 9px}
 #threeTap .fj-milestones>div+div strong,.fj-record strong{color:#a53d00}
 #threeTap .fj-milestones strong span,.fj-record strong span{font-size:1.3rem;margin-left:.2em;letter-spacing:normal}
 #threeTap .fj-path p.fj-bridge{font-size:1.1rem;line-height:1.7;margin:20px 0 0}
 #threeTap .fj-lanes{margin:15px 0 22px}
 #threeTap .fj-lanes a,#threeTap .fj-more a{display:inline-block;padding:8px 0}
-#threeTap .fj-more{padding:0;border:0;border-top:1px solid #cfdee9;box-shadow:none;border-radius:0;background:white;margin:0}
-#threeTap .fj-more summary{display:list-item;cursor:pointer;line-height:1.7;color:#075891;font-size:1.06rem;font-weight:750;background:white;list-style:disclosure-closed inside;padding:15px 0}
+#threeTap .fj-more{padding:0;border:0;border-top:1px solid var(--line);box-shadow:none;border-radius:0;background:white;margin:0}
+#threeTap .fj-more summary{display:list-item;cursor:pointer;line-height:1.7;color:var(--deep);font-size:1.06rem;font-weight:750;background:white;list-style:disclosure-closed inside;padding:15px 0}
 #threeTap .fj-more[open] summary{list-style-type:disclosure-open}
 #threeTap .fj-more p{margin:0 0 8px}
 #threeTap .fj-more .fj-pathlinks{justify-content:flex-start;gap:4px 28px}
@@ -2375,22 +2354,16 @@ body.fj-intl-visible{overflow:hidden}
  #threeTap .fj-choices .fj-shift{font-size:.85rem}
 }
 .fj-nobr{white-space:nowrap}
-#threeTap .fj-stories{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.5vw,40px);margin:28px 0 8px;padding:24px 0 18px;border-top:1px solid #cedfea}
-#threeTap .fj-stories .fj-intag{font-weight:750;color:#9e410e;margin:0 0 6px;letter-spacing:.03em;font-size:.94rem}
-#threeTap .fj-stories h4{font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.55;color:#163f5d;margin-bottom:10px}
-#threeTap .fj-stories .fj-press-note{background:#edf6fc;border-radius:14px;margin:14px 0 6px;padding:17px 18px 10px}
-#threeTap .fj-press-note b{display:block;color:#064e84;margin-bottom:6px;line-height:1.55}
-#threeTap .fj-stories a{display:inline-block;padding:9px 0}
 #threeTap .fj-record{display:flex;justify-content:space-between;padding:14px 0 10px;margin:14px auto 0;background:#fff5e6;border-radius:14px;color:#81411e;line-height:1.6;font-weight:bold}
 #threeTap .fj-record>div{flex:1;text-align:center}
 #threeTap .fj-record>div+div{border-left:1px solid #e5c3a4}
 #threeTap .fj-record strong{font-size:clamp(2rem,3vw,3.1rem);margin:3px 0}
 #threeTap .fj-record strong span{font-size:1rem}
 #threeTap .fj-source{font-size:.9rem;color:#624b36;margin:7px 0 10px}
-#threeTap .fj-related{border-top:1px solid #cedfea;display:flex;align-items:center;justify-content:flex-start;gap:7px 12px;flex-wrap:wrap;padding-top:18px;margin:0}
+#threeTap .fj-related{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:flex-start;gap:7px 12px;flex-wrap:wrap;padding-top:18px;margin:0}
 #threeTap .fj-related b{margin-right:6px}
-#threeTap .fj-related a{display:inline-flex;align-items:center;justify-content:center;background:#f5faff;border:1px solid #b4cfdf;color:#0d547f;line-height:1.5;min-height:44px;text-decoration:none;padding:0 17px;border-radius:28px;font-weight:700}
-#threeTap .fj-related a:hover{background:#e7f2fc;text-decoration:underline}
+#threeTap .fj-related a{display:inline-flex;align-items:center;justify-content:center;background:var(--pale);border:1px solid var(--line);color:var(--deep);line-height:1.5;min-height:44px;text-decoration:none;padding:0 17px;border-radius:28px;font-weight:700}
+#threeTap .fj-related a:hover{background:var(--pale);text-decoration:underline}
 #benefits-study{scroll-margin-top:calc(var(--head,90px) + 22px)}
 @media(max-width:850px){#threeTap .fj-stories{grid-template-columns:1fr}#threeTap .fj-related b{width:100%}}
 @media(max-width:620px){
@@ -2404,39 +2377,38 @@ body.fj-intl-visible{overflow:hidden}
 </style>
 <style id="fj-employment-info">
 #threeTap #fj-press,#threeTap #fj-license{min-width:0}
-#threeTap #insPlan{border:1px solid #b4cfdf;background:#f2f8fb;border-radius:14px;padding:0 14px;margin:14px 0}
-#threeTap #insPlan summary{cursor:pointer;list-style:disclosure-closed inside;display:list-item;color:#075587;background:transparent;font-size:1rem;line-height:1.6;font-weight:750;padding:14px 0;text-align:left}
+#threeTap #insPlan{border:1px solid var(--line);background:var(--pale);border-radius:14px;padding:0 14px;margin:14px 0}
+#threeTap #insPlan summary{cursor:pointer;list-style:disclosure-closed inside;display:list-item;color:var(--deep);background:transparent;font-size:1rem;line-height:1.6;font-weight:750;padding:14px 0;text-align:left}
 #threeTap #insPlan[open] summary{list-style-type:disclosure-open}
-#threeTap #insPlan summary::after,#threeTap #insPlan summary::before{content:none}
+#threeTap #insPlan summary::before{content:none}
 #threeTap #insPlan .insInputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-#threeTap #insPlan label{color:#204968;font-weight:700;text-align:left;display:block;line-height:1.5;font-size:.93rem;min-width:0}
+#threeTap #insPlan label{color:var(--ink);font-weight:700;text-align:left;display:block;line-height:1.5;font-size:.93rem;min-width:0}
 #threeTap #insPlan label:first-child{grid-column:1/-1}
-#threeTap #insPlan select{display:block;appearance:auto;background:white;border:1px solid #8baec3;width:100%;min-width:0;min-height:46px;border-radius:9px;font-size:16px;line-height:1.5;font-weight:500;color:#173d57;margin:4px 0 0;padding:7px}
+#threeTap #insPlan select{display:block;appearance:auto;background:white;border:1px solid var(--line);width:100%;min-width:0;min-height:46px;border-radius:9px;font-size:16px;line-height:1.5;font-weight:500;color:var(--ink);margin:4px 0 0;padding:7px}
 #threeTap #insPlan .insRead{padding:12px 14px;margin-bottom:14px;background:white;border-radius:10px;text-align:left}
-#threeTap #insPlan .insNote,#threeTap #insPlan #insStatus,#threeTap #fj-press .insOffice{font-size:.89rem;line-height:1.65;color:#34576c;margin:10px 0}
+#threeTap #insPlan .insNote,#threeTap #insPlan #insStatus,#threeTap #fj-press .insOffice{font-size:.89rem;line-height:1.65;color:var(--row-muted,#725642);margin:10px 0}
 #threeTap #fj-press .insOffice{display:block;margin:2px 0 0}
 #threeTap #insPlan .insRead b{color:#85440c;font-weight:750;font-size:.9rem}
-#threeTap #insPlan #insExample{font-size:1rem;line-height:1.75;letter-spacing:0;color:#163f5d;margin:4px 0 10px;user-select:text}
-#threeTap #insCopy{background:#085984;color:#fff;font-size:.94rem;line-height:1.5;border:0;border-radius:30px;font-weight:bold;cursor:pointer;min-height:44px;padding:8px 15px;margin-right:8px}
+#threeTap #insPlan #insExample{font-size:1rem;line-height:1.75;letter-spacing:0;color:var(--navy);margin:4px 0 10px;user-select:text}
+#threeTap #insCopy{background:var(--deep);color:#fff;font-size:.94rem;line-height:1.5;border:0;border-radius:30px;font-weight:bold;cursor:pointer;min-height:44px;padding:8px 15px;margin-right:8px}
 #threeTap #insPlan :focus-visible{outline:3px solid #aa4700;outline-offset:3px}
 #selectionTiming,#payExamples{scroll-margin-top:calc(var(--head,90px) + 16px)}
-#applyFlow #selectionTiming{border-radius:15px;background:#edf6fb;padding:clamp(15px,2.4vw,26px);text-align:left;margin:8px 0 20px}
-#applyFlow #selectionTiming h3,#threeTap .payExamples caption{font-size:1.14rem;line-height:1.6;font-weight:750;color:#16466a;text-align:left;margin:0}
-#selectionTiming dl,#selectionTiming dd,#applyFlow #selectionTiming p{margin:0;line-height:1.8;font-size:1rem;color:#203f54}
+#applyFlow #selectionTiming h3,#threeTap .payExamples caption{font-size:1.14rem;line-height:1.6;font-weight:750;color:var(--navy);text-align:left;margin:0}
+#selectionTiming dl,#selectionTiming dd,#applyFlow #selectionTiming p{margin:0;line-height:1.8;font-size:1rem;color:var(--ink)}
 #selectionTiming dl{margin:8px 0}
 #selectionTiming dl>div{display:grid;grid-template-columns:minmax(8em,20%) 1fr;padding:10px 0;gap:6px}
-#selectionTiming dl>div+div{border-top:1px solid #ccdfed}
-#selectionTiming dt{color:#005588;font-weight:bold}
-#selectionTiming a{color:#07598a;font-weight:bold;text-decoration:underline;text-underline-offset:3px}
-#threeTap .payExamples{margin:14px 0 16px;border:1px solid #c5dbe9;border-radius:14px;overflow:hidden;text-align:left}
-#threeTap .payExamples table{display:table;width:100%;table-layout:fixed;margin:0;border-collapse:collapse;line-height:1.65;font-size:1rem;color:#153f60}
-#threeTap .payExamples caption{background:#075788;color:white;font-size:1.06rem;padding:10px 16px}
+#selectionTiming dl>div+div{border-top:1px solid var(--line)}
+#selectionTiming dt{color:var(--deep);font-weight:bold}
+#selectionTiming a{color:var(--deep);font-weight:bold;text-decoration:underline;text-underline-offset:3px}
+#threeTap .payExamples{margin:14px 0 16px;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:left}
+#threeTap .payExamples table{display:table;width:100%;table-layout:fixed;margin:0;border-collapse:collapse;line-height:1.65;font-size:1rem;color:var(--ink)}
+#threeTap .payExamples caption{background:var(--deep);color:white;font-size:1.06rem;padding:10px 16px}
 #threeTap .payExamples caption span{margin-left:10px;white-space:nowrap;font-size:.86rem}
 #threeTap .payExamples :is(th,td){text-align:left;vertical-align:middle;border:0;padding:11px 16px;font-weight:bold}
-#threeTap .payExamples thead th{background:#edf6fb;color:#224c67;font-size:.91rem}
+#threeTap .payExamples thead th{background:var(--pale);color:var(--ink);font-size:.91rem}
 #threeTap .payExamples tr>*:last-child{width:39%;text-align:right}
-#threeTap .payExamples tbody tr{border-bottom:1px solid #d9e5ed}
-#threeTap .payExamples tbody th span{display:block;color:#385265;font-weight:500;font-size:.9rem}
+#threeTap .payExamples tbody tr{border-bottom:1px solid var(--line)}
+#threeTap .payExamples tbody th span{display:block;color:var(--row-muted,#725642);font-weight:500;font-size:.9rem}
 #threeTap .payExamples tbody td{font-size:1.15rem;word-break:keep-all;line-break:strict;color:#93400e;font-variant-numeric:tabular-nums}
 #threeTap #payExamples p{font-size:.91rem;line-height:1.75;margin:0;padding:12px 16px}
 @media(max-width:570px){
@@ -2451,11 +2423,10 @@ body.fj-intl-visible{overflow:hidden}
 @media(max-width:366px){
  #threeTap .payExamples tbody th span{font-size:.875rem;letter-spacing:0}
 }
-#threeTap #fj-press-title{font-size:clamp(1.03rem,1.5vw,1.35rem)}
-#threeTap #fj-press .insPlaces{margin:12px 0 14px;border-block:1px solid #cedfea;color:#203f54;font-size:1rem;line-height:1.7;text-align:left}
+#threeTap #fj-press .insPlaces{margin:12px 0 14px;border-block:1px solid var(--line);color:var(--ink);font-size:1rem;line-height:1.7;text-align:left}
 #threeTap #fj-press .insPlaces div{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:13px 0}
-#threeTap #fj-press .insPlaces div+div{border-top:1px dotted #abc5d7}
-#threeTap #fj-press .insPlaces dt{color:#075891;font-weight:750;min-width:4.2em}
+#threeTap #fj-press .insPlaces div+div{border-top:1px dotted var(--line)}
+#threeTap #fj-press .insPlaces dt{color:var(--deep);font-weight:750;min-width:4.2em}
 #threeTap #fj-press .insPlaces dd{margin:0}
 #threeTap #fj-press a#insNursery{display:inline-block;padding-top:4px}
 @media(max-width:570px),(min-width:761px) and (max-width:920px){
@@ -2465,23 +2436,23 @@ body.fj-intl-visible{overflow:hidden}
 </style>
 <style id="fj-cook-license">
 #threeTap #fj-license .licenseVoice{margin:10px 0 13px;color:#173e5b}
-#threeTap #fj-license .licenseVoice strong{color:#095887;font-weight:800}
+#threeTap #fj-license .licenseVoice strong{color:var(--deep);font-weight:800}
 #threeTap #examGuide{margin:15px 0 6px;border:1px solid #e9d1b8;background:#fffaf3;border-radius:16px;padding:0 clamp(12px,1.65vw,20px);text-align:left;line-break:strict}
 #threeTap #examGuide :is(h5,h6){font-weight:800;line-height:1.55;letter-spacing:.016em;text-align:left}
 #threeTap #examGuide h5{font-size:1.06rem;color:#833807;margin:14px 0 10px}
-#threeTap #examGuide h6{font-size:1rem;color:#134c70;margin:15px 0 4px}
-#threeTap #examGuide p{font-size:.95rem;line-height:1.78;letter-spacing:.012em;color:#243f52;margin:4px 0 10px;overflow-wrap:anywhere;text-align:left}
+#threeTap #examGuide h6{font-size:1rem;color:var(--navy);margin:15px 0 4px}
+#threeTap #examGuide p{font-size:.95rem;line-height:1.78;letter-spacing:.012em;color:var(--ink);margin:4px 0 10px;overflow-wrap:anywhere;text-align:left}
 #threeTap #examGuide .exampleTime{margin:0 0 9px;display:grid;gap:5px}
 #threeTap #examGuide .exampleTime div{display:flex;align-items:baseline;justify-content:space-between;column-gap:6px;row-gap:0;flex-wrap:wrap;color:#70340f}
 #threeTap #examGuide .exampleTime dt{font-size:.97rem;font-weight:700;line-height:1.6}
 #threeTap #examGuide .exampleTime dd{font-size:1.18rem;line-height:1.55;font-weight:800;white-space:nowrap;color:#993900;margin:0 0 0 auto;font-variant-numeric:tabular-nums}
 #threeTap #examGuide details{background:none;border:0;border-top:1px solid #e9d1b8;margin:12px 0 0;padding:0;border-radius:0;box-shadow:none}
-#threeTap #examGuide summary{display:flex;justify-content:space-between;align-items:center;gap:8px;list-style:none;cursor:pointer;padding:12px 0;background:none;line-height:1.55;font-size:1rem;color:#00558a;font-weight:800;letter-spacing:0;min-height:50px;text-align:left;scroll-margin-top:calc(var(--head,90px) + 20px)}
+#threeTap #examGuide summary{display:flex;justify-content:space-between;align-items:center;gap:8px;list-style:none;cursor:pointer;padding:12px 0;background:none;line-height:1.55;font-size:1rem;color:var(--deep);font-weight:800;letter-spacing:0;min-height:50px;text-align:left;scroll-margin-top:calc(var(--head,90px) + 20px)}
 #threeTap #examGuide summary::before,#threeTap #examGuide summary::after,#threeTap #examGuide summary::-webkit-details-marker{display:none;content:none}
-#threeTap #examGuide summary i{display:inline-flex;align-items:center;justify-content:center;background:#0b5986;color:#fff;font:600 1.12rem/1 Arial;width:26px;height:26px;border-radius:50%;flex:none}
+#threeTap #examGuide summary i{display:inline-flex;align-items:center;justify-content:center;background:var(--deep);color:#fff;font:600 1.12rem/1 Arial;width:26px;height:26px;border-radius:50%;flex:none}
 #threeTap #examGuide summary i::before{content:"+"}
 #threeTap #examGuide details[open] i::before{content:"−"}
-#threeTap #examGuide :is(summary,a):focus-visible{outline:3px solid #006496;outline-offset:3px;border-radius:6px}
+#threeTap #examGuide :is(summary,a):focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:6px}
 #threeTap #examGuide .examBody{margin-bottom:14px}
 #threeTap #examGuide .examBody>p:first-child{margin-top:0}
 #threeTap #examGuide .examLinks{border-top:1px solid #e9d1b8;margin-top:16px;padding:0}
@@ -2538,6 +2509,146 @@ body.fj-intl-visible{overflow:hidden}
  #threeTap .fj-search-board{border-width:4px;border-bottom-width:8px;border-radius:14px}
  #threeTap .fj-search-board .rc-heading{padding:18px 8px 0;margin-bottom:15px}
  #threeTap .fj-search-board .rc-finder{padding:0 12px 23px}
+}
+</style>
+<style id="fj-reading">
+/* 採用案内の共通書式。見出し、補足一行、右端の開閉記号を合わせる。 */
+@media screen{
+ #recruit-main{--row-pad:clamp(15px,2vw,26px);--row-radius:16px;--row-focus:#ac4004;--row-muted:#70513d}
+ #recruit-main :is(.fj-fold,#salaryCalc.extraModule){margin:10px 0 0;min-width:0;max-width:none;width:100%;padding:0;background:#fff;color:var(--ink);border-radius:var(--row-radius);border:1px solid var(--line);box-shadow:none;text-align:left;scroll-margin-top:10px}
+ #recruit-main #salaryCalc.extraModule{border:0;background:transparent}
+ #recruit-main #salaryAccordion{margin:0}
+ #recruit-main .fj-fold>summary,#recruit-main #askStaff .miniFaq summary{display:flex;align-items:center;gap:14px;min-height:62px;color:var(--navy);font-size:1rem;line-height:1.5;font-weight:750;letter-spacing:.01em;padding:13px var(--row-pad);list-style:none;text-align:left;border-radius:var(--row-radius);cursor:pointer}
+ #recruit-main .fj-fold>summary>.rc-ico{color:var(--deep);width:22px;height:22px}
+ #recruit-main .fj-label{display:flex;align-items:baseline;flex:1;gap:4px 24px;flex-wrap:wrap;min-width:0}
+ #recruit-main .fj-label strong{font-size:1.06rem;letter-spacing:.015em;font-weight:800;line-height:1.55}
+ #recruit-main .fj-label small{color:var(--row-muted);font-size:.91rem;font-weight:500;line-height:1.55;letter-spacing:.01em}
+ #recruit-main .fj-fold>summary .fj-label>strong{min-width:min(14em,100%)}
+ #recruit-main .fj-fold[open]>summary{background:var(--cream);border-radius:var(--row-radius) var(--row-radius) 0 0}
+ #recruit-main .fj-inside{padding:16px var(--row-pad) 22px;min-width:0;text-align:left;line-height:1.8;overflow-wrap:anywhere}
+ #recruit-main :is(#threeTap,#moreContents,#seniorVoices,#guide) details.fj-fold.fj-inset{padding-inline:var(--row-pad)}
+ #recruit-main .fj-fold.fj-inset>summary{margin-inline:calc(-1 * var(--row-pad))}
+ #recruit-main .fj-fold :is(.fj-inside,.careerCopy)>:first-child{margin-top:0}
+ #recruit-main .fj-fold :is(.fj-inside,.careerCopy)>:last-child{margin-bottom:0}
+ #recruit-main :is(.fj-fold,.miniFaq details,.fj-more,#insPlan,.salaryDetails,.wardChooser)>summary::-webkit-details-marker{display:none}
+ #recruit-main :is(.fj-fold,.miniFaq details,.fj-more,#insPlan,.salaryDetails,.wardChooser)>summary::after{content:"＋";display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:#fff1de;color:var(--deep);margin-left:auto;line-height:1;font:600 20px/1 Arial,sans-serif;letter-spacing:0}
+ #recruit-main :is(.fj-fold,.miniFaq details,.fj-more,#insPlan,.salaryDetails,.wardChooser)[open]>summary::after{content:"−";background:var(--deep);color:#fff}
+ #recruit-main :is(.fj-fold,.miniFaq details,.fj-more,#insPlan,.salaryDetails,.wardChooser)>summary:focus-visible{outline:3px solid var(--row-focus);outline-offset:-3px}
+ #recruit-main :is(#insPlan,.fj-more,.salaryDetails,.wardChooser)>summary{display:flex;gap:12px;align-items:center;list-style:none;color:var(--navy);padding:12px 0;min-height:50px}
+ #recruit-main #salaryCalc .salaryAccordionBody{padding:0 var(--row-pad)}
+ #recruit-main .fj-group{margin:clamp(32px,4vw,58px) auto 20px}
+ #recruit-main :is(#moreContents,#seniorVoices,#guide,#rcApply) .rc-heading{margin:0 auto 20px}
+ #recruit-main :is(#moreContents,#seniorVoices,#rcApply){padding-block:clamp(36px,4.3vw,62px)}
+ #recruit-main #guide{padding-top:clamp(36px,4.3vw,62px)}
+ #recruit-main #applyFlow .fj-lead{text-align:center;margin:-6px auto 22px;font-size:1rem;color:var(--ink);line-height:1.8}
+ #recruit-main #applyFlow .fj-lead strong{color:var(--deep);display:inline-block}
+ #recruit-main #askStaff{padding-top:clamp(33px,4vw,54px)}
+ #recruit-main #askStaff .miniFaq details{margin:0;padding:0;border-bottom:1px solid var(--line)}
+ #recruit-main #askStaff .miniFaq p{padding:0 12px 15px;margin:0 0 0 32px}
+ #recruit-main #askStaff .miniFaq summary{padding-inline:10px}
+ #recruit-main #askStaff .miniFaq summary:before{font-size:1rem}
+ #recruit-main #threeTap .fj-go{display:inline-flex;min-height:44px;align-items:center;margin-top:10px;color:var(--deep);font-weight:750}
+ #recruit-main #threeTap .fj-partcall{margin:0;padding:0;background:none}
+ #recruit-main #threeTap .fj-steps{margin-top:0}
+ #recruit-main #threeTap .fj-feature .fj-cover{width:min(100%,440px);margin:8px auto 16px;border-radius:12px}
+ #recruit-main .fj-feature .fj-date{text-align:center;font-size:.9rem;color:var(--row-muted)}
+ #recruit-main #threeTap .fj-featurebody{padding:18px 0}
+ #recruit-main #threeTap .fj-milestones>div:first-child{background:#edf5f1}
+ #recruit-main #threeTap .fj-milestones>div:first-child :is(h4,strong){color:#215143}
+ #recruit-main #threeTap .fj-learning .fj-inside{max-width:830px;margin:auto}
+ #recruit-main #threeTap #fj-press .insInputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #recruit-main #threeTap .fj-learning .fj-record{margin:0}
+ #recruit-main #threeTap .fj-inside :is(p,dd){line-height:1.8}
+ #recruit-main :is(.fj-current,.fj-partcall>div+div a:first-child){background:var(--deep)}
+ #recruit-main .workSection{margin:0;padding:0}
+ #recruit-main #moreContents .careerGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:0;align-items:start}
+ #recruit-main #moreContents .careerCard{display:block;padding:0;min-width:0;border:0;background:none;margin:0}
+ #recruit-main #moreContents .fj-job{margin:0}
+ #recruit-main #moreContents .careerArt{width:64px;flex:0 0 64px;background:transparent;align-self:center;display:block}
+ #recruit-main #moreContents .careerArt img{display:block;height:66px;max-height:66px;width:100%;object-fit:contain!important;object-position:center}
+ #recruit-main .fj-job>summary .fj-label{display:grid;gap:3px;grid-template-columns:minmax(0,1fr)}
+ #recruit-main .fj-job>summary .fj-label>strong{min-width:0}
+ #recruit-main #moreContents .careerCopy{padding:16px var(--row-pad)}
+ #recruit-main .fj-job-actions{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;margin:12px 0 4px}
+ #recruit-main .fj-job-actions a{margin:0;line-height:1.6;font-weight:700;min-height:42px;display:inline-flex;align-items:center}
+ #recruit-main .fj-job-actions .miniLink{color:var(--deep)}
+ #recruit-main .workSection>.small{font-size:.89rem;margin:16px auto 20px;color:var(--row-muted)}
+ #recruit-main #jobCompare .compareActions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px}
+ #recruit-main #jobCompare .compareActions a{flex:1 1 auto}
+ #recruit-main #guide .jd-intro .jd-copy{padding:clamp(16px,2vw,28px);border:none}
+ #recruit-main #guide .jd-intro{gap:0}
+ @media(hover:hover){
+  #recruit-main :is(.fj-fold,.miniFaq details)>summary:hover{background:#fff6ea}
+ }
+ @media(max-width:880px){
+  #recruit-main .fj-label{display:grid;gap:2px;grid-template-columns:minmax(0,1fr)}
+  #recruit-main .fj-fold>summary .fj-label>strong{min-width:0}
+  #recruit-main #moreContents .careerGrid{grid-template-columns:1fr;gap:9px}
+ }
+ @media(max-width:720px){
+  #recruit-main{--row-radius:14px;--row-pad:13px}
+  #recruit-main .fj-fold>summary,#recruit-main #askStaff .miniFaq summary{padding-block:12px;gap:10px;font-size:.97rem}
+  #recruit-main .fj-label strong{font-size:1rem}
+  #recruit-main .fj-label small{font-size:.875rem}
+  #recruit-main .fj-fold>summary>.rc-ico{width:19px;height:19px}
+  #recruit-main #moreContents .careerArt{width:46px;flex-basis:46px}
+  #recruit-main #moreContents .careerArt img{height:52px}
+  #recruit-main #askStaff .miniFaq p{margin-left:20px}
+  #recruit-main #jobCompare .compareCard{padding:14px}
+  #recruit-main .fj-inside{padding-block:14px}
+  #recruit-main #threeTap #fj-press .insInputs{grid-template-columns:1fr}
+  #recruit-main .rc-heading .sub{margin-top:6px}
+  #recruit-main #applyFlow .fj-lead{font-size:.94rem}
+ }
+ @media(max-width:370px){
+  #recruit-main .fj-fold>summary{gap:8px}
+  #recruit-main #moreContents .careerArt{width:36px;flex-basis:36px}
+  #recruit-main .fj-fold>summary .fj-label strong{font-size:.95rem}
+ }
+}
+
+</style>
+<style id="fj-schoolhouse">
+/* 採用ページ共通。木目は化粧板と余白に限定し、求人票・入力面・帳票はそのままに。 */
+@media screen {
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main{
+  --school-ink:#53331f;--school-green:#214d40;--school-paper:#fffcf6;
+  --school-grain:repeating-linear-gradient(1deg,#b66d270a 0 1px,transparent 2px 7px,#fff6dc4d 8px,transparent 9px 15px),
+   repeating-radial-gradient(ellipse 290px 20px at 20% 32px,transparent 0 27%,#a462250a 29%,transparent 33% 57%);
+  --school-oak:var(--school-grain),linear-gradient(105deg,#f5d49f,#ffe5b8 40%,#edc28a);
+  --school-wall:linear-gradient(90deg,#fffaf0aa,transparent 35%,#fff9ed61),repeating-linear-gradient(0deg,#b978381c 0 1px,#fffdf1a6 1px 3px,transparent 3px 78px),var(--school-grain),linear-gradient(100deg,#faecda,#fff4e2 55%,#f9ead4);
+  background:var(--school-paper)
+ }
+ /* 入口の札、主要な見出しと共通の横板 */
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-hero{background:var(--school-wall)}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-wave path{fill:#faf0de}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-category,
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main :is(.fj-group,:is(#quizIntro,.workSection,#seniorVoices,#guide,#applyFlow,#askStaff) .rc-heading)>p:first-child{
+  display:block;width:fit-content;max-width:100%;padding:.42em 1.28em;
+  border-radius:6px;color:var(--school-ink);border:1px solid #daa86a;
+  background:radial-gradient(circle at 9px 50%,#af7c44 1.4px,transparent 1.9px),
+   radial-gradient(circle at calc(100% - 9px) 50%,#af7c44 1.4px,transparent 1.9px),var(--school-oak);
+  box-shadow:inset 0 1px 0 #fff7dfb8,0 2px #c59056,0 4px 6px #612e0a12
+ }
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main :is(.fj-group,:is(#quizIntro,.workSection,#seniorVoices,#guide,#applyFlow,#askStaff) .rc-heading)>p:first-child{
+  margin:0 auto 13px;letter-spacing:.13em
+ }
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-tint{background:var(--school-wall)}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-warm{background:#fcf4e8}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-hero+.rc-tint{background:linear-gradient(#faf0de,transparent 100px),var(--school-wall)}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main :is(.rc-tint,.rc-warm,#entry){
+  box-shadow:inset 0 -3px #b47a433b,inset 0 -9px #d8a66a78,inset 0 -11px #fff5da94
+ }
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main :is(#freshJobs,#quizIntro){
+  background-color:#fffefa;box-shadow:0 1px 0 1px #ba814747,0 4px 0 #e5bc88,0 7px 12px #69391312
+ }
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main #threeTap :is(.fj-steps,.fj-lanes) h4,body:not(.resumeMode,.diagnosisResultMode) #recruit-main #freshJobs h3{color:var(--school-green)}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main :is(#newgrad,#entry){background:var(--school-wall)}
+ body:not(.resumeMode,.diagnosisResultMode) #recruit-main #newgrad{box-shadow:0 2px 0 #d8ac76}
+ @media(max-width:720px){
+  body:not(.resumeMode,.diagnosisResultMode) #recruit-main .rc-category{margin-inline:auto}
+  body:not(.resumeMode,.diagnosisResultMode) #recruit-main :is(.rc-tint,.rc-warm,#entry){box-shadow:inset 0 -2px #b47a433b,inset 0 -6px #d8a66a78}
+ }
 }
 </style>
 </head>
@@ -2701,12 +2812,12 @@ body.fj-intl-visible{overflow:hidden}
         <div class="schedule-help"><a id="simpleExact" rel="noopener noreferrer" target="_blank" hidden></a><button type="button" id="simpleClearSchedule" hidden>勤務日数・時間だけ外す</button><a href="#scheduleHelp">勤務日数・時間を相談したい方へ</a></div>
         <p class="rc-note" id="scheduleNote" aria-live="polite">勤務条件は各求人票でご確認ください。</p>
         <div class="fj-supportline" role="navigation" aria-label="働き方と応募のご案内">
-          <a href="#workSupport"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg><span><span>全職種でブランク歓迎</span><span>・初日までの支援</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
-          <a href="#fj-license"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg><span>調理師資格の取得支援</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
-          <a href="#fj-press"><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg><span>社会保険の対象</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#workSupport"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg><span>全職種でブランク歓迎</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#fj-license"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg><span>調理師の資格取得</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#fj-press"><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg><span>パートの社会保険</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
           <a href="#fj-asaichi"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg><span><span>「あさイチ」の</span><span>取材記事</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
-          <a href="#careerPath"><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg><span><span>昇格・休日と</span><span>経験別の給与</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
-          <a href="#applyFlow"><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg><span>応募から結果連絡まで</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#careerPath"><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg><span>昇格と経験別の給与</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
+          <a href="#applyFlow"><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg><span>応募と結果連絡</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
         </div>
       </div>
       </div>
@@ -2728,174 +2839,8 @@ body.fj-intl-visible{overflow:hidden}
         <span class="fj-intl-text"><strong lang="en">For international applicants</strong><span>外国出身の方へ</span></span>
         <span class="fj-intl-count" lang="en">8 languages</span>
       </a>
-<section class="fj-start" id="workSupport" aria-labelledby="fj-start-title">
-  <div class="fj-start-head">
-    <div><p>初出勤までの準備</p><h3 id="fj-start-title">ブランクがあっても、<wbr>初出勤前から本社がサポート。</h3></div>
-    <a href="#firstMonth">初日から1か月の流れを見る</a>
-  </div>
-  <div class="fj-steps">
-    <div><h4><b>01</b>働き方を相談</h4><p>「14時半に仕事を終えたい」「週3日から始めたい」。面接で、希望の曜日や退勤時間をお聞かせください。</p></div>
-    <div><h4><b>02</b>本社で事前説明</h4><p>全職種でブランクのある方を歓迎します。初出勤前に、両国本社で持ち物と仕事の流れを一緒に確認します。給食室で働く方は、手洗いも実際に練習します。</p></div>
-    <div><h4><b>03</b>現場で先輩と確認</h4><p>給食室では手洗いからスタート。食材や器具の置き場所、次の作業を誰に聞くかも、先輩と一つずつ確かめます。</p></div>
-  </div>
-  <div class="fj-partcall" id="partGuide"><div><h4><span style="display:inline-block">すべての現場で、</span><wbr><span style="display:inline-block">扶養内勤務が可能です。</span></h4>
-   <p>パートの方は、希望の収入に合わせて勤務日数や時間を相談できます。<span class="fj-nobr">9:00～14:30</span>の募集は、勤務時間を指定して探せます。</p></div>
-   <div><a href="#vacancies?employment=part&amp;family=1">扶養内のパートを探す</a><a href="#vacancies?employment=part&amp;family=1&amp;hours=9%3A00%EF%BD%9E14%3A30">9:00～14:30に絞って探す</a><a href="#salaryCalc">時給から年収を試算する</a></div>
-  </div>
-<div class="fj-stories">
- <section id="fj-press" aria-labelledby="fj-press-title" class="fj-social">
-   <p class="fj-intag">パートの社会保険</p>
-   <h4 id="fj-press-title"><span class="fj-nobr">社会保険に加入するなら、</span><wbr><span class="fj-nobr">週5日以上が基本です。</span></h4>
-   <dl class="insPlaces">
-    <div><dt>保育園</dt><dd>すべての保育園で、社会保険に加入できる働き方が可能です。<br><a href="#vacancies?employment=part&amp;job=nursery&amp;days=%E9%80%B15%E6%97%A5&amp;q=%E4%BF%9D%E8%82%B2%E5%9C%92" id="insNursery">週5日の保育園パートを探す</a></dd></div>
-    <div><dt>学校給食</dt><dd>学校ごとに異なります。本社人事部にお問い合わせの際は、希望エリアをお伝えください。</dd></div>
-   </dl>
-   <p>週5日は勤務の目安です。契約上の勤務時間などが加入要件に該当する方は、健康保険・厚生年金に加入します。</p>
-   <details id="insPlan" hidden>
-     <summary>希望条件を選んで相談</summary>
-     <div class="insInputs">
-       <label>希望エリア<select id="insPlace"></select></label>
-       <label>勤務日数<select id="insDays"></select></label>
-       <label>勤務時間<select id="insTime"></select></label>
-     </div>
-     <p class="insNote">選んだ条件は送信されません。加入できる勤務枠の有無はお電話でご確認ください。</p>
-     <div class="insRead"><b>お電話での伝え方</b><p id="insExample" aria-live="polite" aria-atomic="true"></p>
-       <button id="insCopy" type="button">相談文をコピー</button><span id="insStatus" role="status"></span>
-     </div>
-   </details>
-   <a href="tel:0356255811"><span class="fj-nobr">本社人事部に相談する</span> <span class="fj-nobr">03-5625-5811</span></a><span class="insOffice">平日 9:00～17:00</span>
- </section>
- <section id="fj-license" class="fj-learning" aria-labelledby="fj-lic-title">
-   <p class="fj-intag">調理師資格取得支援制度</p>
-   <h4 id="fj-lic-title">給食室で働きながら、<wbr>調理師を目指せます。</h4>
-   <div class="fj-record"><div>毎年の合格者<strong>70<span>名以上</span></strong></div><div>合格率<strong>80<span>％超</span></strong></div></div>
-   <p class="fj-source">藤江で調理師試験を受けた方の実績です。</p>
-   <p>申し込みの準備から社内講習、模擬試験の答案の添削まで、先輩社員がサポートします。パートで経験を積み、調理師免許を取得して正社員になった先輩もいます。</p>
-   <p class="licenseVoice"><strong>栄養士の方も多く受験しています。</strong><br>栄養士の資格を持ち、普段の勤務で専ら調理を担当している方も、その経験を生かせます。</p>
-   <section id="examGuide" aria-labelledby="examCaption">
-    <h5 id="examCaption">受験までの勤務期間の目安</h5>
-    <dl class="exampleTime">
-     <div><dt>学校給食のパート</dt><dd>2年3か月</dd></div>
-     <div><dt>正社員・保育園勤務</dt><dd>2年</dd></div>
-    </dl>
-    <p>証明日時点で、対象となる調理経験が<strong class="fj-nobr">通算2年以上</strong>必要です。1か月以上の長期休暇は除きます。</p>
-    <p>藤江の学校給食パートは、夏休みなどで除外する期間が合計3か月の場合の例です。</p>
-    <div class="examPart">
-     <p>パートの受験条件（原則）</p>
-     <strong><span>週4日以上</span> かつ <span>1日実働6時間以上</span></strong>
-     <p>実働時間に休憩は含みません。</p>
-    </div>
-    <div class="examPart" id="chibaExam">
-     <h6>東京都内の学校給食で働く場合も、<wbr>千葉県で受験できますか？</h6>
-     <strong><span>週5日</span>　<span>9:00～15:00</span><small class="fj-nobr">（休憩1時間）</small></strong>
-     <p>はい。この例では<span class="fj-nobr">1日実働5時間</span>となり、千葉県の勤務日数・時間の条件を満たします（令和8年度）。<span class="fj-nobr">通算2年以上</span>の調理経験や学歴などの条件も満たせば、千葉県で受験できます。</p>
-     <a href="https://chouri-ggc.or.jp/chourishishiken/chiba/" target="_blank" rel="noopener noreferrer">千葉県の公式受験案内を見る<span aria-hidden="true"> ↗</span></a>
-    </div>
-    <details>
-     <summary id="cookExam">受験条件と実働時間を見る<i aria-hidden="true"></i></summary>
-     <div class="examBody">
-      <p>以下は令和8年度（2026年度）の受験案内に基づく主な条件です。受験する都県と年度によって扱いが異なるため、申請前に最新の案内をご確認ください。</p>
-      <h6>パートの勤務日数と時間</h6>
-      <p>東京・埼玉・神奈川では、原則として週4日以上と1日実働6時間以上の両方を満たす必要があります。週の合計時間だけでは判断できません。</p>
-      <p>千葉県で受験する場合は、<strong>週5日以上で1日実働5時間以上</strong>、または<strong>週6日以上で1日実働4時間以上</strong>の働き方も対象です。</p>
-      <p>千葉県外にお住まいの方も、千葉県で受験できます。申請には千葉県の受験申請用書類を使います。</p>
-      <h6>調理経験に含まれる仕事</h6>
-      <p>給食室で継続して調理に携わった期間が対象です。食器洗浄や運搬だけを担当した期間や、栄養士の仕事の一部として調理を手伝っただけの期間は含みません。</p>
-      <h6>学歴・施設・証明書</h6>
-      <p>学歴は原則として中学校卒業以上です。給食施設は、東京・埼玉・千葉では継続して1回20食以上または1日50食以上、神奈川では継続して1回20食程度以上の給食を提供する施設が対象です。</p>
-      <p>実務経験は「調理業務従事証明書」で証明します。複数の施設での経験を合算する場合は、受験先の案内に沿って各施設の証明をご用意ください。</p>
-      <nav class="examLinks" aria-label="調理師試験の公式受験案内">
-       <p>受験する地域の公式案内</p>
-       <a href="https://chouri-ggc.or.jp/chourishishiken/all_delegation/" target="_blank" rel="noopener noreferrer">東京・埼玉などの共通条件</a>
-       <a href="https://chouri-ggc.or.jp/chourishishiken/chiba/" target="_blank" rel="noopener noreferrer">千葉県</a>
-       <a href="https://www.pref.kanagawa.jp/docs/e8z/cnt/f4501/p1206945.html" target="_blank" rel="noopener noreferrer">神奈川県</a>
-      </nav>
-     </div>
-    </details>
-   </section>
-   <a href="#benefits-study">資格取得までの流れを見る</a>
- </section>
-</div>
-<details id="fj-asaichi" class="fj-feature">
-  <summary>
-    <img class="fj-cover" width="500" height="300" loading="lazy" decoding="async" src="https://www.fujinoe.com/dcms_media/image/copy_copy_497197839223357477-768x432.jpg" alt="藤江の人事担当・横山が取材に答える様子">
-    <span class="fj-newslabel"><small>2025年2月放送　年収の壁</small><strong>NHK「あさイチ」に<br>取材協力しました</strong><span class="fj-read"><span>写真と記事を読む</span><span>記事を閉じる</span></span></span>
-    <span class="fj-plus" aria-hidden="true"></span>
-  </summary>
-  <article class="fj-featurebody" aria-label="藤江公式ブログの取材記事">
-   <div id="fj-load" role="status">藤江公式ブログから記事を読み込んでいます。</div>
-   <div id="fj-lead"></div>
-   <div class="fj-report-images">
-    <img loading="lazy" decoding="async" width="768" height="437" src="https://www.fujinoe.com/dcms_media/image/497197838586085466-768x437.jpg" alt="取材を受けた藤江の両国本社が入るビル">
-    <img loading="lazy" decoding="async" width="768" height="428" src="https://www.fujinoe.com/dcms_media/image/497197838502723764-768x428.jpg" alt="学校の給食室で揚げパンを作るスタッフ">
-    <img loading="lazy" decoding="async" width="768" height="440" src="https://www.fujinoe.com/dcms_media/image/497197837260685815-768x440.jpg" alt="本社で勤務時間と支援制度について話し合う様子">
-    <img loading="lazy" decoding="async" width="768" height="422" src="https://www.fujinoe.com/dcms_media/image/497197838887813687-768x422.jpg" alt="取材映像を見たNHK「あさイチ」スタジオの様子">
-   </div>
-   <div id="fj-report-text"></div>
-   <p class="fj-citation"><a href="https://www.fujinoe.com/media/news/a17" target="_blank" rel="noopener noreferrer">藤江公式ブログで元の記事を見る</a></p>
-   <button type="button" id="fj-fold">記事を閉じる</button>
-  </article>
-</details>
-<nav class="fj-related" aria-label="Instagramの関連投稿">
- <b>Instagramで見る</b>
- <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/C3y2sSrhshw/">関連投稿</a>
- <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/C5nHODBrOSc/">リール動画 1</a>
- <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/C7ITom1BxBO/">リール動画 2</a>
-</nav>
-</section>
-      <section id="careerTerms" aria-labelledby="careerTitle">
-        <h3 id="careerTitle">中途正社員の給与・休日</h3>
-        <div class="term-grid">
-          <article class="term-item">
-            <h4><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>学校給食の調理</h4>
-            <div class="term-pay"><span>月給<b>238,000</b>円～</span><span>年間休日<b>125</b>日</span></div>
-            <div class="term-detail"><p>学校給食のチーフ・サブチーフは年間休日<span class="fj-nobr">135日</span>。土日祝休みで、年7回の土曜研修には振替休日があります。</p><p>月給には固定残業代11,000円（6時間分）を含みます。</p></div>
-            <a href="#vacancies?employment=full&amp;job=school">学校の正社員求人を見る</a>
-          </article>
-          <article class="term-item">
-            <h4><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>保育園給食の調理</h4>
-            <div class="term-pay"><span>月給<b>248,000</b>円～</span><span>年間休日<b>110</b>日</span></div>
-            <div class="term-detail"><p>日曜・祝日休み。土曜はシフトにより勤務があります。</p><p>月給には固定残業代8,000円（4時間分）を含みます。</p></div>
-            <a href="#vacancies?employment=full&amp;job=nursery">保育園・幼稚園の正社員求人を見る</a>
-          </article>
-        </div>
-        <p class="term-note">月給は諸手当込みです。固定残業代は残業の有無にかかわらず支給し、記載の時間を超えた分の割増賃金は別途支給します。<br>求人一覧には新卒の募集も含まれます。<a href="newgrad/#class27">2027年卒の募集要項・説明会はこちら</a></p>
-      </section>
-<section class="fj-path" id="careerPath" aria-labelledby="careerPathTitle">
-  <p class="fj-eyebrow">経験とキャリア</p>
-  <h3 id="careerPathTitle">給食室で、<wbr>次に目指す仕事。</h3>
-  <div class="fj-milestones">
-   <div><h4>新卒入社3年目の<br>サブチーフ昇格率</h4><strong>88<span>％</span></strong><p>新卒入社3年目の在籍者25名中22名がサブチーフに昇格した実績例です。昇格率は年度により変動します。</p></div>
-   <div><h4>学校給食のチーフ・<br>サブチーフの年間休日</h4><strong>135<span>日</span></strong><p>学校給食の一般社員は年間休日125日。サブチーフに昇格すると、年間休日が10日増えます。</p></div>
-  </div>
-  <p class="fj-bridge"><strong>中途入社の社員も、パートから正社員に登用された方も、サブチーフやチーフを目指せます。</strong></p>
-  <div class="fj-lanes">
-    <div><h4>仲間をまとめる仕事へ</h4><p>サブチーフは調理の進み具合を見ながら、次の作業を仲間に伝えます。チーフは人員配置や衛生管理を含め、給食室全体をまとめます。</p><a href="interviews/#leader">チーフ・サブチーフの声を読む</a></div>
-    <div><h4>栄養士の資格を生かす道も</h4><p>調理の経験は、献立を考えるときにも役立ちます。給食室での作業を思い浮かべながら献立を作り、教室で食育に取り組む学校栄養士の道もあります。</p><a href="interviews/#nutrition">栄養士の先輩の声を読む</a></div>
-  </div>
-  <details class="fj-more"><summary>経験年数・役職と給与の関係</summary>
-   <p>中途採用では、経験や能力を考慮して給与を決定します。学校給食では、社会人経験が1年未満の方に新卒の給与基準を適用する募集があります。</p>
-   <div class="payExamples" id="payExamples">
-    <table><caption>中途採用の月給例<span>諸手当込み</span></caption>
-     <thead><tr><th scope="col">勤務地・経験</th><th scope="col">月給</th></tr></thead>
-     <tbody>
-      <tr><th scope="row">学校給食<span>墨田区八広<br>学校給食未経験</span></th><td>23.8万円～</td></tr>
-      <tr><th scope="row">学校給食<span>墨田区八広<br>サブチーフ経験者</span></th><td>24万円～</td></tr>
-      <tr><th scope="row">保育園給食<span>墨田区緑<br>経験・能力を考慮</span></th><td>24.8万円<wbr>～30万円</td></tr>
-     </tbody></table>
-    <p>2026年12月の求人例です。学校の例は社会人経験1年以上の方が対象です。<br>固定残業代は学校が<span class="fj-nobr">11,000円（6時間分）</span>、保育園が<span class="fj-nobr">8,000円（4時間分）</span>です。残業の有無にかかわらず月給に含まれ、超過分は別途支給します。</p>
-   </div>
-   <p>給与の内訳や固定残業代、応募資格は勤務先ごとにご確認ください。下のリンクから、給与欄に該当の記載がある求人を選べます。</p>
-   <div class="fj-pathlinks"><a href="#vacancies?employment=full&amp;experience=starter">社会人経験1年未満の給与基準</a><a href="#vacancies?employment=full&amp;experience=leader">サブチーフ経験者の給与</a></div>
-  </details>
-  <details class="fj-more"><summary>学校の夏休み中、仕事や給与はどうなりますか？</summary>
-   <p>学校給食の正社員は夏休み中も給与が全額支給されます。研修に参加したり、保育園などの応援に入ったりする日もあります。年7回の土曜研修には振替休日があります。</p>
-   <p>学校給食のパートは、学校の夏・冬・春休みに合わせてお休みになる期間があり、原則としてその間は無給です。保育園給食のパートは夏季に1～4週間のお休みを相談できます。勤務先によって異なります。</p>
-   <a href="#salaryCalc">長期休暇を含めて年収を試算する</a>
-  </details>
-</section>
-      <details class="rc-expand" id="rcDetails">
-        <summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg>職種・地域別の求人と条件比較</summary>
+      <details class="rc-expand fj-fold fj-inset" id="rcDetails">
+        <summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-search"/></svg><span class="fj-label"><strong>職種・地域別の求人</strong><small>希望条件を3つまで保存・比較</small></span></summary>
         <section aria-labelledby="searchHeading" class="searchSection noPrint" id="searchJob"> <div class="sectionHeader"><h2 id="searchHeading">職種・地域別の求人</h2><p class="sub">職種・地域・働く場所から探せます。</p></div> <div class="officialSearch">
 <div class="officialLinksHeader"><strong>公式採用情報から探す</strong><a href="#vacancies?">すべての求人を見る</a></div>
 <div aria-label="求人の探し方" class="searchTabButtons" role="tablist">
@@ -2963,8 +2908,93 @@ body.fj-intl-visible{overflow:hidden}
  <p class="tinyNote">経路を開くと、入力した出発地・行き先がGoogleマップに渡されます。このページでは入力した住所を保存・送信しません。</p>
 </div><div class="applyMain"><a class="btn btnPrimary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank">公式採用HPで求人を探す・応募する</a></div></section>
       </details>
+<div class="rc-heading fj-group"><p>WORK STYLE</p><h2 id="fj-pay-heading">給与と働き方</h2></div>
+<details class="fj-fold" id="careerTerms">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg><span class="fj-label"><strong id="careerTitle">中途正社員の給与・休日</strong><small>学校と保育園の調理職を比較</small></span></summary>
+<div class="fj-inside">
+<div class="term-grid">
+          <article class="term-item">
+            <h4><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>学校給食の調理</h4>
+            <div class="term-pay"><span>月給<b>238,000</b>円～</span><span>年間休日<b>125</b>日</span></div>
+            <div class="term-detail"><p>学校給食のチーフ・サブチーフは年間休日<span class="fj-nobr">135日</span>。土日祝休みで、年7回の土曜研修には振替休日があります。</p><p>月給には固定残業代11,000円（6時間分）を含みます。</p></div>
+            <a href="#vacancies?employment=full&amp;job=school">学校の正社員求人を見る</a>
+          </article>
+          <article class="term-item">
+            <h4><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>保育園給食の調理</h4>
+            <div class="term-pay"><span>月給<b>248,000</b>円～</span><span>年間休日<b>110</b>日</span></div>
+            <div class="term-detail"><p>日曜・祝日休み。土曜はシフトにより勤務があります。</p><p>月給には固定残業代8,000円（4時間分）を含みます。</p></div>
+            <a href="#vacancies?employment=full&amp;job=nursery">保育園・幼稚園の正社員求人を見る</a>
+          </article>
+        </div>
+        <p class="term-note">月給は諸手当込みです。固定残業代は残業の有無にかかわらず支給し、記載の時間を超えた分の割増賃金は別途支給します。<br>求人一覧には新卒の募集も含まれます。<a href="newgrad/#class27">2027年卒の募集要項・説明会はこちら</a></p>
+</div>
+</details>
+<details class="fj-fold fj-start" id="partGuide">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-time"/></svg><span class="fj-label"><strong>扶養内のパート</strong><small>すべての現場で扶養内勤務が可能です</small></span></summary>
+<div class="fj-inside">
+<div class="fj-partcall"><div><p>希望の収入に合わせて、勤務日数や時間を相談できます。</p></div>   <div><a href="#vacancies?employment=part&amp;family=1">扶養内のパートを探す</a><a href="#vacancies?employment=part&amp;family=1&amp;hours=9%3A00%EF%BD%9E14%3A30">9:00～14:30に絞って探す</a><a href="#salaryCalc">時給から年収を試算する</a></div>
+  </div>
+</div>
+</details>
+<details class="fj-fold fj-start fj-social" id="fj-press">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-shield"/></svg><span class="fj-label"><strong id="fj-press-title">パートの社会保険</strong><small>保育園は全園で対応。学校は勤務先によります</small></span></summary>
+<div class="fj-inside">
+<dl class="insPlaces">
+    <div><dt>保育園</dt><dd>全園で加入できる勤務枠があります。<br><a href="#vacancies?employment=part&amp;job=nursery&amp;days=%E9%80%B15%E6%97%A5&amp;q=%E4%BF%9D%E8%82%B2%E5%9C%92" id="insNursery">週5日の保育園パートを探す</a></dd></div>
+    <div><dt>学校給食</dt><dd>学校により異なります。人事部に希望エリアをお伝えください。</dd></div>
+   </dl>
+   <p>週5日以上が勤務の目安です。実際の加入は、契約上の勤務時間などの要件で決まります。</p>
+   <details id="insPlan" hidden>
+     <summary>希望条件を選んで相談</summary>
+     <div class="insInputs">
+       <label>希望エリア<select id="insPlace"></select></label>
+       <label>勤務日数<select id="insDays"></select></label>
+       <label>勤務時間<select id="insTime"></select></label>
+     </div>
+     <p class="insNote">選んだ条件は送信されません。加入できる勤務枠の有無はお電話でご確認ください。</p>
+     <div class="insRead"><b>お電話での伝え方</b><p id="insExample" aria-live="polite" aria-atomic="true"></p>
+       <button id="insCopy" type="button">相談文をコピー</button><span id="insStatus" role="status"></span>
+     </div>
+   </details>
+   <a href="tel:0356255811"><span class="fj-nobr">本社人事部に相談する</span> <span class="fj-nobr">03-5625-5811</span></a><span class="insOffice">平日 9:00～17:00</span>
+</div>
+</details>
+<details class="fj-fold fj-path" id="careerPath">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-cap"/></svg><span class="fj-label"><strong id="careerPathTitle">昇格と経験別の給与</strong><small>役職ごとの仕事と休日、長期休暇中の給与</small></span></summary>
+<div class="fj-inside">
+<div class="fj-milestones">
+   <div><h4>新卒入社3年目の<br>サブチーフ昇格率</h4><strong>88<span>％</span></strong><p>在籍者25名中22名が昇格した例です。年度により異なります。</p></div>
+   <div><h4>学校給食のチーフ・<br>サブチーフの年間休日</h4><strong>135<span>日</span></strong><p>学校給食の一般社員（年125日）より10日増えます。</p></div>
+  </div>
+  <p class="fj-bridge"><strong>中途入社やパートからの社員登用でも、サブチーフやチーフを目指せます。</strong></p>
+  <div class="fj-lanes">
+    <div><h4>仲間をまとめる仕事へ</h4><p>サブチーフは次の作業を仲間に伝え、チーフは人員配置や衛生管理を担います。</p><a href="interviews/#leader">チーフ・サブチーフの声を読む</a></div>
+    <div><h4>栄養士の資格を生かす道も</h4><p>調理経験を生かし、献立づくりや食育に携わる学校栄養士の道もあります。</p><a href="interviews/#nutrition">栄養士の先輩の声を読む</a></div>
+  </div>
+  <details class="fj-more"><summary>経験年数・役職と給与の関係</summary>
+   <p>中途採用では、経験や能力を考慮して給与を決定します。学校給食では、社会人経験が1年未満の方に新卒の給与基準を適用する募集があります。</p>
+   <div class="payExamples" id="payExamples">
+    <table><caption>中途採用の月給例<span>諸手当込み</span></caption>
+     <thead><tr><th scope="col">勤務地・経験</th><th scope="col">月給</th></tr></thead>
+     <tbody>
+      <tr><th scope="row">学校給食<span>墨田区八広<br>学校給食未経験</span></th><td>23.8万円～</td></tr>
+      <tr><th scope="row">学校給食<span>墨田区八広<br>サブチーフ経験者</span></th><td>24万円～</td></tr>
+      <tr><th scope="row">保育園給食<span>墨田区緑<br>経験・能力を考慮</span></th><td>24.8万円<wbr>～30万円</td></tr>
+     </tbody></table>
+    <p>2026年12月の求人例です。学校の例は社会人経験1年以上の方が対象です。<br>固定残業代は学校が<span class="fj-nobr">11,000円（6時間分）</span>、保育園が<span class="fj-nobr">8,000円（4時間分）</span>です。残業の有無にかかわらず月給に含まれ、超過分は別途支給します。</p>
+   </div>
+   <p>給与の内訳・固定残業代・応募資格は各求人票でご確認ください。</p>
+   <div class="fj-pathlinks"><a href="#vacancies?employment=full&amp;experience=starter">社会人経験1年未満の給与基準</a><a href="#vacancies?employment=full&amp;experience=leader">サブチーフ経験者の給与</a></div>
+  </details>
+  <details class="fj-more"><summary>長期休暇中の仕事と給与</summary>
+   <p>学校給食の正社員は夏休み中も給与が全額支給されます。研修に参加したり、保育園などの応援に入ったりする日もあります。年7回の土曜研修には振替休日があります。</p>
+   <p>学校給食のパートは、学校の夏・冬・春休みに合わせてお休みになる期間があり、原則としてその間は無給です。保育園給食のパートは夏季に1～4週間のお休みを相談できます。勤務先によって異なります。</p>
+   <a href="#salaryCalc">長期休暇を含めて年収を試算する</a>
+  </details>
+</div>
+</details>
       <section aria-labelledby="salaryTitle" class="extraModule noPrint" id="salaryCalc">
-<details class="salaryAccordion" id="salaryAccordion"><summary class="salaryAccordionSummary"><span class="roundedMark" aria-hidden="true">¥</span><h3 id="salaryTitle">年収シミュレーター</h3><span class="salaryAccordionToggle" aria-hidden="true">＋</span></summary><div class="salaryAccordionBody"><p class="tinyNote">求人票の金額と働く日数から、年収の目安を計算できます。</p>
+<details class="salaryAccordion fj-fold" id="salaryAccordion"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-calc"/></svg><span class="fj-label"><strong id="salaryTitle">年収シミュレーター</strong><small>時給・月給と勤務日数から試算</small></span></summary><div class="salaryAccordionBody">
 <div class="salaryFields">
 <label>給料の種類<select id="payType"><option value="hour">時給</option><option value="month">月給</option></select></label>
 <label class="hourOnly workplaceSelect">働く場所<select id="payWorkplace"><option value="school">学校給食パート</option><option value="nursery">保育園給食パート</option><option value="other">その他</option></select></label>
@@ -2981,6 +3011,94 @@ body.fj-intl-visible{overflow:hidden}
 <details class="salaryDetails"><summary>休暇・計算方法について詳しく見る</summary><div class="salaryDetailsBody"><div class="payHolidayInfo" id="payHolidayInfo" aria-live="polite"></div><p class="tinyNote">時給制の学校給食パートは、春・夏・冬の長期休暇を考慮し、年収を11か月で割った勤務月ベースの月額平均を表示します。保育園給食パート・その他の時給制は12か月平均です。月給制は求人票に記載された月給を表示します。いずれも実際の毎月の支給額とは異なる場合があります。税金・社会保険料等を引く前の参考値です。実際の休日・給与・休憩は求人票と勤務先でご確認ください。</p></div></details>
 </div></details>
 </section>
+<div class="rc-heading fj-group"><p>SUPPORT</p><h2 id="fj-support-heading">入社前後のサポート</h2></div>
+<details class="fj-fold fj-start" id="workSupport">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg><span class="fj-label"><strong id="fj-start-title">初出勤までの準備</strong><small>全職種でブランクのある方を歓迎します</small></span></summary>
+<div class="fj-inside">
+<div class="fj-steps">
+  <div><h4><b>01</b>面接で相談</h4><p>「週3日」「14時半まで」など、希望の曜日や時間を伺います。</p></div>
+  <div><h4><b>02</b>両国本社で準備</h4><p>持ち物と仕事の流れを確認します。給食室で働く方は手洗いも練習します。</p></div>
+  <div><h4><b>03</b>職場で実践</h4><p>先輩と一緒に手を洗い、食材や器具の置き場所を確認します。</p></div>
+</div>
+<a class="fj-go" href="#firstMonth">初日から1か月の流れを見る</a>
+</div>
+</details>
+<details class="fj-fold fj-start fj-learning" id="fj-license">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg><span class="fj-label"><strong id="fj-lic-title">調理師の資格取得</strong><small>受験に必要な勤務日数・時間と千葉県の受験例</small></span></summary>
+<div class="fj-inside">
+<div class="fj-record"><div>毎年の合格者<strong>70<span>名以上</span></strong></div><div>合格率<strong>80<span>％超</span></strong></div></div>
+   <p class="fj-source">藤江で調理師試験を受けた方の実績です。</p>
+<p>先輩社員が申し込みの準備から社内講習、模擬試験の添削まで支えます。パートで経験を積み、資格取得後に正社員になった先輩もいます。</p>
+<p class="licenseVoice"><strong>栄養士の方も多く受験しています。</strong>専ら調理を担当した経験を生かせます。</p>
+   <section id="examGuide" aria-labelledby="examCaption">
+    <h5 id="examCaption">受験までの勤務期間の目安</h5>
+    <dl class="exampleTime">
+     <div><dt>学校給食のパート</dt><dd>2年3か月</dd></div>
+     <div><dt>正社員・保育園勤務</dt><dd>2年</dd></div>
+    </dl>
+    <p>証明日時点で、対象となる調理経験が<strong class="fj-nobr">通算2年以上</strong>必要です。1か月以上の長期休暇は除きます。</p>
+    <p>藤江の学校給食パートは、夏休みなどで除外する期間が合計3か月の場合の例です。</p>
+    <div class="examPart">
+     <p>パートの受験条件（原則）</p>
+     <strong><span>週4日以上</span> かつ <span>1日実働6時間以上</span></strong>
+     <p>実働時間に休憩は含みません。</p>
+    </div>
+    <div class="examPart" id="chibaExam">
+     <h6>東京都内の学校給食で働く場合も、<wbr>千葉県で受験できますか？</h6>
+     <strong><span>週5日</span>　<span>9:00～15:00</span><small class="fj-nobr">（休憩1時間）</small></strong>
+     <p>はい。この例では<span class="fj-nobr">1日実働5時間</span>となり、千葉県の勤務日数・時間の条件を満たします（令和8年度）。<span class="fj-nobr">通算2年以上</span>の調理経験や学歴などの条件も満たせば、千葉県で受験できます。</p>
+     <a href="https://chouri-ggc.or.jp/chourishishiken/chiba/" target="_blank" rel="noopener noreferrer">千葉県の公式受験案内を見る<span aria-hidden="true"> ↗</span></a>
+    </div>
+    <details>
+     <summary id="cookExam">受験条件と実働時間を見る<i aria-hidden="true"></i></summary>
+     <div class="examBody">
+      <p>以下は令和8年度（2026年度）の受験案内に基づく主な条件です。受験する都県と年度によって扱いが異なるため、申請前に最新の案内をご確認ください。</p>
+      <h6>パートの勤務日数と時間</h6>
+      <p>東京・埼玉・神奈川では、原則として週4日以上と1日実働6時間以上の両方を満たす必要があります。週の合計時間だけでは判断できません。</p>
+      <p>千葉県で受験する場合は、<strong>週5日以上で1日実働5時間以上</strong>、または<strong>週6日以上で1日実働4時間以上</strong>の働き方も対象です。</p>
+      <p>千葉県外にお住まいの方も、千葉県で受験できます。申請には千葉県の受験申請用書類を使います。</p>
+      <h6>調理経験に含まれる仕事</h6>
+      <p>給食室で継続して調理に携わった期間が対象です。食器洗浄や運搬だけを担当した期間や、栄養士の仕事の一部として調理を手伝っただけの期間は含みません。</p>
+      <h6>学歴・施設・証明書</h6>
+      <p>学歴は原則として中学校卒業以上です。給食施設は、東京・埼玉・千葉では継続して1回20食以上または1日50食以上、神奈川では継続して1回20食程度以上の給食を提供する施設が対象です。</p>
+      <p>実務経験は「調理業務従事証明書」で証明します。複数の施設での経験を合算する場合は、受験先の案内に沿って各施設の証明をご用意ください。</p>
+      <nav class="examLinks" aria-label="調理師試験の公式受験案内">
+       <p>受験する地域の公式案内</p>
+       <a href="https://chouri-ggc.or.jp/chourishishiken/all_delegation/" target="_blank" rel="noopener noreferrer">東京・埼玉などの共通条件</a>
+       <a href="https://chouri-ggc.or.jp/chourishishiken/chiba/" target="_blank" rel="noopener noreferrer">千葉県</a>
+       <a href="https://www.pref.kanagawa.jp/docs/e8z/cnt/f4501/p1206945.html" target="_blank" rel="noopener noreferrer">神奈川県</a>
+      </nav>
+     </div>
+    </details>
+   </section>
+   <a href="#benefits-study">資格取得までの流れを見る</a>
+</div>
+</details>
+<details class="fj-fold fj-feature" id="fj-asaichi">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg><span class="fj-label"><strong>NHK「あさイチ」の取材記事</strong><small>「年収の壁」について取材に協力しました</small></span></summary>
+<div class="fj-inside">
+<p class="fj-date">2025年2月放送</p>    <img class="fj-cover" width="500" height="300" loading="lazy" decoding="async" src="https://www.fujinoe.com/dcms_media/image/copy_copy_497197839223357477-768x432.jpg" alt="藤江の人事担当・横山が取材に答える様子">
+  <article class="fj-featurebody" aria-label="藤江公式ブログの取材記事">
+   <div id="fj-load" role="status">藤江公式ブログから記事を読み込んでいます。</div>
+   <div id="fj-lead"></div>
+   <div class="fj-report-images">
+    <img loading="lazy" decoding="async" width="768" height="437" src="https://www.fujinoe.com/dcms_media/image/497197838586085466-768x437.jpg" alt="取材を受けた藤江の両国本社が入るビル">
+    <img loading="lazy" decoding="async" width="768" height="428" src="https://www.fujinoe.com/dcms_media/image/497197838502723764-768x428.jpg" alt="学校の給食室で揚げパンを作るスタッフ">
+    <img loading="lazy" decoding="async" width="768" height="440" src="https://www.fujinoe.com/dcms_media/image/497197837260685815-768x440.jpg" alt="本社で勤務時間と支援制度について話し合う様子">
+    <img loading="lazy" decoding="async" width="768" height="422" src="https://www.fujinoe.com/dcms_media/image/497197838887813687-768x422.jpg" alt="取材映像を見たNHK「あさイチ」スタジオの様子">
+   </div>
+   <div id="fj-report-text"></div>
+   <p class="fj-citation"><a href="https://www.fujinoe.com/media/news/a17" target="_blank" rel="noopener noreferrer">藤江公式ブログで元の記事を見る</a></p>
+   <button type="button" id="fj-fold">記事を閉じる</button>
+  </article>
+<nav class="fj-related" aria-label="Instagramの関連投稿">
+ <b>Instagramで見る</b>
+ <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/p/C3y2sSrhshw/">関連投稿</a>
+ <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/C5nHODBrOSc/">リール動画 1</a>
+ <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/reel/C7ITom1BxBO/">リール動画 2</a>
+</nav>
+</div>
+</details>
     </section>
   </div>
   <div class="rc-shell rc-first noPrint">
@@ -3018,9 +3136,47 @@ body.fj-intl-visible{overflow:hidden}
  </div>
 
 </section>
-  <section class="rc-shell rc-block noPrint" id="jobCompare" aria-labelledby="compareHeading">
-    <div class="rc-heading"><p>WORKPLACE</p><h2 id="compareHeading">学校と保育園、どう違う？</h2></div>
-    <p class="rc-note" style="margin:0 auto 18px;text-align:center"><a href="#careerTerms">中途正社員の給与・休日を比較する</a></p>
+  <div class="rc-tint noPrint" id="moreInfo">
+    <div class="rc-shell rc-block" id="moreContents">
+      <section aria-labelledby="workHeading" class="workSection noPrint"> <div class="rc-heading"><p>JOBS</p><h2 id="workHeading">藤江の6つの仕事</h2><p class="sub">職種を選ぶと、1日の流れと必要な資格がわかります。</p></div><div class="careerGrid"><article class="careerCard" data-job="school">
+<details class="fj-fold fj-job">
+ <summary><span class="careerArt"><img alt="" data-art="art6" decoding="async" height="510" loading="lazy" width="402"></span><span class="fj-label"><strong>学校給食スタッフ</strong><small>時間に合わせてチームで調理</small></span></summary>
+ <div class="careerCopy"><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">食材を確認 → 下処理・切裁 → 調理・配缶 → 洗浄・片付け</p><strong>仕事のポイント</strong><p class="realWork">声を掛け合い、決まった時間に調理します。立ち仕事もあります。</p><p class="jobReq">資格不要の調理補助求人もあります。</p><div class="seasonNote"><strong>パートの長期休暇（無給）の目安</strong><p>夏休み：7/25〜8/25ごろ<br>冬休み：12/25〜1/5ごろ<br>春休み：3/25〜4/5ごろ</p><p>休憩：30〜60分（勤務時間による）</p></div></div><div class="fv-row fv-single">
+<a class="fv-clip" href="https://www.youtube.com/watch?v=Y0QJkTm3P_c" target="_blank" rel="noopener noreferrer" aria-label="中途入社の調理師　外食から給食へ。二人の転職　5:18 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/Y0QJkTm3P_c.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>5:18</span></span><span class="fv-text"><span class="fv-label">中途入社の調理師</span>外食から給食へ。二人の転職</span></a>
+</div><div class="fj-job-actions"><a class="careerReel" href="https://www.instagram.com/reel/DXglw3vmmGF/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで学校給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>1日の動画を見る <span aria-hidden="true">↗</span></a><a class="fv-more" href="interviews/#career">学校給食で働く先輩の声</a><a class="miniLink" href="#vacancies?job=school">この仕事の求人を見る</a></div></div>
+</details></article><article class="careerCard" data-job="nursery">
+<details class="fj-fold fj-job">
+ <summary><span class="careerArt"><img alt="" data-art="art7" decoding="async" height="499" loading="lazy" width="510"></span><span class="fj-label"><strong>保育園給食スタッフ</strong><small>丁寧な調理・盛り付け</small></span></summary>
+ <div class="careerCopy"><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">食材確認 → 調理・離乳食等の準備 → 盛り付け・提供 → おやつ・片付け</p><strong>仕事のポイント</strong><p class="realWork">子どもの年齢や食物アレルギーに配慮して調理します。星や音符にかたどったにんじんで、食べる楽しみも添えます。</p>
+<div class="nursery-dishes">
+  <button type="button" class="work-photo" data-nursery-photo="1" aria-haspopup="dialog" aria-label="おばけのごはんの写真を拡大する"><img src="newgrad/assets/nursery/04.webp" alt="笑顔のおばけのごはんと星形のにんじん" width="1530" height="1148" loading="lazy" decoding="async"></button>
+  <button type="button" class="work-photo" data-nursery-photo="2" aria-haspopup="dialog" aria-label="音符のにんじんの写真を拡大する"><img src="newgrad/assets/nursery/05.webp" alt="音符と星の形に切ったにんじんを飾ったごはん" width="1530" height="1148" loading="lazy" decoding="async"></button>
+</div><p class="jobReq">調理担当など、求人により資格条件が異なります。</p><div class="seasonNote"><strong>パートの長期休暇（無給）の目安</strong><p>夏休み：希望に合わせて1〜4週間<br>年末年始：12/26〜1/4ごろ</p><p>休憩：45〜60分（勤務時間による）</p></div></div><div class="fv-row fv-single">
+<a class="fv-clip" href="https://www.youtube.com/watch?v=nwowWPNKbvo" target="_blank" rel="noopener noreferrer" aria-label="中途・第二新卒　保育園担当者に聞く、現場の仕事　6:02 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/nwowWPNKbvo.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>6:02</span></span><span class="fv-text"><span class="fv-label">中途・第二新卒</span>保育園担当者に聞く、現場の仕事</span></a>
+</div><div class="fj-job-actions"><a class="careerReel" href="https://www.instagram.com/reel/DFJwXknBnbk/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで保育園給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>1日の動画を見る <span aria-hidden="true">↗</span></a><a class="fv-more" href="interviews/#nursery">保育園で働く先輩の声</a><a class="miniLink" href="#vacancies?job=nursery">この仕事の求人を見る</a></div></div>
+</details></article><article class="careerCard" data-job="driver">
+<details class="fj-fold fj-job">
+ <summary><span class="careerArt"><img alt="" data-art="art17" decoding="async" height="530" loading="lazy" width="530"></span><span class="fj-label"><strong>給食配送ドライバー</strong><small>安全運転・時間管理</small></span></summary>
+ <div class="careerCopy"><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">車両・配送物の確認 → 積み込み → 安全運転で配送 → 回収・確認</p><strong>仕事のポイント</strong><p class="realWork">運転だけでなく積み込み・安全確認も行います。</p><p class="jobReq">必要な免許・配送範囲を求人票で確認します。</p></div><div class="fj-job-actions"><a class="miniLink" href="#vacancies?job=driver">この仕事の求人を見る</a></div></div>
+</details></article><article class="careerCard" data-job="janitor">
+<details class="fj-fold fj-job">
+ <summary><span class="careerArt"><img alt="" data-art="art18" decoding="async" height="530" loading="lazy" width="530"></span><span class="fj-label"><strong>保育園用務スタッフ</strong><small>掃除・整理整頓</small></span></summary>
+ <div class="careerCopy"><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">作業場所の確認 → 清掃・環境整備 → 用具の手入れ → 点検・報告</p><strong>仕事のポイント</strong><p class="realWork">園の清掃・片付け。水や洗剤を使う作業もあります。</p><p class="jobReq">実際の業務範囲は求人票でご確認ください。</p></div><div class="fj-job-actions"><a class="miniLink" href="#vacancies?job=janitor">この仕事の求人を見る</a></div></div>
+</details></article><article class="careerCard" data-job="area">
+<details class="fj-fold fj-job">
+ <summary><span class="careerArt"><img alt="" data-art="art16" decoding="async" height="530" loading="lazy" width="530"></span><span class="fj-label"><strong>本社（巡回・栄養士）</strong><small>現場支援と衛生管理（経験者）</small></span></summary>
+ <div class="careerCopy"><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">現場の確認 → 巡回・相談 → 衛生・運営面の支援 → 本社への報告</p><strong>仕事のポイント</strong><p class="realWork">経験を活かして、複数の現場を支える仕事です。</p><p class="jobReq">業務内容や必要な資格・経験は求人票で確認します。</p></div><div class="fv-row fv-single">
+<a class="fv-clip" href="https://www.youtube.com/watch?v=k7hZPN_vjP0" target="_blank" rel="noopener noreferrer" aria-label="本社栄養士・2022年　本社の栄養士は何をする？　6:16 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/k7hZPN_vjP0.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>6:16</span></span><span class="fv-text"><span class="fv-label">本社栄養士・2022年</span>本社の栄養士は何をする？</span></a>
+</div><div class="fj-job-actions"><a class="fv-more" href="interviews/#nutrition">栄養士の仕事を知る</a><a class="miniLink" href="#vacancies?job=area">この仕事の求人を見る</a></div></div>
+</details></article><article class="careerCard" data-job="sdiet">
+<details class="fj-fold fj-job">
+ <summary><span class="careerArt"><img alt="" data-art="art19" decoding="async" height="530" loading="lazy" width="530"></span><span class="fj-label"><strong>学校栄養士</strong><small>食育・栄養指導</small></span></summary>
+ <div class="careerCopy"><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">献立・食材の確認 → 調理現場との連携 → 食育・栄養面の確認 → 記録・調整</p><strong>仕事のポイント</strong><p class="realWork">献立や食育の内容は配属先により異なります。</p><p class="jobReq">栄養士など、応募に必要な資格を確認します。</p></div><div class="fj-job-actions"><a class="fv-more" href="interviews/#nutrition">学校栄養士のインタビュー</a><a class="miniLink" href="#vacancies?job=sdiet">この仕事の求人を見る</a></div></div>
+</details></article></div> <p class="small center">募集状況と応募条件は最新の求人票をご確認ください。</p> </section>
+<details class="fj-fold" id="jobCompare">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg><span class="fj-label"><strong id="compareHeading">学校と保育園の違い</strong><small>調理の特徴、勤務時間、長期休暇を比較</small></span></summary>
+<div class="fj-inside">
+<p class="rc-note" style="margin:0 auto 18px;text-align:center"><a href="#careerTerms">中途正社員の給与・休日を比較する</a></p>
     <div class="compareGrid">
 <article class="compareCard compareSchool">
   <div class="compareHead"><span class="compareIcon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V7l9-4 9 4v14M9 21v-7h6v7M7.5 10h.01M16.5 10h.01"></path></svg></span><div><span class="compareTag">チームで時間を合わせて</span><h3>学校給食</h3></div></div>
@@ -3028,14 +3184,14 @@ body.fj-intl-visible{overflow:hidden}
     <img src="newgrad/assets/kitchen.webp" alt="学校の給食室で並んで調理する3人のスタッフ" width="1108" height="1477" loading="lazy" decoding="async">
     <span><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>写真を見る</span>
   </button>
-  <p>仲間と声をかけ合いながら、数百人分の給食をお昼に合わせて仕上げます。最後はクラスごとに食缶へ。</p>
+  <p>お昼に合わせて数百人分の給食をつくり、クラスごとに分けます。</p>
   <dl class="compareFacts"><div><dt>仕事の特徴</dt><dd>チームワーク・体を動かす</dd></div><div><dt>パートの勤務例</dt><dd>9:00～14:30／9:00～15:00（求人によります）</dd></div><div><dt>休憩の目安</dt><dd>30～60分（実働時間等によります）</dd></div><div><dt>パートの長期休暇</dt><dd>夏 7/25～8/25・冬 12/25～1/5・春 3/25～4/5ごろ（無給の目安）</dd></div></dl>
   <div class="fv-row">
 <a class="fv-clip" href="https://www.youtube.com/watch?v=MMfFbBZGKxs" target="_blank" rel="noopener noreferrer" aria-label="学校給食の一日　給食ができるまで　1:40 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/MMfFbBZGKxs.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>1:40</span></span><span class="fv-text"><span class="fv-label">学校給食の一日</span>給食ができるまで</span></a>
 <a class="fv-clip" href="https://www.youtube.com/watch?v=PXK0fT-_wgc" target="_blank" rel="noopener noreferrer" aria-label="パートの声　働き始めて、1か月　7:01 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/PXK0fT-_wgc.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>7:01</span></span><span class="fv-text"><span class="fv-label">パートの声</span>働き始めて、1か月</span></a>
 </div>
   <a class="fj-current" href="#vacancies?job=school" data-fj-job="school">学校給食の募集中の求人を見る</a>
-<div class="compareActions"><a class="compareSalary" href="#salaryCalc" data-salary-place="school">この働き方の年収を試算する ›</a> <a class="reelButton" href="https://www.instagram.com/reel/DXglw3vmmGF/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで学校給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>学校給食の1日を見る ↗</a><a class="compareJobLink" href="#vacancies?job=school">募集を確認する ›</a></div>
+<div class="compareActions"><a class="compareSalary" href="#salaryCalc" data-salary-place="school">この働き方の年収を試算する ›</a> <a class="reelButton" href="https://www.instagram.com/reel/DXglw3vmmGF/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで学校給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>学校給食の1日を見る ↗</a></div>
 </article>
 <article class="compareCard compareNursery">
   <div class="compareHead"><span class="compareIcon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V9l7-5 7 5v12H5zM9 21v-7h6v7M9 10h.01M15 10h.01"></path></svg></span><div><span class="compareTag">一人ひとりの成長に合わせて</span><h3>保育園給食</h3></div></div>
@@ -3043,31 +3199,19 @@ body.fj-intl-visible{overflow:hidden}
     <img src="newgrad/assets/nursery/08.webp" alt="保育園で給食の時間に笑顔を見せる子どもたち" width="2047" height="1536" loading="lazy" decoding="async">
     <span><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>写真を見る</span>
   </button>
-  <p>野菜の切り方やかたさを、子どもの成長に合わせて調整します。午後にはおやつもつくります。</p>
+  <p>年齢に合わせて野菜の大きさや硬さを変え、午後はおやつをつくります。</p>
   <dl class="compareFacts"><div><dt>仕事の特徴</dt><dd>丁寧な調理・細かな盛り付け</dd></div><div><dt>パートの勤務例</dt><dd>シフト・早番・遅番など（求人により異なります）</dd></div><div><dt>休憩の目安</dt><dd>45～60分（実働時間等によります）</dd></div><div><dt>パートの長期休暇</dt><dd>夏季1～4週間を希望に応じて相談・年末年始12/26～1/4ごろ（無給の目安）</dd></div></dl>
   <div class="fv-row">
 <a class="fv-clip" href="https://www.youtube.com/watch?v=Q7QvXxGOoI0" target="_blank" rel="noopener noreferrer" aria-label="保育園のおやつ　黒糖わらび餅づくり　1:26 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/Q7QvXxGOoI0.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>1:26</span></span><span class="fv-text"><span class="fv-label">保育園のおやつ</span>黒糖わらび餅づくり</span></a>
 <a class="fv-clip" href="https://www.youtube.com/watch?v=VPp9MNC7sRc" target="_blank" rel="noopener noreferrer" aria-label="保育園の新卒社員　保育園の給食室で働く　4:46 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/VPp9MNC7sRc.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>4:46</span></span><span class="fv-text"><span class="fv-label">保育園の新卒社員</span>保育園の給食室で働く</span></a>
 </div>
   <a class="fj-current" href="#vacancies?job=nursery" data-fj-job="nursery">保育園・幼稚園の募集中の求人を見る</a>
-<div class="compareActions"><a class="compareSalary" href="#salaryCalc" data-salary-place="nursery">この働き方の年収を試算する ›</a> <a class="reelButton" href="https://www.instagram.com/reel/DFJwXknBnbk/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで保育園給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>保育園給食の1日を見る ↗</a><a class="compareJobLink" href="#vacancies?job=nursery">募集を確認する ›</a></div>
+<div class="compareActions"><a class="compareSalary" href="#salaryCalc" data-salary-place="nursery">この働き方の年収を試算する ›</a> <a class="reelButton" href="https://www.instagram.com/reel/DFJwXknBnbk/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで保育園給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>保育園給食の1日を見る ↗</a></div>
 </article>
-</div><p class="tinyNote compareNote">休暇・仕事内容は配属先や求人によって異なります。動画はYouTubeまたはInstagramで開きます。求人は募集枠・期間が限定され、予告なく終了する場合があります。</p>
-  </section>
-  <div class="rc-tint noPrint" id="moreInfo">
-    <div class="rc-shell rc-block" id="moreContents">
-      <section aria-labelledby="workHeading" class="workSection noPrint"> <div class="rc-heading"><p>JOBS</p><h2 id="workHeading">藤江の6つの仕事</h2><p class="sub">「1日の仕事を見る」を開くと、仕事の流れや必要な資格を確認できます。</p></div><div class="careerGrid"><article class="careerCard" data-job="school"><div class="careerArt"><img alt="" data-art="art6" decoding="async" height="510" loading="lazy" width="402"></div><div class="careerCopy"><h3>学校給食スタッフ</h3><p class="careerTraits">仲間と協力・テキパキ動く</p><details><summary>1日の仕事を見る</summary><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">食材を確認 → 下処理・切裁 → 調理・配缶 → 洗浄・片付け</p><strong>仕事のポイント</strong><p class="realWork">声を掛け合い、決まった時間に調理します。立ち仕事もあります。</p><p class="jobReq">資格不要の調理補助求人もあります。</p><div class="seasonNote"><strong>パートの長期休暇（無給）の目安</strong><p>夏休み：7/25〜8/25ごろ<br>冬休み：12/25〜1/5ごろ<br>春休み：3/25〜4/5ごろ</p><p>休憩：30〜60分（勤務時間による）</p></div></div><div class="fv-row fv-single">
-<a class="fv-clip" href="https://www.youtube.com/watch?v=Y0QJkTm3P_c" target="_blank" rel="noopener noreferrer" aria-label="中途入社の調理師　外食から給食へ。二人の転職　5:18 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/Y0QJkTm3P_c.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>5:18</span></span><span class="fv-text"><span class="fv-label">中途入社の調理師</span>外食から給食へ。二人の転職</span></a>
-</div></details><a class="careerReel" href="https://www.instagram.com/reel/DXglw3vmmGF/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで学校給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>1日の動画を見る <span aria-hidden="true">↗</span></a><a class="fv-more" href="interviews/#career">学校給食で働く先輩の声</a><a class="miniLink" href="#vacancies?job=school">この仕事の求人を見る</a></div></article><article class="careerCard" data-job="nursery"><div class="careerArt"><img alt="" data-art="art7" decoding="async" height="499" loading="lazy" width="510"></div><div class="careerCopy"><h3>保育園給食スタッフ</h3><p class="careerTraits">丁寧な調理・盛り付け</p><details><summary>1日の仕事を見る</summary><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">食材確認 → 調理・離乳食等の準備 → 盛り付け・提供 → おやつ・片付け</p><strong>仕事のポイント</strong><p class="realWork">子どもの年齢や食物アレルギーに配慮して調理します。星や音符にかたどったにんじんで、食べる楽しみも添えます。</p>
-<div class="nursery-dishes">
-  <button type="button" class="work-photo" data-nursery-photo="1" aria-haspopup="dialog" aria-label="おばけのごはんの写真を拡大する"><img src="newgrad/assets/nursery/04.webp" alt="笑顔のおばけのごはんと星形のにんじん" width="1530" height="1148" loading="lazy" decoding="async"></button>
-  <button type="button" class="work-photo" data-nursery-photo="2" aria-haspopup="dialog" aria-label="音符のにんじんの写真を拡大する"><img src="newgrad/assets/nursery/05.webp" alt="音符と星の形に切ったにんじんを飾ったごはん" width="1530" height="1148" loading="lazy" decoding="async"></button>
-</div><p class="jobReq">調理担当など、求人により資格条件が異なります。</p><div class="seasonNote"><strong>パートの長期休暇（無給）の目安</strong><p>夏休み：希望に合わせて1〜4週間<br>年末年始：12/26〜1/4ごろ</p><p>休憩：45〜60分（勤務時間による）</p></div></div><div class="fv-row fv-single">
-<a class="fv-clip" href="https://www.youtube.com/watch?v=nwowWPNKbvo" target="_blank" rel="noopener noreferrer" aria-label="中途・第二新卒　保育園担当者に聞く、現場の仕事　6:02 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/nwowWPNKbvo.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>6:02</span></span><span class="fv-text"><span class="fv-label">中途・第二新卒</span>保育園担当者に聞く、現場の仕事</span></a>
-</div></details><a class="careerReel" href="https://www.instagram.com/reel/DFJwXknBnbk/" target="_blank" rel="noopener noreferrer" aria-label="Instagramで保育園給食の1日を見る（新しいタブ）"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"></circle></svg>1日の動画を見る <span aria-hidden="true">↗</span></a><a class="fv-more" href="interviews/#nursery">保育園で働く先輩の声</a><a class="miniLink" href="#vacancies?job=nursery">この仕事の求人を見る</a></div></article><article class="careerCard" data-job="driver"><div class="careerArt"><img alt="" data-art="art17" decoding="async" height="530" loading="lazy" width="530"></div><div class="careerCopy"><h3>給食配送ドライバー</h3><p class="careerTraits">安全運転・時間管理</p><details><summary>1日の仕事を見る</summary><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">車両・配送物の確認 → 積み込み → 安全運転で配送 → 回収・確認</p><strong>仕事のポイント</strong><p class="realWork">運転だけでなく積み込み・安全確認も行います。</p><p class="jobReq">必要な免許・配送範囲を求人票で確認します。</p></div></details><a class="miniLink" href="#vacancies?job=driver">この仕事の求人を見る</a></div></article><article class="careerCard" data-job="janitor"><div class="careerArt"><img alt="" data-art="art18" decoding="async" height="530" loading="lazy" width="530"></div><div class="careerCopy"><h3>保育園用務スタッフ</h3><p class="careerTraits">掃除・整理整頓</p><details><summary>1日の仕事を見る</summary><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">作業場所の確認 → 清掃・環境整備 → 用具の手入れ → 点検・報告</p><strong>仕事のポイント</strong><p class="realWork">園の清掃・片付け。水や洗剤を使う作業もあります。</p><p class="jobReq">実際の業務範囲は求人票でご確認ください。</p></div></details><a class="miniLink" href="#vacancies?job=janitor">この仕事の求人を見る</a></div></article><article class="careerCard" data-job="area"><div class="careerArt"><img alt="" data-art="art16" decoding="async" height="530" loading="lazy" width="530"></div><div class="careerCopy"><h3>本社（巡回・栄養士）</h3><p class="careerTraits">経験者向け・現場支援と衛生管理</p><details><summary>1日の仕事を見る</summary><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">現場の確認 → 巡回・相談 → 衛生・運営面の支援 → 本社への報告</p><strong>仕事のポイント</strong><p class="realWork">経験を活かして、複数の現場を支える仕事です。</p><p class="jobReq">業務内容や必要な資格・経験は求人票で確認します。</p></div><div class="fv-row fv-single">
-<a class="fv-clip" href="https://www.youtube.com/watch?v=k7hZPN_vjP0" target="_blank" rel="noopener noreferrer" aria-label="本社栄養士・2022年　本社の栄養士は何をする？　6:16 YouTubeで見る（新しいタブ）"><span class="fv-frame" aria-hidden="true"><img src="assets/thumbs-orange/k7hZPN_vjP0.webp" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="fv-time"><span class="fv-play"></span>6:16</span></span><span class="fv-text"><span class="fv-label">本社栄養士・2022年</span>本社の栄養士は何をする？</span></a>
-</div></details><a class="fv-more" href="interviews/#nutrition">栄養士の仕事を知る</a><a class="miniLink" href="#vacancies?job=area">この仕事の求人を見る</a></div></article><article class="careerCard" data-job="sdiet"><div class="careerArt"><img alt="" data-art="art19" decoding="async" height="530" loading="lazy" width="530"></div><div class="careerCopy"><h3>学校栄養士</h3><p class="careerTraits">食育・栄養指導</p><details><summary>1日の仕事を見る</summary><div class="careerDetails"><strong>1日の流れ（例）</strong><p class="dayFlow">献立・食材の確認 → 調理現場との連携 → 食育・栄養面の確認 → 記録・調整</p><strong>仕事のポイント</strong><p class="realWork">献立や食育の内容は配属先により異なります。</p><p class="jobReq">栄養士など、応募に必要な資格を確認します。</p></div></details><a class="fv-more" href="interviews/#nutrition">学校栄養士のインタビュー</a><a class="miniLink" href="#vacancies?job=sdiet">この仕事の求人を見る</a></div></article></div> <p class="small center">求人は募集枠・募集期間が限定され、終了する場合があります。応募条件は最新の求人票をご確認ください。</p> </section>
-      <details class="rc-expand" id="rcFit"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-quiz"/></svg>衛生管理や身だしなみを確認する</summary><section aria-labelledby="fitTitle" class="fitSection noPrint" id="fitCheck">
+</div><p class="tinyNote compareNote">休暇・仕事内容は勤務先によって異なります。動画はYouTubeまたはInstagramで開きます。</p>
+</div>
+</details>
+      <details class="rc-expand fj-fold fj-inset" id="rcFit"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-quiz"/></svg><span class="fj-label"><strong>衛生管理と身だしなみ</strong><small>ミニゲームで給食室のルールを確認</small></span></summary><section aria-labelledby="fitTitle" class="fitSection noPrint" id="fitCheck">
 <div class="fitShell">
 <div class="fitHead"><div class="fitHeadArt"><img alt="給食配送のパンダ（全身）" data-art="art21" height="380" loading="lazy" width="380"></div><div><span class="fitPill">おしごとミニゲーム</span><h2 id="fitTitle">藤江のおしごと おやくそくチャレンジ！</h2><p>給食のお仕事で大切な10のおやくそくを知ろう。</p></div></div>
 <div class="fitIntro" id="fitIntro"><p>10問に答えて、藤江で働く準備をチェック！</p><button class="fitBtn fitStart" id="fitStart" type="button">チャレンジスタート！</button></div>
@@ -3092,10 +3236,12 @@ body.fj-intl-visible{overflow:hidden}
     </div>
   </div>
   <div class="rc-warm noPrint">
-    <section class="rc-shell rc-block" id="seniorVoices" aria-labelledby="voicesTitle">
-      <div id="interviews">
-        <div class="rc-heading"><p>PEOPLE</p><h2 id="voicesTitle">先輩インタビュー</h2></div>
-        <nav class="jd-nav" aria-label="読みたい先輩の話を選ぶ"><a href="#voice-mid">中途入社</a><a href="#voice-part">パート</a><a href="#voice-diet">学校栄養士</a><a href="#voice-new">新卒入社</a></nav>
+    <section class="rc-shell rc-block" id="seniorVoices" aria-labelledby="fj-people-heading">
+<div class="rc-heading fj-group"><p>PEOPLE</p><h2 id="fj-people-heading">働く人と職場</h2></div>
+<details class="fj-fold" id="interviews">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg><span class="fj-label"><strong id="voicesTitle">先輩インタビュー</strong><small>中途・パート・学校栄養士・新卒の4人の声</small></span></summary>
+<div class="fj-inside">
+<nav class="jd-nav" aria-label="読みたい先輩の話を選ぶ"><a href="#voice-mid">中途入社</a><a href="#voice-part">パート</a><a href="#voice-diet">学校栄養士</a><a href="#voice-new">新卒入社</a></nav>
         <div class="jd-stories">
           <article id="voice-mid" class="jd-story">
             <div class="jd-person">
@@ -3137,8 +3283,9 @@ body.fj-intl-visible{overflow:hidden}
         <p class="jd-note">公式ブログと社員紹介をもとに、取材当時のお話を再構成しました。</p>
         <div class="fv-center"><a class="rc-pill rc-primary" href="interviews/">先輩9人の話と職種別の動画を見る　→</a></div>
         <div class="jd-end"><button class="rc-pill rc-primary" type="button" aria-haspopup="dialog" data-picture="0"><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>職場の写真を見る</button><a class="jd-next" href="#training">研修とスキルアップを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a></div>
-      </div>
-      <details class="rc-expand"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-book"/></svg>初日までの準備と入社後の研修</summary><section aria-labelledby="trustHeading" class="trustSection noPrint" id="why"> <div class="sectionHeader"><h2 id="trustHeading">藤江で働く、4つの安心</h2></div> <div class="trustGrid"> <article><span class="roundIcon">01</span><h3>未経験も歓迎</h3><p>未経験・資格不要の調理補助募集もあります。</p></article> <article><span class="roundIcon">02</span><h3>研修で学べる</h3><p>衛生・調理などを段階的に学べます。</p></article> <article><span class="roundIcon">03</span><h3>働き方を選べる</h3><p>勤務日数や時間は求人ごとに確認できます。</p></article> <article><span class="roundIcon">04</span><h3>成長を応援</h3><p>社員登用制度やキャリア支援があります。</p></article> </div> <div class="realTalk"><strong>給食の仕事で大切なこと</strong><p>安全と衛生を守り、仲間と協力して食事を届ける仕事です。立ち仕事や時間管理が必要な場面もあります。</p><a href="#guide">就職ガイドを見る</a></div> </section><section aria-labelledby="firstTitle" class="extraModule noPrint" id="firstMonth">
+</div>
+</details>
+      <details class="rc-expand fj-fold fj-inset"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-book"/></svg><span class="fj-label"><strong>入社後の1か月</strong><small>調理補助の初日から、仕事に慣れるまで</small></span></summary><section aria-labelledby="trustHeading" class="trustSection noPrint" id="why"> <div class="sectionHeader"><h2 id="trustHeading">藤江で働く、4つの安心</h2></div> <div class="trustGrid"> <article><span class="roundIcon">01</span><h3>未経験も歓迎</h3><p>未経験・資格不要の調理補助募集もあります。</p></article> <article><span class="roundIcon">02</span><h3>研修で学べる</h3><p>衛生・調理などを段階的に学べます。</p></article> <article><span class="roundIcon">03</span><h3>働き方を選べる</h3><p>勤務日数や時間は求人ごとに確認できます。</p></article> <article><span class="roundIcon">04</span><h3>成長を応援</h3><p>社員登用制度やキャリア支援があります。</p></article> </div> <div class="realTalk"><strong>給食の仕事で大切なこと</strong><p>安全と衛生を守り、仲間と協力して食事を届ける仕事です。立ち仕事や時間管理が必要な場面もあります。</p><a href="#guide">就職ガイドを見る</a></div> </section><section aria-labelledby="firstTitle" class="extraModule noPrint" id="firstMonth">
 <div class="miniHeading"><span aria-hidden="true" class="roundedMark">1</span><div><h3 id="firstTitle">入社したら何をするの？</h3><p>学校給食の調理補助を例にご紹介します。</p></div></div>
 <div class="arrivalSteps">
 <article><span>初出勤前</span><h4>両国本社で準備</h4><p>持ち物や仕事の流れ、初日の不安を本社の担当者と確認します。</p></article>
@@ -3147,23 +3294,28 @@ body.fj-intl-visible{overflow:hidden}
 <article><span>1か月ごろ</span><h4>できることを増やそう</h4><p>担当する作業を広げながらチームで協力。</p></article>
 </div><p class="tinyNote">一例です。配属先・担当業務・習熟状況で異なります。</p>
 </section></details>
-      <details class="rc-expand"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-play"/></svg>動画や写真で藤江を知る</summary><section aria-labelledby="socialHeading" class="socialSection noPrint" id="social"><div class="sectionHeader"><h2 id="socialHeading">動画や写真で、藤江を知ろう</h2><p class="sub">働く様子を見てから、応募を考えられます。</p></div> <div class="socialGrid"> <a class="socialCard" href="https://www.youtube.com/@fujinoe1976" rel="noopener noreferrer" target="_blank"><img alt="YouTubeブースのイラスト" data-art="art13" decoding="async" height="380" loading="lazy" width="760"><h3>YouTube</h3><p>給食室の仕事や社員の声を動画で紹介。</p><span>動画を見る</span></a> <a class="socialCard" href="https://www.instagram.com/fujinoe1976/" rel="noopener noreferrer" target="_blank"><img alt="Instagramブースのイラスト" data-art="art14" decoding="async" height="380" loading="lazy" width="760"><h3>Instagram</h3><p>給食づくりや職場の様子を写真で紹介。</p><span>写真を見る</span></a> <a class="socialCard" href="#searchJob"><img alt="しろっぷが案内する人事部ブースのイラスト" data-art="art15" decoding="async" height="507" loading="lazy" width="760"><h3>人事部・求人案内</h3><p>気になる仕事の募集を確認。</p><span>求人を探す</span></a> </div></section></details>
+      <details class="rc-expand fj-fold fj-inset"><summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-play"/></svg><span class="fj-label"><strong>職場の動画と写真</strong><small>YouTube・Instagram・人事部からのお知らせ</small></span></summary><section aria-labelledby="socialHeading" class="socialSection noPrint" id="social"><div class="sectionHeader"><h2 id="socialHeading">動画や写真で、藤江を知ろう</h2><p class="sub">働く様子を見てから、応募を考えられます。</p></div> <div class="socialGrid"> <a class="socialCard" href="https://www.youtube.com/@fujinoe1976" rel="noopener noreferrer" target="_blank"><img alt="YouTubeブースのイラスト" data-art="art13" decoding="async" height="380" loading="lazy" width="760"><h3>YouTube</h3><p>給食室の仕事や社員の声を動画で紹介。</p><span>動画を見る</span></a> <a class="socialCard" href="https://www.instagram.com/fujinoe1976/" rel="noopener noreferrer" target="_blank"><img alt="Instagramブースのイラスト" data-art="art14" decoding="async" height="380" loading="lazy" width="760"><h3>Instagram</h3><p>給食づくりや職場の様子を写真で紹介。</p><span>写真を見る</span></a> <a class="socialCard" href="#searchJob"><img alt="しろっぷが案内する人事部ブースのイラスト" data-art="art15" decoding="async" height="507" loading="lazy" width="760"><h3>人事部・求人案内</h3><p>気になる仕事の募集を確認。</p><span>求人を探す</span></a> </div></section></details>
     </section>
   </div>
   <section class="rc-shell rc-block noPrint jd-guide" id="guide" aria-labelledby="jd-title">
     <div class="rc-heading"><p>WORK GUIDE</p><h2 id="jd-title">就職ガイド</h2></div>
-    <div class="jd-intro">
+<details class="fj-fold" id="fj-guide-intro">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-cal"/></svg><span class="fj-label"><strong>勤務日と面接</strong><small>働ける曜日や時間を面接で相談できます</small></span></summary>
+<div class="fj-inside">
+<div class="jd-intro">
       <img src="newgrad/assets/kitchen.webp" width="1108" height="1477" loading="lazy" decoding="async" alt="給食室で一緒に働くスタッフ">
       <div class="jd-copy">
         <h3>何曜日に働けますか？</h3>
-        <p>学校給食は平日が中心です。学校行事や業務研修などで土日に出勤する場合もあります。保育園はシフト制の職場もあるので、希望する曜日と求人ごとの勤務条件を照らし合わせてみてください。</p>
+            <p>学校給食は平日が中心です。行事や研修で土日出勤の場合があります。保育園はシフト制の職場もあります。</p>
         <h3>面接では、どんなことを話しますか？</h3>
-        <p>志望動機のほか、仕事や周りの人との関わり方についても伺います。給食の仕事に興味を持ったきっかけや、働きたい曜日・時間帯を整理しておくと、面接で希望を伝えやすくなります。</p>
+            <p>志望理由や周りの人との関わり方を伺います。希望する曜日や時間帯もお聞かせください。</p>
         <div class="jd-links"><a href="#threeTap">求人を探す</a><a href="#resume">履歴書を作る</a></div>
       </div>
     </div>
-    <details class="rc-expand">
-      <summary id="training"><svg class="rc-ico" aria-hidden="true"><use href="#fj-book"/></svg>職場での研修とスキルアップ</summary>
+</div>
+</details>
+    <details class="rc-expand fj-fold fj-inset">
+<summary id="training"><svg class="rc-ico" aria-hidden="true"><use href="#fj-book"/></svg><span class="fj-label"><strong>研修とスキルアップ</strong><small>調理実習からチームのまとめ方まで</small></span></summary>
       <div class="jd-copy jd-training">
         <div class="jd-cover">
           <div class="jd-message">
@@ -3178,7 +3330,7 @@ body.fj-intl-visible{overflow:hidden}
         <section class="jd-chapter" id="training-part">
           <div><p class="jd-kicker"><b>01</b>パートスタッフ</p><h3>野菜を洗ったら、次は？</h3>
             <p>学校給食の調理補助では、まず手洗いの仕方と給食室の一日の流れを確認します。</p>
-            <p>野菜を洗い終えたら、どこに置いて、誰に声をかけるのか。先輩と一緒に確かめながら、下処理や計量、洗浄へと、少しずつできることを増やします。</p>
+            <p>野菜を洗った後の置き場所や声をかける相手を確認し、先輩と下処理・計量・洗浄を覚えます。</p>
             <a class="jd-next" href="#firstMonth">初日から1か月の流れを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
           </div>
           <div class="jd-duo jd-prep"><button class="jd-shot shot-greens" type="button" aria-haspopup="dialog" aria-label="写真を拡大　野菜の下処理"><img src="newgrad/assets/greens.webp" alt="給食室のシンクで青菜を洗うスタッフ" width="1477" height="1108" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">野菜の下処理</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-rice" type="button" aria-haspopup="dialog" aria-label="写真を拡大　大きなざるでお米を準備"><img src="newgrad/assets/rice.webp" alt="お米の入った大きなざるの前に立つ二人" width="1108" height="1477" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">大きなざるでお米を準備</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
@@ -3189,7 +3341,7 @@ body.fj-intl-visible{overflow:hidden}
 </section>
         <section class="jd-chapter jd-flip" id="training-career">
           <div><p class="jd-kicker"><b>02</b>中途入社の社員</p><h3>経験を生かして、大量調理へ。</h3>
-            <p>大きな回転釜で、たくさんの食材を一度に調理する給食室。配属先の先輩と手順を確認しながら、学校や保育園に合わせた調理のコツを学びます。</p>
+            <p>大きな回転釜の使い方と、学校や保育園に合わせた調理のコツを先輩から学びます。</p>
             <p>衛生管理の基本を学び、食物アレルギーへの対応や事故防止のために、どの場面で何を確認するかを事例に沿って考えます。</p>
             <a class="jd-next" href="#benefits">調理師資格の取得サポートを見る<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
           </div>
@@ -3208,29 +3360,29 @@ body.fj-intl-visible{overflow:hidden}
 </div></div><div class="jd-topics">
             <div><div class="jd-duo"><button class="jd-shot shot-practice" type="button" aria-haspopup="dialog" aria-label="写真を拡大　玉ねぎを使った包丁の練習"><img src="training/practice.webp" alt="まな板に置いた玉ねぎを包丁で切る様子" width="512" height="910" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">玉ねぎを使った包丁の練習</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-meal" type="button" aria-haspopup="dialog" aria-label="写真を拡大　調理実習で仕上げた一食"><img src="training/kitchen.jpg" alt="トレーに盛りつけた給食を紹介する白衣の二人" width="864" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">調理実習で仕上げた一食</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
               <h4>一人分の給食を、トレーに。</h4>
-              <p>玉ねぎをどのくらいの厚さに切ると、食べやすいでしょうか。調理実習では、子どもたちの一口の大きさを思い浮かべながら包丁を使い、盛りつけまで仕上げます。</p>
+            <p>子どもの一口に合う厚さに玉ねぎを切り、盛り付けまで練習します。</p>
             </div>
             <div><div class="jd-duo"><button class="jd-shot shot-cards" type="button" aria-haspopup="dialog" aria-label="写真を拡大　課題のカードを引く"><img src="training/cards.jpg" alt="研修で藤江のミッションカードを一枚選ぶ様子" width="864" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">課題のカードを引く</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-report" type="button" aria-haspopup="dialog" aria-label="写真を拡大　話し合った内容を発表"><img src="training/report.jpg" alt="課題を掲げる仲間の隣でマイクを持って発表する様子" width="864" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">話し合った内容を発表</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
               <h4>「調味料が足りない！」<wbr>どうする？</h4>
-              <p>カードを引くと、給食室で起こりそうな出来事が書かれています。まず何を確かめるか、誰に伝えるか。仲間と話し合い、考えた対応を発表します。</p>
+            <p>給食室で起こりそうな出来事をカードで読み、何を確認し、誰に伝えるかを話し合います。</p>
             </div>
           </div>
           <div class="jd-floor">
             <div class="jd-trio"><button class="jd-shot shot-fruit" type="button" aria-haspopup="dialog" aria-label="写真を拡大　デザートの準備"><img src="newgrad/assets/fruit.webp" alt="トングでみかんを取り分けるスタッフ" width="1477" height="1108" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">デザートの準備</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-kitchen" type="button" aria-haspopup="dialog" aria-label="写真を拡大　みんなで手分けして調理"><img src="newgrad/assets/kitchen.webp" alt="給食室で横に並んで作業する調理スタッフ" width="1108" height="1477" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">みんなで手分けして調理</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-steam" type="button" aria-haspopup="dialog" aria-label="写真を拡大　大きな釜から立ちのぼる湯気"><img src="newgrad/assets/steam.webp" alt="湯気が上がる釜の前で調理するスタッフ" width="1108" height="1477" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">大きな釜から立ちのぼる湯気</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
             <div><h4>学んだことを、給食室で。</h4>
-              <p>果物を分ける人、次の料理に取りかかる人、釜の仕上がりを確かめる人。みんなの作業がつながるよう、手が空いたら周りに声をかけます。</p>
+            <p>果物を分ける人、釜を仕上げる人。手が空いたら声をかけ、作業をつなぎます。</p>
             </div>
           </div>
         </section>
         <section id="training-team">
           <p class="jd-kicker"><b>04</b>チーフ・サブチーフの研修</p><h3>後輩に、どう伝える？</h3>
-          <p>初めて大きな回転釜の前に立ったとき、どんなひと言があれば安心できたでしょうか。チーフ・サブチーフの研修では、後輩への教え方や、作業の進み具合を見ながらチームに指示を出す方法を学びます。</p>
+            <p>チーフ・サブチーフは、後輩への教え方や、調理の進み具合に応じた指示の出し方を学びます。</p>
           <div class="jd-grid"><button class="jd-shot shot-kettle" type="button" aria-haspopup="dialog" aria-label="写真を拡大　回転釜で具材を混ぜる"><img src="newgrad/assets/kettle.webp" alt="大きな回転釜の前で、長いへらを使って調理するスタッフ" width="1112" height="1471" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">回転釜で具材を混ぜる</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-lids" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室で働く仲間たち"><img src="newgrad/assets/lids.webp" alt="鍋のふたを手に笑顔を見せる給食スタッフ" width="1170" height="1563" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室で働く仲間たち</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-crew" type="button" aria-haspopup="dialog" aria-label="写真を拡大　調理の合間に、チームで一枚"><img src="newgrad/assets/crew.webp" alt="白衣とエプロンを身につけた給食室のチーム" width="1074" height="664" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">調理の合間に、チームで一枚</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button><button class="jd-shot shot-team67" type="button" aria-haspopup="dialog" aria-label="写真を拡大　みんなで作った給食"><img src="newgrad/assets/team67.jpg" alt="料理の写真を手に並ぶ給食スタッフ" width="374" height="281" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">みんなで作った給食</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button></div>
         </section>
         <section id="training-festival" class="jd-meet">
           <div class="jd-chapter">
             <div><p class="jd-kicker"><b>05</b>食育フェス</p><h3>大きな釜も、食育の教材に。</h3>
-              <p>食育フェスでは、子どもたちに食べる楽しさをどう伝えるか、仲間と知恵を出し合います。手作りのパネルや給食室で使う大きな釜も、食に興味を持ってもらうきっかけのひとつです。</p>
+            <p>手作りのパネルや給食室の大きな釜を使い、子どもたちに食べる楽しさを伝えます。</p>
             </div>
             <button class="jd-shot shot-festival" type="button" aria-haspopup="dialog" aria-label="写真を拡大　食育フェスで記念撮影"><img src="training/festival.jpg" alt="食育フェスの手作りのパネルと大きな釜を囲む参加者たち" width="1536" height="864" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">食育フェスで記念撮影</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
           </div>
@@ -3239,8 +3391,8 @@ body.fj-intl-visible{overflow:hidden}
         </section>
       </div>
     </details>
-    <details class="rc-expand">
-      <summary id="benefits"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg>福利厚生・資格取得支援</summary>
+    <details class="rc-expand fj-fold fj-inset">
+<summary id="benefits"><svg class="rc-ico" aria-hidden="true"><use href="#fj-heart"/></svg><span class="fj-label"><strong>福利厚生と資格取得支援</strong><small>調理師試験、子育て、休暇、各種手当</small></span></summary>
       <div class="fg" data-album="福利厚生のアルバム">
         <div class="fg-intro">
           <h3><span>給食の仕事を、</span><span>長く続けるために。</span></h3>
@@ -3257,7 +3409,7 @@ body.fj-intl-visible{overflow:hidden}
           <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　藤江の社内研修"><img src="training/class.webp" alt="資料を広げて講義を聞く社員たち" width="1152" height="1536" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">藤江の社内研修</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
           <div>
             <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-cap"/></svg>働きながら調理師を目指す</h3>
-            <p>パートで調理経験を積んだ方や、栄養士の資格を持つ方も受験しています。藤江では毎年70名以上が合格し、合格率は80％を超えています。</p>
+            <p>パートで調理経験を積んだ方や栄養士の方も受験しています。</p>
             <ol class="fg-steps">
               <li><strong>受験条件の確認と申し込み</strong><span>必要な調理経験は通算2年以上です。勤務日数や実働時間、担当業務の条件をご確認ください。申し込みの手順は先輩が一緒に確認します。</span></li>
               <li><strong>社内講習と模擬試験</strong><span>先輩が答案を添削し、受験経験のある仲間が勉強のコツを伝えます。</span></li>
@@ -3297,7 +3449,7 @@ body.fj-intl-visible{overflow:hidden}
         <div class="fg-unit fg-voices fg-feature fg-team">
           <div>
             <h3><svg class="rc-ico" aria-hidden="true"><use href="#fj-camera"/></svg>給食室の仲間とつくる一枚</h3>
-            <p>2008年に始まった「スマイルフォトコンテスト」。職場のみんなでアイデアを出し合い、撮影して、応募する一枚を選びます。</p>
+            <p>2008年に始まったスマイルフォトコンテスト。職場の仲間と撮影し、応募する一枚を選びます。</p>
             <p>職場を越えて交流する社員パーティーや、街を歩きながら写真を撮るフォトロゲも開催してきました。毎年、全従業員に藤江オリジナルのTシャツやカレンダーを配っています。</p>
           </div>
           <button class="jd-shot" type="button" aria-haspopup="dialog" aria-label="写真を拡大　給食室の仲間たち（2017年）"><img src="newgrad/assets/team49.jpg" alt="笑顔のイラストや文字が入ったお皿を持って並ぶ仲間たち" width="389" height="259" loading="lazy" decoding="async"><span class="rc-skip" aria-hidden="true">給食室の仲間たち（2017年）</span><svg class="rc-ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="M8 10.5h5m-2.5-2.5v5m5 2.5 5 5"/></svg></button>
@@ -3305,9 +3457,8 @@ body.fj-intl-visible{overflow:hidden}
         <div class="jd-links"><a href="#threeTap">希望の条件で求人を探す</a><a href="tel:0356255811">人事部に相談する　03-5625-5811</a></div>
       </div>
     </details>
-    <a class="rc-expand jd-jump" href="interviews/"><svg class="rc-ico" aria-hidden="true"><use href="#fj-chat"/></svg>先輩インタビュー｜動画と記事<svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
-    <details class="rc-expand">
-      <summary id="inclusive"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg>障がい者採用・応募方法</summary>
+    <details class="rc-expand fj-fold fj-inset">
+<summary id="inclusive"><svg class="rc-ico" aria-hidden="true"><use href="#fj-work"/></svg><span class="fj-label"><strong>障がい者採用</strong><small>仕事内容、勤務例、応募の手順</small></span></summary>
       <div class="fg" data-album="給食室での作業例">
         <div class="fg-intro fg-hello">
           <h3><span>得意なことから、</span><span>一つずつ。</span></h3>
@@ -3384,32 +3535,40 @@ body.fj-intl-visible{overflow:hidden}
   </section>
 
   <div class="rc-shell rc-block noPrint" id="rcApply">
-    <section aria-labelledby="flowHeading" class="flowSection noPrint" id="applyFlow"> <div class="rc-heading"><p>HOW TO APPLY</p><h2 id="flowHeading">応募から<wbr><span class="fj-nobr">選考結果のご連絡まで</span></h2></div> <div class="flowWrap">
-<div class="flowStep"><div class="stepNum">01</div><div class="stepBody"><h3>求人を検索する</h3><p>職種や地域・区を選んで、ご希望に合う募集を探します。募集は終了する場合があります。</p></div></div>
-<div class="flowStep"><div class="stepNum">02</div><div class="stepBody"><h3>エントリーする</h3><p>公式求人サイトで募集条件を確認し、応募手続きを行います。履歴書を作成しただけでは応募完了になりません。応募後、<strong>原則として翌営業日まで</strong>に最初のご連絡をします。</p><a class="textLink" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank">公式求人サイトでエントリーする</a></div></div>
-<div class="flowStep"><div class="stepNum">03</div><div class="stepBody"><h3>履歴書を用意する</h3><p>写真付きの履歴書をご準備ください。手書きでも、パソコン・スマートフォンで作成しても大丈夫です。このページの「かんたん履歴書」もご利用いただけます。</p><a class="textLink" href="#resume" data-resume-link="1">かんたん履歴書を作る</a></div></div>
-<div class="flowStep"><div class="stepNum">04</div><div class="stepBody"><h3>面接を受ける</h3><p>日時・場所などは応募後の案内をご確認ください。パート採用は全営業所でWEB面接に対応しており、二次面接は本社でお願いする場合があります。</p></div></div>
-</div><div id="selectionTiming">
-  <h3>いつ結果がわかりますか？</h3>
-  <dl><div><dt>パート</dt><dd><strong>面接当日</strong>に合否をご連絡します。</dd></div>
-  <div><dt>中途正社員</dt><dd>原則として、取締役人事部長が自ら面接します。<strong>面接当日</strong>に合否をお伝えすることもあります。二次面接がある場合は、<strong>二次面接当日</strong>に合否をご連絡します。</dd></div>
+    <section aria-labelledby="flowHeading" class="flowSection noPrint" id="applyFlow"><div class="rc-heading fj-group"><p>HOW TO APPLY</p><h2 id="flowHeading">応募から結果連絡まで</h2></div>
+<p class="fj-lead">ご応募後、<strong>原則として翌営業日まで</strong>に最初のご連絡をします。</p><details class="fj-fold" id="fj-steps-apply">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg><span class="fj-label"><strong>応募方法と面接の準備</strong><small>求人を選ぶ → 履歴書を用意する → 面接</small></span></summary>
+<div class="fj-inside">
+<div class="flowWrap">
+<div class="flowStep"><div class="stepNum">01</div><div class="stepBody"><h3>求人を選んで応募</h3><p>勤務地や条件を確認し、公式求人サイトから応募します。履歴書の作成だけでは応募は完了しません。</p><a class="textLink" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank">公式求人サイトで応募する</a></div></div>
+<div class="flowStep"><div class="stepNum">02</div><div class="stepBody"><h3>写真付きの履歴書を用意</h3><p>手書き・パソコン・スマートフォンで作成できます。</p><a class="textLink" href="#resume" data-resume-link="1">かんたん履歴書を作る</a></div></div>
+<div class="flowStep"><div class="stepNum">03</div><div class="stepBody"><h3>面接</h3><p>面接日時・場所は応募後にご案内します。本社や現地での面接もご相談ください。</p><p>パートは全営業所でWeb面接に対応しています。二次面接は本社でお願いする場合があります。</p><a class="textLink" href="#fj-guide-intro">面接でお聞きすること</a></div></div>
+</div><div class="prepBox"><div class="prepTitle"><img alt="ぴよっちゅ" data-art="art2" decoding="async" height="333" loading="lazy" width="340"><div><h3>面接前チェックリスト</h3></div></div><label><input type="checkbox">応募する職種・勤務地・時間を確認した</label><label><input type="checkbox">履歴書（顔写真付き）を準備した</label><label><input type="checkbox">面接日時・会場・持ち物を確認した</label><label><input type="checkbox">希望条件・聞いてみたいことを整理した</label></div> <div class="flowNotice"><strong>新卒の方へ</strong><p>説明会・面接などの流れは、募集コースによって異なります。</p><nav class="grad-year-links" aria-label="卒業年別のご案内"><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a><a href="newgrad/">2028年卒の募集要項・説明会</a></nav></div>
+</div>
+</details>
+<details class="fj-fold" id="selectionTiming">
+<summary><svg class="rc-ico" aria-hidden="true"><use href="#fj-mail"/></svg><span class="fj-label"><strong>合否のご連絡</strong><small>パートは面接当日。正社員・新卒は選考により異なります</small></span></summary>
+<div class="fj-inside">
+<dl><div><dt>パート</dt><dd><strong>面接当日</strong>に合否をご連絡します。</dd></div>
+  <div><dt>中途正社員</dt><dd>原則として、取締役人事部長が面接します。<strong>面接当日</strong>に合否をお伝えすることもあります。二次面接がある場合は、<strong>二次面接当日</strong>に合否をご連絡します。</dd></div>
   <div><dt>新卒</dt><dd><strong>最終面接から1週間以内</strong>に選考結果をご連絡します。</dd></div></dl>
   <p>採用が決まったら、<a href="#workSupport">初出勤までの準備</a>に進みます。</p>
-</div><div class="contactCard"><div><strong>応募についてのご相談</strong><p>株式会社藤江 人事部　平日9:00～17:00</p></div><a class="btn btnPrimary" href="tel:0356255811"><svg class="rc-ico" aria-hidden="true"><use href="#fj-phone"/></svg> 03-5625-5811</a></div><div class="flowNotice"><strong>新卒の方へ</strong><p>説明会・面接などの流れは、募集コースによって異なります。</p><nav class="grad-year-links" aria-label="卒業年別のご案内"><a href="https://job.mynavi.jp/27/pc/search/corp203111/outline.html" target="_blank" rel="noopener noreferrer">2027年卒の応募（マイナビ） <span aria-hidden="true">↗</span></a><a href="newgrad/">2028年卒の募集要項・説明会</a></nav></div> <div class="prepBox"><div class="prepTitle"><img alt="ぴよっちゅ" data-art="art2" decoding="async" height="333" loading="lazy" width="340"><div><h3>面接前チェックリスト</h3><p>面接の前に確認しよう。</p></div></div><label><input type="checkbox">応募する職種・勤務地・時間を確認した</label><label><input type="checkbox">履歴書（顔写真付き）を準備した</label><label><input type="checkbox">面接日時・会場・持ち物を確認した</label><label><input type="checkbox">希望条件・聞いてみたいことを整理した</label></div> <details class="flowDetails"><summary>面接についてよくある質問</summary><div class="faqInner"><h3>面接はどこで行いますか？</h3><p>藤江公式の就職ガイドでは、本社および現地での面接について相談できると案内しています。実際の場所は応募後の案内でご確認ください。</p><h3>履歴書は手書きでも大丈夫ですか？</h3><p>はい。手書きでも、パソコン・スマートフォンで作成したものでも大丈夫です。写真付きの履歴書をご準備ください。このページの「かんたん履歴書」もご利用いただけます。</p><h3>どんなことを聞かれますか？</h3><p>志望理由、希望する働き方、仕事や人間関係についての考え方などが例として案内されています。</p><a class="textLink" href="#guide">公式就職ガイドを見る</a></div></details> </section>
+</div>
+</details>
+</section>
     <section aria-labelledby="askTitle" class="extraModule noPrint" id="askStaff">
 <div class="rc-heading"><p>FAQ</p><h2 id="askTitle">よくある質問</h2></div>
 <div class="miniFaq">
-<details><summary>しばらく仕事を離れていても応募できますか？</summary><p>はい。すべての職種でブランクのある方を歓迎しています。必要な資格や経験は求人ごとに異なります。<a href="#workSupport">本社での事前サポートを見る</a></p></details>
-<details><summary>扶養内で14時30分まで働けますか？</summary><p>パートはすべての現場で扶養内勤務が可能です。9:00～14:30の募集があるかは、求人ごとにご確認ください。<a href="#partGuide">扶養内の求人を探す</a></p></details>
-<details><summary>パートでも社会保険に加入できますか？</summary><p>社会保険に加入して働く場合、週5日以上の勤務が基本です。保育園は全園で対応しています。学校給食は勤務先によって異なるため、<a href="#fj-press">本社人事部に希望の地域や勤務時間をご相談ください</a>。実際の加入は契約上の勤務時間などの加入要件によります。</p></details>
-<details><summary>未経験でも応募できますか？</summary><p>はい。調理補助のお仕事は、未経験から始められる求人も多くあります。未経験からスタートした先輩もたくさん活躍中です。募集条件は求人ごとに異なりますので、詳しくは求人票をご確認ください。</p></details>
-<details><summary id="scheduleHelp">勤務日数・時間は相談できますか？</summary><p>はい。勤務日数や時間は、面接時にご相談いただけます。基本は週3日からの勤務が中心ですが、ご事情がある場合は、はじめの1か月のみ週2日からご相談いただける場合もあります。まずはお気軽にご相談ください。</p></details>
-<details><summary>パートのWEB面接はできますか？</summary><p>はい。パート採用では、全営業所でWEB面接に対応しています。なお、二次面接は本社でお願いする場合があります。</p></details>
-<details><summary>応募後の連絡はいつですか？</summary><p>応募後、原則として翌営業日までに最初のご連絡をします。パートは面接当日に合否をお知らせします。<a href="#selectionTiming">中途正社員・新卒の結果連絡の時期を見る</a></p></details>
-<details><summary>面接には何を持っていきますか？</summary><p>写真付きの履歴書をご準備ください。手書きでも、パソコン・スマートフォンで作成したものでも大丈夫です。当社の<a href="#resume" data-resume-link="1">かんたん履歴書</a>もご利用いただけます。その他の持ち物は面接案内をご確認ください。</p></details>
-<details><summary>パートのお祝い金はいくらですか？　いつまでが対象ですか？</summary><p>対象のパート求人では、お祝い金は一律1万円です。期間限定で、終了日は未定です。応募前に求人票で対象と支給条件をご確認ください。ご不明な場合は、希望する勤務地を添えて<a href="tel:0356255811">本社人事部（03-5625-5811）</a>にご確認ください。</p></details><details><summary>応募すれば必ず面接になりますか？</summary><p>応募内容と求人条件を確認のうえ、選考についてご案内しています。面接の実施やご案内の内容は、応募先や募集状況によって異なります。</p></details>
-<details><summary>応募する前に履歴書が必要ですか？</summary><p>応募方法や必要書類は求人によって異なります。面接には写真付きの履歴書をご準備ください。<a href="#resume">藤江のかんたん履歴書</a>から作成することもできます。</p></details>
-<details><summary>未経験でも仕事を教えてもらえますか？</summary><p>はい。衛生管理や基本的な作業は、先輩と確認しながら少しずつ覚えていきます。<a href="#training">藤江の研修・教育について</a>もご覧ください。</p></details></div>
+<details><summary id="scheduleHelp">勤務日数や時間は相談できますか？</summary><p>面接で相談できます。週3日からが中心ですが、事情により最初の1か月は週2日から相談できる場合もあります。</p></details>
+<details><summary>扶養内で14時半まで働けますか？</summary><p>全現場で扶養内勤務が可能です。9:00～14:30の募集は求人によります。<a href="#partGuide">扶養内の求人を探す</a></p></details>
+<details><summary>パートも社会保険に入れますか？</summary><p>週5日以上が目安です。勤務先や契約上の勤務時間などで異なります。<a href="#fj-press">加入条件と相談先を見る</a></p></details>
+<details><summary>未経験でも応募できますか？</summary><p>未経験の方を歓迎する調理補助の求人があります。衛生管理や作業手順は先輩と覚えます。<a href="#training">研修内容を見る</a></p></details>
+<details><summary>ブランクがあっても応募できますか？</summary><p>全職種で歓迎しています。必要な資格・経験は求人ごとに異なります。<a href="#workSupport">初出勤までのサポートを見る</a></p></details>
+<details><summary>履歴書はいつ必要ですか？</summary><p>応募時の必要書類は求人ごとに異なります。面接には写真付きの履歴書をお持ちください。手書き・パソコン・スマートフォンで作れます。<a href="#resume" data-resume-link="1">かんたん履歴書を作る</a></p></details>
+<details><summary>パートの面接はオンラインで受けられますか？</summary><p>全営業所でWeb面接に対応しています。二次面接は本社でお願いする場合があります。</p></details>
+<details><summary>応募後、いつ連絡が来ますか？</summary><p>原則、翌営業日までに最初のご連絡をします。<a href="#selectionTiming">合否の連絡時期を見る</a></p></details>
+<details><summary>パートのお祝い金の金額と期間は？</summary><p>対象のパート求人は一律1万円です。期間限定で、終了日は未定です。対象と支給条件は応募前に求人票でご確認ください。<a href="tel:0356255811">人事部に問い合わせる</a></p></details>
+</div>
 <a class="btn btnSoft full" href="tel:0356255811">採用担当に電話で相談　03-5625-5811</a>
 <p class="tinyNote">電話受付：平日9:00〜17:00</p>
 </section>
@@ -3418,7 +3577,7 @@ body.fj-intl-visible{overflow:hidden}
     <div id="applyNow" class="rc-shell">
       <img src="assets/art7-151da28e.webp" alt="しろっぷ" width="510" height="499" loading="lazy">
       <div><h2 id="applyTitle">一緒に、給食をつくりませんか。</h2>
-      <p>ご応募は公式求人サイトから。<wbr>履歴書はこのページで作成できます。</p>
+      <p>公式求人サイトで応募できます。<wbr>履歴書の作成だけでは応募は完了しません。</p>
       <div class="rc-cta"><a class="rc-pill rc-primary" href="https://job-gear.net/fujinoe2/all/MLJ_1_20_DUD,ID/MLkyujin_l.htm" rel="noopener noreferrer" target="_blank"><svg class="rc-ico" aria-hidden="true"><use href="#fj-external"/></svg>求人を見て応募する</a>
       <button class="rc-pill rc-alt" id="applyResume" type="button"><svg class="rc-ico" aria-hidden="true"><use href="#fj-pen"/></svg>履歴書を作る</button></div></div>
     </div>
@@ -4719,6 +4878,7 @@ const searchSignal=(()=>{
   if(new URLSearchParams(location.hash.split('?')[1]).get('insurance')==='1'){
     if(dialog.hasAttribute('open'))dismiss();
     history.replaceState(null,'',location.pathname+location.search+'#fj-press');
+    $('fj-press').open=true;
     $('fj-press').scrollIntoView({block:'start'});return;
   }
   const token=++generation;
@@ -4745,6 +4905,7 @@ const searchSignal=(()=>{
       e.preventDefault();
       dismiss();
       history.pushState(null,'',location.pathname+location.search+'#fj-press');
+      $('fj-press').open=true;
       prepareInsuranceCall(c.region,c.days,c.hours);
       $('fj-press').scrollIntoView({block:'start'});
       $('insPlan').querySelector('summary').focus({preventScroll:true});
@@ -5344,7 +5505,8 @@ function reveal(hash) {
  if(id==='resume'){resumeOpen();return}
  if(document.body.classList.contains('resumeMode') && !$('resume').contains(target))switchTab('quiz');
  if(document.body.classList.contains('diagnosisResultMode') && !$('diagnosis').contains(target))window.FujinoeMatchView?.hide();
- for(let parent=target.parentElement;parent;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;
+ for(let parent=target;parent;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;
+ if(id==='applyFlow')$('fj-steps-apply').open=true;
  if(id==='salaryCalc')$('salaryAccordion').open=true;
  return target;
 }
