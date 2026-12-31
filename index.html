@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ja" data-app-version="21.2.2"> <head> <meta charset="utf-8"/>
+<html lang="ja" data-app-version="21.3"> <head> <meta charset="utf-8"/>
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://fujinoe-recruit-count.toom00.chatgpt.site https://zipcloud.ibsnet.co.jp https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com; img-src 'self' data: blob: https://www.fujinoe.com https://i.ytimg.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'">
 <script id="graduate-route">
 /* The shared /recruit/#newgrad link also works when opened from this page. */
@@ -2504,6 +2504,42 @@ body.fj-intl-visible{overflow:hidden}
 #threeTap #examGuide .examPart strong span{font-size:1.11rem;font-weight:800;color:#923907;display:inline-block}
 @media(max-width:420px){#threeTap #examGuide .examPart strong span{font-size:1rem}}
 </style>
+<style id="fj-search-board">
+/* 黒板の配色は求人検索エリアだけに適用。入力量に合わせて高さを変える。 */
+#threeTap .fj-search-board{
+ --chalk:#fffef6;--chalk-sub:#e0ece6;--chalk-yellow:#ffe1a0;--chalk-line:#ffffff47;
+ position:relative;border:5px solid #ca9864;border-bottom:9px solid #c49058;border-radius:17px;
+ background:linear-gradient(135deg,#235247,#19443b);
+ box-shadow:inset 0 2px 6px #082c254d,0 2px 0 #98683e,0 5px 13px #61341418
+}
+#threeTap .fj-search-board::after{content:"";position:absolute;bottom:0;right:7%;width:35px;height:5px;border-radius:2px;background:var(--chalk);box-shadow:-41px 0 var(--chalk-yellow);pointer-events:none}
+#threeTap .fj-search-board .rc-heading{margin:0 auto 18px;padding:24px 12px 0}
+#threeTap .fj-search-board .rc-heading p:first-child{color:var(--chalk-yellow);margin-bottom:4px}
+#threeTap .fj-search-board h2,#threeTap .fj-search-board .part-bonus{color:var(--chalk)}
+#threeTap .fj-search-board .part-bonus{margin-top:7px}
+#threeTap .fj-search-board .part-bonus strong{color:var(--chalk-yellow)}
+#threeTap .fj-search-board .rc-finder{background:none;box-shadow:none;padding:0 clamp(20px,2.6vw,35px) 27px}
+#threeTap .rc-finder .query-heading,#threeTap .rc-finder .rc-fields label,
+#threeTap .rc-finder #threeSummary,#threeTap .rc-finder #rcReset,
+#threeTap .rc-finder #tokyoAreas .area-label{color:var(--chalk)}
+#threeTap .rc-finder .query-heading small,#threeTap .rc-finder .compare-intro,
+#threeTap .rc-finder .rc-note,#threeTap .rc-finder #rcReset:disabled{color:var(--chalk-sub)}
+#threeTap .rc-finder #rcReset:disabled{text-decoration:none;opacity:.78}
+#threeTap .rc-finder .query-heading .rc-ico,#threeTap .rc-finder .rc-fields .rc-ico,
+#threeTap .rc-finder #areaScope,#threeTap .rc-finder .fj-part .fj-social-info,
+#threeTap .rc-finder .place-multi summary,#threeTap .rc-finder .graduate27,
+#threeTap .rc-finder .schedule-help :is(a,button){color:var(--chalk-yellow)}
+#threeTap .rc-finder .fj-supportline{border-top-color:var(--chalk-line);padding-top:16px}
+#threeTap .rc-finder .fj-supportline a{box-shadow:0 2px 3px #102e252b}
+#threeTap .rc-finder .fj-extra[open]{border-bottom-color:var(--chalk-line)}
+#threeTap .rc-finder :is(a,button,select,summary,input):focus-visible{outline:3px solid var(--chalk-yellow);outline-offset:3px}
+#threeTap .rc-finder .place-panel :is(button,input):focus-visible{outline-color:var(--deep)}
+@media(max-width:720px){
+ #threeTap .fj-search-board{border-width:4px;border-bottom-width:8px;border-radius:14px}
+ #threeTap .fj-search-board .rc-heading{padding:18px 8px 0;margin-bottom:15px}
+ #threeTap .fj-search-board .rc-finder{padding:0 12px 23px}
+}
+</style>
 </head>
 <body>
 <a class="rc-skip" href="#threeTap">求人検索まで移動</a>
@@ -2616,6 +2652,7 @@ body.fj-intl-visible{overflow:hidden}
   </section>
   <div class="rc-tint noPrint">
     <section id="threeTap" aria-labelledby="threeHeading" class="rc-shell rc-block">
+      <div class="fj-search-board">
       <div class="rc-heading"><p>JOB SEARCH</p><h2 id="threeHeading">募集中の求人を探す</h2><p class="part-bonus" id="partBonus"><span>対象のパート求人は<strong>お祝い金一律1万円</strong>。</span><span>期間限定・終了日は未定です。</span></p></div>
       <div class="rc-finder" role="search" aria-label="募集中の求人を探す">
         <div class="job-query">
@@ -2671,6 +2708,7 @@ body.fj-intl-visible{overflow:hidden}
           <a href="#careerPath"><svg class="rc-ico" aria-hidden="true"><use href="#fj-bag"/></svg><span><span>昇格・休日と</span><span>経験別の給与</span></span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
           <a href="#applyFlow"><svg class="rc-ico" aria-hidden="true"><use href="#fj-file"/></svg><span>応募から結果連絡まで</span><svg class="rc-ico" aria-hidden="true"><use href="#fj-arrow"/></svg></a>
         </div>
+      </div>
       </div>
       <section id="freshJobs" aria-labelledby="freshHeading">
         <div class="fresh-top">
