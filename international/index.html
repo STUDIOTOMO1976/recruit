@@ -24,8 +24,8 @@
 #fj7 :is(h1,h2,h3,summary)::before,#fj7 :is(h1,h2,h3,a)::after{display:none}
 #fj7 :is(h1,h2,h3){color:var(--navy);line-height:1.42;font-weight:800;text-wrap:balance}
 #fj7 h1{font-size:clamp(2rem,4.25cqi,3.72rem);line-height:1.32;letter-spacing:.01em;margin:16px 0 22px}
-#fj7 h1 span{display:block}
-#fj7 h1 span+span{color:var(--orange)}
+#fj7 h1>span{display:block}
+#fj7 h1>span+span{color:var(--orange)}
 #fj7 h2{font-size:clamp(1.55rem,2.55cqi,2.15rem)}
 #fj7 h3{font-size:1.28rem}
 #fj7 img{display:block;height:auto;max-width:100%;margin:0}
@@ -51,7 +51,7 @@
 #fj7 .fbuttons a:hover{filter:brightness(.88)}
 #fj7 .fphoto{position:relative}
 #fj7 .fphoto:before{content:"";position:absolute;inset:-2% -2.6% 1.4% 2.1%;background:#ffd47a;transform:rotate(3deg);border-radius:31% 13% 23% 15% / 37% 19% 30% 21%}
-#fj7 .fphoto .fteam{position:relative;width:100%;object-fit:cover;aspect-ratio:1.44;border-radius:29% 13% 19% 13% / 36% 20% 26% 19%}
+#fj7 .fphoto .fteam{position:relative;width:100%;aspect-ratio:16/9;border-radius:29% 13% 19% 13% / 36% 20% 26% 19%}
 #fj7 .fphoto .fpu{position:absolute;width:27%;left:-12%;bottom:-12%;filter:drop-shadow(0 5px 3px #81520015)}
 #fj7 .fwave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(30px,4.3cqi,74px)}
 #fj7 .fneeds{text-align:center;padding:clamp(26px,3.1cqi,55px) 0 var(--gap);scroll-margin-top:90px}
@@ -161,8 +161,13 @@
 #fj7 .fstory .fbuttons{margin-top:23px}
 #fj7 .fjoin{display:grid;grid-template-columns:52px 1fr;align-items:start;gap:18px;color:#253f50;margin:24px auto 0;padding:26px 30px;text-align:left;border-radius:20px;background:var(--pale)}
 #fj7 .fjoin h3{margin-bottom:6px;color:#954011}
-#fj7 .fjoin p:nth-of-type(1){font-weight:750;color:var(--navy);margin-bottom:4px}
+#fj7 .fjoin p:not(:last-child){font-weight:750;color:var(--navy);margin-bottom:10px}
 #fj7 .ftw{display:inline-block}
+#fj7 :is(p,dd,dt,[data-f]){line-break:strict}
+#fj7 p{text-wrap:pretty}
+#fj7 .fwords{min-width:0;max-width:100%}
+#fj7 .funit{display:inline-block;max-width:100%;vertical-align:baseline}
+#fj7 .fwords .fterm{white-space:nowrap}
 #fj7[lang="my"] .fletter h2{line-height:1.8}
 @container fj (max-width:1150px){
 #fj7 .flangs button{padding-inline:7px;font-size:.9rem}
@@ -225,7 +230,7 @@
         <a class="fjobs" href="../?src=fujinoe#threeTap" hreflang="ja"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.3"/><path d="m15.5 15.5 6 6"/></svg><span data-f="5">Find jobs (Japanese)</span></a>
       </div>
     </div>
-    <div class="fphoto"><img class="fteam" src="./mv07.jpg" width="1958" height="1305" alt="The Fujinoe kitchen team putting their hands together" lang="en" fetchpriority="high"><img class="fpu" src="./fjw-fu-261227.webp" width="512" height="512" alt=""></div>
+    <div class="fphoto"><img class="fteam" src="./fujinoe-team.jpg" width="1536" height="864" alt="Three colleagues in white uniforms giving a thumbs-up" lang="en" fetchpriority="high"><img class="fpu" src="./fjw-fu-261227.webp" width="512" height="512" alt=""></div>
   </div>
   <svg class="fwave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27C280 95 430 12 705 25S1150 95 1440 6V70H0Z" fill="#fff"/></svg>
 </div>
@@ -238,7 +243,7 @@
     <p data-f="39">Even when staff are hard to find, our commitment to serving safe meals holds firm. That’s why recruiting and training colleagues from overseas is central to Fujinoe’s hiring strategy.</p>
   </div>
   <div class="fmphotos">
-    <img src="./fujinoe-team.jpg" alt="Three colleagues in white uniforms giving a thumbs-up" lang="en" width="1536" height="864" loading="lazy" decoding="async">
+    <img src="./mv07.jpg" alt="The Fujinoe kitchen team putting their hands together" lang="en" width="1958" height="1305" loading="lazy" decoding="async">
     <img src="./fujinoe-together.jpg" alt="Colleagues posing together with plush toys" lang="en" width="1536" height="864" loading="lazy" decoding="async">
   </div>
 </section>
@@ -266,7 +271,7 @@
   </details>
   <div class="fjoin">
     <svg width="52" height="52" viewBox="0 0 56 56" fill="none" stroke="#123d61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="37" height="44" rx="5" fill="white"/><rect x="18" y="3" width="17" height="9" rx="3" fill="#ffdb91"/><path d="m14 21 2 2 5-6m-7 14 2 2 5-6m4-6h12m-12 10h5M14 41h10"/><circle cx="41" cy="40" r="12" fill="#b8e2f1"/><path d="m35 40 4 4 8-9"/></svg>
-    <div><h3 data-f="40">Before you can join</h3><p data-f="41">Everyone, including full-time and part-time staff, must attend the pre-employment seminar. Only those who pass the handwashing test can join Fujinoe.</p><p data-f="42">We apply the same hiring standards and procedures to international and Japanese applicants.</p></div>
+    <div><h3 data-f="40">Before you can join</h3><p data-f="44">Interviews take place in person at Fujinoe’s head office.</p><p data-f="41">Everyone, including full-time and part-time staff, must attend the pre-employment seminar. Only those who pass the handwashing test can join Fujinoe.</p><p data-f="42">We apply the same hiring standards and procedures to international and Japanese applicants.</p></div>
   </div>
 </div>
 <div class="fsafe">
@@ -347,7 +352,7 @@
     "Everyone, including full-time and part-time staff, must attend the pre-employment seminar. Only those who pass the handwashing test can join Fujinoe.",
     "We apply the same hiring standards and procedures to international and Japanese applicants.",
     "Welcoming our Specified Skilled Workers",
-    "Read the official article here (Japanese)"
+    "Interviews take place in person at Fujinoe’s head office."
   ],
   "th": [
     "สำหรับผู้สมัครจากต่างประเทศ",
@@ -394,7 +399,7 @@
     "ทั้งพนักงานประจำและพนักงานพาร์ตไทม์ต้องเข้าร่วมสัมมนาก่อนเริ่มงานทุกคน เฉพาะผู้ที่สอบผ่านการทดสอบการล้างมือเท่านั้นจึงจะเข้าทำงานกับฟูจิโนเอะได้",
     "เกณฑ์การคัดเลือกและขั้นตอนทั้งหมดก่อนเข้าทำงานเหมือนกับผู้สมัครชาวญี่ปุ่นทุกประการ",
     "รายงานการต้อนรับแรงงานทักษะเฉพาะทาง",
-    "อ่านบทความฉบับเต็มในหน้านี้ (ภาษาญี่ปุ่น)"
+    "การสัมภาษณ์งานจะจัดขึ้นแบบพบหน้ากันที่สำนักงานใหญ่ของฟูจิโนเอะ"
   ],
   "my": [
     "နိုင်ငံခြားမှ လာရောက်အလုပ်လျှောက်သူများအတွက်",
@@ -441,7 +446,7 @@
     "အချိန်ပြည့်ဝန်ထမ်းရော အချိန်ပိုင်းဝန်ထမ်းပါ အလုပ်မဝင်ခင် ကြိုတင်ဆွေးနွေးသင်တန်းကို မဖြစ်မနေ တက်ရပါမယ်။ လက်ဆေးစစ်ဆေးမှုကို အောင်မြင်သူတွေသာ ဖူဂျီနိုအဲမှာ အလုပ်ဝင်နိုင်ပါတယ်။",
     "အလုပ်ခန့်အပ်ရေး စံသတ်မှတ်ချက်တွေနဲ့ အလုပ်ဝင်တဲ့အထိ လုပ်ဆောင်ရတဲ့ အဆင့်အားလုံးဟာ ဂျပန်လူမျိုး လျှောက်ထားသူတွေနဲ့ အတူတူပါပဲ။",
     "သတ်မှတ်ကျွမ်းကျင်လုပ်သားများကို ကြိုဆိုလက်ခံခဲ့ပုံ",
-    "ဒီစာမျက်နှာမှာ ဆောင်းပါးဖတ်ရန် (ဂျပန်ဘာသာ)"
+    "အလုပ်အင်တာဗျူးကို ဖူဂျီနိုအဲ ရုံးချုပ်မှာ လူချင်းတွေ့ပြီး ပြုလုပ်ပါမယ်။"
   ],
   "id": [
     "Untuk pelamar dari luar Jepang",
@@ -488,7 +493,7 @@
     "Semua calon karyawan, baik penuh waktu maupun paruh waktu, wajib mengikuti seminar sebelum mulai bekerja. Hanya peserta yang lulus tes cuci tangan yang dapat bergabung dengan Fujinoe.",
     "Seluruh kriteria seleksi dan prosedur penerimaan sama dengan yang berlaku bagi pelamar Jepang.",
     "Kisah penyambutan pekerja berketerampilan spesifik",
-    "Baca artikel resmi di sini (bahasa Jepang)"
+    "Wawancara kerja dilakukan secara tatap muka di kantor pusat Fujinoe."
   ],
   "zh-Hans": [
     "面向来自海外的求职者",
@@ -535,7 +540,7 @@
     "无论是全职还是兼职，都必须参加入职前的培训会。只有通过洗手测试，才能入职藤江。",
     "所有录用标准和入职流程均与日本应聘者相同。",
     "特定技能人才接收报告",
-    "在本页阅读官方文章（日语）"
+    "面试在藤江总部以面对面的方式进行。"
   ],
   "ko": [
     "외국 출신 지원자분께",
@@ -582,7 +587,7 @@
     "정규직과 파트타임 모두 입사 전 사전 세미나에 반드시 참석해야 합니다. 손 씻기 테스트에 합격한 분만 입사할 수 있습니다.",
     "채용 기준과 입사까지의 모든 절차는 일본인 지원자와 동일합니다.",
     "특정기능 인재를 맞이한 이야기",
-    "이 페이지에서 공식 기사 읽기 (일본어)"
+    "면접은 후지노에 본사에서 대면으로 진행합니다."
   ],
   "zh-Hant-TW": [
     "給來自海外的求職者",
@@ -629,69 +634,88 @@
     "不論是正職或兼職人員，都必須參加到職前說明會。只有通過洗手測驗，才能正式到職。",
     "所有甄選標準和到職手續都與日本籍應徵者相同。",
     "特定技能人才接待紀實",
-    "在本頁閱讀官方文章（日文）"
+    "面試採面對面方式，地點在藤江總公司。"
   ],
   "ja": [
     "外国出身の方へ",
     "子どもたちに、",
     "おいしい給食を。",
-    "学校や保育園で、一緒に給食をつくりませんか？　野菜の下ごしらえから調理、配膳、食器洗いまで、みんなで力を合わせます。",
+    "学校や|保育園で、|一緒に|給食を|つくりませんか？　|野菜の|下ごしらえから|調理、|配膳、|食器洗いまで、|みんなで|力を|合わせます。",
     "応募条件を見る",
-    "求人を見る（日本語）",
-    "応募に必要な日本語",
-    "日本語能力試験（JLPT）N3以上",
+    "求人を見る|（日本語）",
+    "応募に|必要な|日本語",
+    "日本語能力試験|（JLPT）N3以上",
     "献立を読む",
-    "日本語の献立（こんだて）を読んで、料理の名前と使う食材がわかる。",
+    "日本語の|献立（こんだて）を|読んで、|料理の|名前と|使う食材が|わかる。",
     "ひらがなで書く",
-    "食材の名前や終わった作業を、ひらがなで短くメモできる。",
+    "食材の|名前や|終わった|作業を、|ひらがなで|短く|メモできる。",
     "聞く・伝える",
-    "日本語で指示を聞き、くり返して確認できる。わからないときは、作業を止めて質問できる。",
-    "給食室で使う日本語の例",
+    "日本語で|指示を|聞き、|くり返して|確認できる。|わからない|ときは、|作業を|止めて|質問できる。",
+    "給食室で|使う|日本語の例",
     "料理と材料",
     "作業のメモ",
     "聞き返すとき",
-    "子どもたちの安全を守るために",
-    "藤江（ふじのえ）の理念は「安全な食事を提供する」こと。忙しいときも手洗いや声かけを大切にし、この理念を一緒に実践できる方を募集しています。",
-    "安全と衛生のルール",
-    "給食室では、安全と衛生のルールを厳しく守ります。体調が悪いときは、作業の前に責任者に伝えます。アレルギー対応で迷ったら、作業を止め、すぐに責任者に確認します。",
-    "事前セミナーと手洗いテスト",
-    "本社の「手洗いスタジオ」で、石けんと流水を使って手を2回洗う練習をします。手洗いテストでは、ブラックライトで洗い残しがないかを確認します。",
-    "藤江の衛生管理を見る（日本語）",
-    "ミャンマーから、6人の仲間を迎えました。",
-    "来日前に全20回のオンライン講習を受けた6人。ミャンマーでの調理実習では、自分たちで献立を読み、作業の順番を決めて給食をつくりました。",
-    "レポート全文を読む（日本語）",
-    "働きたい場所を探す",
-    "求人一覧で、勤務地・勤務時間・給与・必要な資格を確認し、希望する求人から応募できます。",
+    "子どもたちの|安全を守るために",
+    "藤江（ふじのえ）の|理念は|「安全な食事を|提供する」こと。|忙しいときも|手洗いや|声かけを|大切にし、|この理念を|一緒に|実践できる方を|募集しています。",
+    "安全と|衛生のルール",
+    "給食室では、|安全と|衛生のルールを|厳しく|守ります。|体調が|悪いときは、|作業の前に|責任者に|伝えます。|アレルギー対応で|迷ったら、|作業を止め、|すぐに|責任者に|確認します。",
+    "事前セミナーと|手洗いテスト",
+    "本社の|「手洗いスタジオ」で、|石けんと|流水を使って|手を2回洗う|練習をします。|手洗いテストでは、|ブラックライトで|洗い残しが|ないかを|確認します。",
+    "藤江の|衛生管理を見る|（日本語）",
+    "ミャンマーから、|6人の仲間を|迎えました。",
+    "来日前に|全20回の|オンライン講習を|受けた6人。|ミャンマーでの|調理実習では、|自分たちで|献立を読み、|作業の順番を|決めて|給食を|つくりました。",
+    "レポート全文を|読む（日本語）",
+    "働きたい|場所を探す",
+    "求人一覧で、|勤務地・|勤務時間・|給与・|必要な資格を|確認し、|希望する|求人から|応募できます。",
     "藤江 人事部",
-    "今日のスープに使う野菜は、にんじんと玉ねぎです。",
-    "にんじんを洗ったことを、ひらがなで書いた例です。",
-    "聞き取れなかったときに、もう一度お願いする言い方です。",
-    "来日後は住まいの準備や通勤の練習を支援しました。入社後も、日本の新入社員と一緒に研修を受け、調理実習や日本語の学習を続けました。",
-    "人事部長からのメッセージ",
-    "日本の学校給食を、世界の子どもたちへ。",
-    "藤江は長年、海外出身の仲間を迎え、給食の現場で人材を育ててきました。言葉や文化が違っても、安全に給食をつくるにはどう伝え、どう確かめ合えばよいか。仲間と一緒に工夫を重ねてきました。",
-    "私たちは、コストの削減や、一時的な人手不足の解消を目的に採用しているわけではありません。ここで身につけた調理の技術や衛生管理の工夫を生かし、日本の学校給食のよさを世界に広げてほしい。皆さんと一緒に、食を通じて世界の子どもたちの成長を支えることも、藤江の大切な社会貢献です。",
-    "人材の確保が難しい時代にも、「安全な食事を提供する」という理念を守り続けるために、海外人材の採用と育成を、藤江の採用戦略の柱の一つにしています。",
-    "入社前の必須条件",
-    "正社員もパートも、入社前に必ず事前セミナーに参加します。手洗いテストに合格した方だけが入社できます。",
-    "採用基準も入社までの手続きも、日本人とすべて同じです。",
-    "特定技能人材 受け入れレポート",
-    "このページで公式記事を読む（日本語）"
+    "今日のスープに|使う野菜は、|にんじんと|玉ねぎです。",
+    "にんじんを|洗ったことを、|ひらがなで|書いた例です。",
+    "聞き取れなかった|ときに、|もう一度|お願いする|言い方です。",
+    "来日後は|住まいの準備や|通勤の練習を|支援しました。|入社後も、|日本の|新入社員と|一緒に|研修を受け、|調理実習や|日本語の学習を|続けました。",
+    "人事部長からの|メッセージ",
+    "日本の学校給食を、|世界の子どもたちへ。",
+    "藤江は長年、|海外出身の|仲間を迎え、|給食の現場で|人材を|育ててきました。|言葉や文化が|違っても、|安全に|給食を|つくるには|どう伝え、|どう確かめ合えば|よいか。|仲間と一緒に|工夫を|重ねてきました。",
+    "私たちは、|コストの削減や、|一時的な|人手不足の解消を|目的に|採用している|わけでは|ありません。|ここで|身につけた|調理の技術や|衛生管理の工夫を|生かし、|日本の学校給食の|よさを|世界に|広げてほしい。|皆さんと一緒に、|食を通じて|世界の|子どもたちの|成長を|支えることも、|藤江の大切な|社会貢献です。",
+    "人材の確保が|難しい時代にも、|「安全な食事を|提供する」|という理念を|守り続ける|ために、|海外人材の|採用と育成を、|藤江の|採用戦略の|柱の一つに|しています。",
+    "入社前の|必須条件",
+    "正社員も|パートも、|入社前に|必ず|事前セミナーに|参加します。|手洗いテストに|合格した方だけが|入社できます。",
+    "採用基準も|入社までの|手続きも、|日本人と|すべて同じです。",
+    "特定技能人材 |受け入れレポート",
+    "面接は|藤江本社で|対面で行います。"
   ]
 };
   const buttons=box.querySelectorAll('.flangs button');
   const photo=box.querySelectorAll('img[lang]');
-  const alt={"ja":["給食室で手を重ねる藤江の仲間たち","白衣を着て親指を立てる3人の仲間","ぬいぐるみを囲んで撮った仲間たちの集合写真","回転釜で野菜を調理するスタッフ","空港の到着ロビーに並んだ6人"],"en":["The Fujinoe kitchen team putting their hands together","Three colleagues in white uniforms giving a thumbs-up","Colleagues posing together with plush toys","A cook preparing vegetables in a large kettle","Six colleagues in the airport arrivals hall"],"th":["ทีมครัวฟูจิโนเอะประสานมือกัน","เพื่อนร่วมงานสามคนในชุดสีขาวชูนิ้วโป้ง","เพื่อนร่วมงานถ่ายภาพหมู่พร้อมตุ๊กตา","พนักงานกำลังปรุงผักในกระทะขนาดใหญ่","เพื่อนร่วมงานหกคนที่โถงผู้โดยสารขาเข้าของสนามบิน"],"my":["ဖူဂျီနိုအဲ မီးဖိုချောင်အဖွဲ့ဝင်များ လက်တွေစုပေါင်းထားပုံ","အဖြူရောင်ဝတ်စုံနဲ့ လက်မထောင်ပြနေတဲ့ လုပ်ဖော်ကိုင်ဖက် သုံးဦး","အရုပ်တွေနဲ့အတူ အဖွဲ့လိုက် ရိုက်ထားတဲ့ ဓာတ်ပုံ","အိုးကြီးဖြင့် ဟင်းသီးဟင်းရွက် ချက်ပြုတ်နေပုံ","လေဆိပ် အဝင်ခန်းမက လုပ်ဖော်ကိုင်ဖက် ခြောက်ဦး"],"id":["Tim dapur Fujinoe menyatukan tangan","Tiga rekan berseragam putih mengacungkan jempol","Foto bersama rekan kerja dan boneka","Staf memasak sayuran dalam kuali besar","Enam rekan di aula kedatangan bandara"],"zh-Hans":["藤江厨房团队把手叠在一起","三位身穿白色工作服的同事竖起大拇指","同事们和毛绒玩具的合影","工作人员用大锅烹调蔬菜","六位同事在机场到达大厅合影"],"zh-Hant-TW":["在廚房裡把手疊在一起的藤江夥伴們","三位身穿白色工作服的夥伴比讚","夥伴們和玩偶的合照","用大型迴轉鍋烹調蔬菜的工作人員","六位夥伴在機場入境大廳合影"],"ko":["급식실에서 손을 모은 후지노에 직원들","흰 조리복을 입고 엄지를 들어 보이는 동료 세 명","인형을 안고 함께 찍은 동료들의 단체 사진","대형 회전식 솥으로 채소를 조리하는 직원","공항 입국장에 모인 여섯 동료"]};
+  const alt={"ja":["白衣を着て親指を立てる3人の仲間","給食室で手を重ねる藤江の仲間たち","ぬいぐるみを囲んで撮った仲間たちの集合写真","回転釜で野菜を調理するスタッフ","空港の到着ロビーに並んだ6人"],"en":["Three colleagues in white uniforms giving a thumbs-up","The Fujinoe kitchen team putting their hands together","Colleagues posing together with plush toys","A cook preparing vegetables in a large kettle","Six colleagues in the airport arrivals hall"],"th":["เพื่อนร่วมงานสามคนในชุดสีขาวชูนิ้วโป้ง","ทีมครัวฟูจิโนเอะประสานมือกัน","เพื่อนร่วมงานถ่ายภาพหมู่พร้อมตุ๊กตา","พนักงานกำลังปรุงผักในกระทะขนาดใหญ่","เพื่อนร่วมงานหกคนที่โถงผู้โดยสารขาเข้าของสนามบิน"],"my":["အဖြူရောင်ဝတ်စုံနဲ့ လက်မထောင်ပြနေတဲ့ လုပ်ဖော်ကိုင်ဖက် သုံးဦး","ဖူဂျီနိုအဲ မီးဖိုချောင်အဖွဲ့ဝင်များ လက်တွေစုပေါင်းထားပုံ","အရုပ်တွေနဲ့အတူ အဖွဲ့လိုက် ရိုက်ထားတဲ့ ဓာတ်ပုံ","အိုးကြီးဖြင့် ဟင်းသီးဟင်းရွက် ချက်ပြုတ်နေပုံ","လေဆိပ် အဝင်ခန်းမက လုပ်ဖော်ကိုင်ဖက် ခြောက်ဦး"],"id":["Tiga rekan berseragam putih mengacungkan jempol","Tim dapur Fujinoe menyatukan tangan","Foto bersama rekan kerja dan boneka","Staf memasak sayuran dalam kuali besar","Enam rekan di aula kedatangan bandara"],"zh-Hans":["三位身穿白色工作服的同事竖起大拇指","藤江厨房团队把手叠在一起","同事们和毛绒玩具的合影","工作人员用大锅烹调蔬菜","六位同事在机场到达大厅合影"],"zh-Hant-TW":["三位身穿白色工作服的夥伴比讚","在廚房裡把手疊在一起的藤江夥伴們","夥伴們和玩偶的合照","用大型迴轉鍋烹調蔬菜的工作人員","六位夥伴在機場入境大廳合影"],"ko":["흰 조리복을 입고 엄지를 들어 보이는 동료 세 명","급식실에서 손을 모은 후지노에 직원들","인형을 안고 함께 찍은 동료들의 단체 사진","대형 회전식 솥으로 채소를 조리하는 직원","공항 입국장에 모인 여섯 동료"]};
   const base=box.querySelectorAll('[data-f]');
+  // In Japanese, | marks a natural break point. Keep terms such as 安全 together.
+  function setCopy(el,lang){
+    const text=copy[lang][el.dataset.f];
+    const ja=lang==='ja' && text.includes('|');
+    const zh=lang.startsWith('zh-');
+    if(!ja && !zh){el.textContent=text;return}
+    const words=document.createElement('span');
+    words.className='fwords';
+    const parts=ja?text.split('|'):text.split(/(安全|衛生|卫生|藤江|總公司|总部|面試|面试|面對面|面对面|洗手|測驗|测试|日本|午餐|學校|学校|培訓|培训|日語|日语|兼職|兼职|錄用|录用|正職|全职|給食|给食|食物|過敏|过敏|兒童|儿童|孩子|理念|貢獻|贡献|緬甸|缅甸|人事部|食材|菜單|菜单|特定技能|JLPT|N3)/u);
+    parts.forEach((part,i)=>{
+      if(!part)return;
+      if(!ja && i%2===0){words.append(part);return}
+      const word=document.createElement('span');
+      word.className=ja?'funit':'fterm';
+      word.textContent=part;
+      words.append(word);
+    });
+    el.replaceChildren(words);
+  }
   function show(lang){
     if(!Object.prototype.hasOwnProperty.call(copy,lang))lang='ja';
     box.lang=lang;
-    base.forEach(e=>e.textContent=copy[lang][e.dataset.f]);
+    base.forEach(e=>setCopy(e,lang));
     photo.forEach((e,i)=>{e.alt=alt[lang][i];e.lang=lang});
     buttons.forEach(b=>b.setAttribute('aria-pressed',b.lang===lang?'true':'false'));
     if(document.body.hasAttribute('data-fj7-only')){
       document.documentElement.lang=lang;
-      document.title=lang==='en'?'School lunch jobs for international applicants | Fujinoe':'Fujinoe | '+copy[lang][0]+' | '+copy[lang][28];
+      document.title=lang==='en'?'School lunch jobs for international applicants | Fujinoe':'Fujinoe | '+copy[lang][0]+' | '+copy[lang][28].replace(/\|/g,'');
     }
   }
   buttons.forEach(b=>b.addEventListener('click',()=>show(b.lang)));
